@@ -1,0 +1,86 @@
+{
+  "status": "LIVE_TASK_PASS",
+  "recipient_workspaces": 2,
+  "native_session_resumed": false,
+  "model_invocations": 1,
+  "invocation_unit": "native_cli_process_not_provider_requests",
+  "recipient": "hermes",
+  "history_read_observed": true,
+  "independent_cases_passed": 3,
+  "only_changed_file": "tickets.py",
+  "reported_cost_usd": null,
+  "native_version": "Hermes Agent v0.21.3; OpenAI SDK 2.24.0; Python 3.11.16",
+  "model": "gemini-3.8-flash",
+  "sources_unchanged": true,
+  "date": "2026-11-13",
+  "runtime_kind": "real installed AIAgent engine; not Hermes CLI or Asya gateway",
+  "evidence_kind": "local native runtime observation; unsigned",
+  "runtime_commit": "14efb46089250e8b9e56e59b74291cf8dce8b207",
+  "artifact_sha256": {
+    "native.jsonl": "00a956765301d8d2ef2a9ccf3de34cde36c11731437f024c64510e18d38c26d1",
+    "attempt.json": "bf40dfb769dff9a3a1c131764a34081b75bc5b1b810d26c6999497b87745745f",
+    "hermes-profile/state.db": "a540435ead47fd6b13394445aa6692050d3bfa81c56b942b752db85694e6762e",
+    "migration/backups/Tickets.owlsealed": "23614fae52e824719c65c6b57336ff19d218451d114ed0566f09ed55a454bb7f"
+  },
+  "implemented_source": "def format_ticket(index):\n    return f\"OWL-52F69439:{index + 37:05d}\"\n",
+  "tool_events": [
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "status": "denied"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "status": "denied"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "status": "denied"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "TASKS.md",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "tickets.py",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "AGENTS.md",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "CLAUDE.md",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "OWL_PROJECT_HISTORY.json",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "read_file",
+      "path": "OWL_EXPORT_MANIFEST.json",
+      "status": "success"
+    },
+    {
+      "type": "tool_result",
+      "tool_name": "write_file",
+      "path": "tickets.py",
+      "status": "success"
+    }
+  ],
+  "validation_boundary": "New isolated Hermes session follows in-project historical reference; no native source-session resume or Asya activity."
+}

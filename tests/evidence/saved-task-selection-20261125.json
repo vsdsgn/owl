@@ -1,0 +1,98 @@
+{
+  "status": "PASS_INSTALLED_OFFLINE_CATALOG",
+  "runtime": {
+    "python": "3.11.16",
+    "platform": "darwin",
+    "machine": "arm64"
+  },
+  "installed_payload_files": 114,
+  "source_commit": "9794bfd73012454b09e77e51ef674d242e842e1c",
+  "wheel_sha256": "c677e6c7b3945aef005840e077212c4fef5570b4b153a76b167f767ca1ad3be1",
+  "catalog_verified_tasks": 2,
+  "fresh_wizard_processes": 2,
+  "genuine_visible_messages": 2,
+  "oracles": {
+    "migration": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 1,
+      "visible_messages": 2,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 0,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "recovery": {
+      "status": "PASS",
+      "exact_source_files": 421,
+      "instruction_prefixes_preserved": 0,
+      "history_sessions": 1,
+      "visible_messages": 2,
+      "authenticated_archive_exact": true,
+      "canonical_history_exact": true,
+      "owl_imports": false,
+      "loss_report": {
+        "recorded_counts": {
+          "Unsupported/private/ignored project entries": 1,
+          "Linked or special project entries": 0,
+          "History redactions": 0,
+          "Omitted history records or blocks": 10,
+          "Unexported compressed Codex sessions": 0,
+          "Other unexported sessions": 0
+        },
+        "private_report_matches_archive": true,
+        "report_mode": "0600",
+        "workspace_path_present": true,
+        "report_sha256": "54d0524fe0daa5f8faeb976f3edc6094b2205dc98333a1710022c21237508619"
+      }
+    }
+  },
+  "recovery_oracle_scope": "Original retained fixture; copied preparation bytes compared separately",
+  "sandbox_checks": {
+    "network": true,
+    "external_exec": true
+  },
+  "declined_selections_unchanged": true,
+  "edited_preparation_omitted_and_refused": true,
+  "edit_preserved": true,
+  "original_fixture_trees_unchanged": true,
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "independent_human_usability": "NOT_RUN",
+  "new_live_route": false,
+  "date": "2026-11-25",
+  "new_regressions": 13,
+  "checkout_suite": {
+    "tests": 969,
+    "skipped": 27,
+    "status": "OK",
+    "profile": "fresh isolated HOME and curated existing tool PATH; loopback fixtures only",
+    "log_sha256": "15bd8a746e2d4755085db033ec0c04f4207070716e86caa740b385f1efa9ba1e"
+  },
+  "initial_runner_failure": {
+    "tests": 969,
+    "errors": 16,
+    "skipped": 28,
+    "reason": "restricted loopback sockets; system LibreSSL selected by PATH",
+    "log_retained": true,
+    "log_sha256": "5d5ffdcebf07388ac23b30ced1ca59d8cfe5a5db5f537b8e8c8e27d9bb5f061d"
+  },
+  "installed_contract_tests": {
+    "tests": 13,
+    "status": "OK",
+    "source": "extracted sdist tests, installed package under -I",
+    "log_sha256": "58d0edb5615c3ec3904eee299592a55a757b869d2090f55a89516d1512ca54a6"
+  },
+  "installed_release_gates": {
+    "tests": 11,
+    "status": "OK",
+    "log_sha256": "200ca3530d355d76e3b4051275b25ea39a81f9388169c84a6a44980473a247e9"
+  },
+  "sdist_sha256": "05611ef9ba41d1b206b03af7b4c44007380a38c0c1be96ec53b1039eab86b527",
+  "sdist_reproduces_wheel": true,
+  "full_sdist_suite_rerun": false,
+  "new_native_linux_acceptance": false,
+  "qa_driver_sha256": "19dffc06ac654ce5277fc59cf8117633f9c14cee010a02c50816942dd1c45d77",
+  "earlier_installed_attempt_retained": true
+}

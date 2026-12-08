@@ -1,0 +1,23 @@
+{
+  "status": "LIVE_TASK_PASS",
+  "recipient_workspaces": 2,
+  "native_session_resumed": false,
+  "model_invocations": 1,
+  "recipient": "opencode",
+  "history_read_observed": true,
+  "independent_cases_passed": 3,
+  "only_changed_file": "tickets.py",
+  "reported_cost_usd": 0,
+  "native_version": "1.19.5",
+  "sources_unchanged": true,
+  "date": "2026-11-13",
+  "model": "opencode/beam-free",
+  "evidence_kind": "local native runtime observation; unsigned",
+  "artifact_sha256": {
+    "native.jsonl": "e6cb5ff76ce50d40278407fc55fe5299ca71e8b4746864b1d53597053cb928ee",
+    "attempt.json": "0ea22c1c8db929d64f40ca663a6c306bb02c215f0534767878bc3b344e144143",
+    "migration/backups/Tickets.owlsealed": "7f8c2d3176d32ecd2f147fb55455de419f1d0bf1b27dfda16110204578dd21d0"
+  },
+  "implemented_source": "def format_ticket(index):\n    return f\"OWL-1235EB6E:{index + 37:05d}\"\n",
+  "validation_boundary": "Explicit local instruction read; observed successful history read; independently checked edit; no native session restoration."
+}

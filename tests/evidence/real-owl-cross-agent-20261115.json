@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned genuine native source histories, real OWL copies and clean installed recipient wizard execution",
+  "source_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+  "runs": [
+    {
+      "status": "REAL_OWL_HANDOFF_PASSED",
+      "direction": "codex-claude",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": true,
+      "verified_recipient_workspaces": 2,
+      "changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "native_session_resumed": false,
+      "independent_history_decision_cases": 3,
+      "source_client": "codex",
+      "recipient_client": "claude",
+      "source_client_version": "0.153.0",
+      "recipient_client_version": "2.1.323",
+      "source_checkout_files": 376,
+      "imported_native_history_sessions": 1,
+      "imported_visible_messages": 5,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "source_test_sha256": "195abb2a5fac2f1be587418a70c86194fefb79b986c2433ff0fee26a2b53d40a",
+      "source_native_session_copied_byte_for_byte": true,
+      "source_regression_tests": 2,
+      "artifact_sha256": {
+        "install.log": "06779641d657a7a69d9ed311ca1193b41b5bb3b451146bc050f5577d3cbf82a4",
+        "terminal.log": "e9da393e04231e6a8fedcaf35b6733fa3f38717041c2d05e8820d1933922e70a",
+        "baseline-tests.log": "fc67a659c55aa983abdc07f54068c7bc9c9bd896fb5a22665886a9c31bcf25a5",
+        "recipient-tests.log": "58a56a5b7845f391e41f3b158de5dfbcddc894dfe65f2fb3805d7927d5ab98a0",
+        "independent-history-decision.log": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "source_evidence_sha256": {
+        "stdout.log": "c583f310bbe5b2a1aa38eadf6e650d3abaa63f9e5617beed757a7637b93fc3aa",
+        "stderr.log": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "installed_module_sha256": {
+        "native_continuation.py": "bf3f693208add3a8c83cf7e69c81faf9a2df68ba529733fc94c312326fd44801",
+        "quickstart.py": "9ddd1435ad81ec998c14e2d237b7217dacd3970211af64608a26705fcb454203",
+        "connect_manager.py": "21ed2b0ad897e02583c3205f45f9e61f0935614279be40927717ac2cad583b1c"
+      },
+      "migration_artifact_sha256": {
+        "projects/backups/OWL.owlsealed": "ffefaae4e6712fd33cc6192e52c588c1b9cbd8693745025aa7cbd3287d767078",
+        "continuation/source.owltransfer": "742841d602f39864b7e22ceb4820ac5257485532e6e0238d7e8868f02883d88c",
+        "continuation/run/evidence/receipt.json": "b0047ab3bc624dec483882756e2d2cc55d45d915bc6b41b3501fe3050fdc44f5",
+        "continuation/run/evidence/stdout.log": "3b510b8a4f07e452b4995092d0b7d3633eb3bbaf323f0a0b469b359efc4d717a",
+        "continuation/run/evidence/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "continuation/run/workspace/workledger/native_continuation.py": "ce87f3779db605ec33d713285f20f416ca7e804adc276f28a1c757bd53838ebe"
+      },
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 1666,
+        "response_sha256": "42bfc6c15c8392e0e1ddde3c3464941d5b6f6a784db26e56b431c238e138f0f5",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "claude",
+        "task_completion_independently_verified": false
+      },
+      "history_decision_present_in_imported_visible_messages": true
+    },
+    {
+      "status": "REAL_OWL_HANDOFF_PASSED",
+      "direction": "claude-codex",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "32b0eef2d5197a799f74d747c9076c52036f58e5c3657e6f35839dd79efcc496",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": true,
+      "verified_recipient_workspaces": 2,
+      "changed_files": [
+        "workledger/quickstart.py"
+      ],
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "native_session_resumed": false,
+      "independent_history_decision_cases": 10,
+      "source_client": "claude",
+      "recipient_client": "codex",
+      "source_client_version": "2.1.323",
+      "recipient_client_version": "0.153.0",
+      "source_checkout_files": 376,
+      "imported_native_history_sessions": 1,
+      "imported_visible_messages": 2,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "source_test_sha256": "cb8b5b6ccf05664bc3e7154b0322b5ce96dd7210f6d65adfc2153e3ea8475042",
+      "source_native_session_copied_byte_for_byte": true,
+      "source_regression_tests": 14,
+      "artifact_sha256": {
+        "install.log": "61db744af75a589ec67ec6bee8d9f4317b662d141c38c6b70b281a531eb17e30",
+        "terminal.log": "ecd2b678955f84112382ceadc01b6efd279b41472e7341590e52d9a45ccbd8c8",
+        "baseline-tests.log": "228a421a8159f240759eb07b2d32b65fa117ec8b986d4ffe70371825d1d57f55",
+        "recipient-tests.log": "ac6e9da8bd627c0143d4f0935a2191f667799eff6766b01790f29565bc679b61",
+        "independent-history-decision.log": "a4874fc655f3594d92e0768b78adfe731bc628498fbecb24e05313c9fd1aa26f"
+      },
+      "source_evidence_sha256": {
+        "stdout.log": "ca171c0b058778e759050c20983769d6416b90958578e5b1210fc695ea545470",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "installed_module_sha256": {
+        "native_continuation.py": "cb9ef2f639d1c3b5d8e78b92516b3ba0d13d44920196cb0f6f28e1a6605f4b7e",
+        "quickstart.py": "9ddd1435ad81ec998c14e2d237b7217dacd3970211af64608a26705fcb454203",
+        "connect_manager.py": "21ed2b0ad897e02583c3205f45f9e61f0935614279be40927717ac2cad583b1c"
+      },
+      "migration_artifact_sha256": {
+        "projects/backups/OWL.owlsealed": "5dd8175f47f25a7fb888c2929a9fbfa8d0cf15b9ed484f2e8dbf1a5dae06b1a5",
+        "continuation/source.owltransfer": "6fe975453c21c863750e4a1fd6695bdc548455484ba5a8d843a44c01a9758770",
+        "continuation/run/evidence/receipt.json": "bf71455396d68dca9a5ad499fdb670d1f5765005013bea3c5ec600f59e3900be",
+        "continuation/run/evidence/stdout.log": "ec51768d0cb1c0682ad4bee25055185b193b761fb829395afb0f2701473c2880",
+        "continuation/run/evidence/stderr.log": "57328bc8a85fe89b926633c2fe015811b7dddb2f6255a1e0ba468a5dab0bb43b",
+        "continuation/run/workspace/workledger/quickstart.py": "e35d78e5c3c231205f65203c5a9febe63a435eeaa8c9b540560fffbcbf3f50f1"
+      },
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 333,
+        "response_sha256": "b5a6d8e951aa630b26e9665d66521495a90eb9827ea7c04f04215128547e25c2",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "codex",
+        "task_completion_independently_verified": false
+      },
+      "history_decision_present_in_imported_visible_messages": true
+    }
+  ],
+  "failed_attempts": [
+    {
+      "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+      "reason": "Claude reached max turns (5)",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 1,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+        "target": "claude",
+        "task_completion_independently_verified": false
+      },
+      "artifact_sha256": {
+        "terminal.log": "db7d2b30ce1830b5da0869bfed150c49a3d401d50e991fbd8a51be7eb042f228",
+        "install.log": "b43efad38a4c3ab32c28a7b140f8bcba43a563e52c5490fe8ef07e63bf88faae"
+      },
+      "receipt_sha256": "a37197c3b5898d0cd9ec95f7b542decb09b4d2554b3dd8103f0a866987e08f22",
+      "stdout_sha256": "169266a432c24445a0657017d279ee84abb7006788e7e19fe52879e9ec5d810d",
+      "preserved_without_replay": true,
+      "subsequent_attempt": "fresh migration with max turns 12"
+    }
+  ],
+  "local_validation": {
+    "test_count": 733,
+    "skipped": 22,
+    "status": "OK",
+    "suite_log_sha256": "962ff2b26f9d23ab98229b584bff2b368fb3e77653685a3abc676a142347646d"
+  },
+  "native_task_invocations": 5,
+  "billing": "Two source tasks, two successful recipients and one bounded failed recipient; multiple provider requests possible per native task; dollar costs unavailable.",
+  "limitations": [
+    "Only supported static project files and visible native messages transfer.",
+    "No native source-session identity, tools, hidden reasoning, credentials or automation restoration.",
+    "New sessions on isolated OWL copies; no existing private/corporate source histories were selected.",
+    "Installed hashes are recorded per actual attempt; final integrated patches were checked by the complete local suite."
+  ]
+}

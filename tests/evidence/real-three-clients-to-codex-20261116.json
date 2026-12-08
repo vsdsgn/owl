@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-16",
+  "evidence_kind": "local unsigned real native source tasks and clean installed PTY wizard continuation in Codex",
+  "source_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+  "versions": {
+    "gemini": "0.67.0",
+    "opencode": "1.19.5",
+    "hermes_runtime_entry_sha256": "6e1adae1e73ce67121d4ec380a5b66b8fb84f02dd8004b3a9988c39660139417"
+  },
+  "successful_runs": [
+    {
+      "source": "gemini",
+      "target": "codex",
+      "acceptance_status": "PASS",
+      "result": {
+        "status": "REAL_REVERSE_HANDOFF_PASSED",
+        "source": "gemini",
+        "target": "codex",
+        "source_native_store_unchanged": true,
+        "source_project_unchanged": true,
+        "source_native_sha256": "00430124613d3e6b5dfead702c18d5ec794df4fe5d7d282b0578c7111d20737d",
+        "history_only_agreement_preserved": true,
+        "source_tests_passed": true,
+        "independent_cases_passed": 3,
+        "verified_recipient_contexts": 2,
+        "imported_history_sessions": 1,
+        "changed_files": [
+          "tests/test_reverse_pending.py",
+          "workledger/native_continuation.py"
+        ],
+        "new_files": [],
+        "pty_wizard": true,
+        "installed_package_used": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false
+      },
+      "visible_messages": 3,
+      "losses": {
+        "native_session_metadata": 1,
+        "journal_metadata_updates": 23,
+        "superseded_message_revisions": 10,
+        "reasoning_records": 4,
+        "tools_or_nonpublic_records": 10,
+        "non_text_blocks": 10
+      },
+      "source_projection_fingerprint": "00430124613d3e6b5dfead702c18d5ec794df4fe5d7d282b0578c7111d20737d",
+      "source_fingerprint_kind": "native-file-bytes",
+      "source_store_bytes_sha256": "00430124613d3e6b5dfead702c18d5ec794df4fe5d7d282b0578c7111d20737d",
+      "source_project_files": 376,
+      "source_tests_passed": 6,
+      "baseline_failure_summary": "FAILED (failures=5)",
+      "test_changes_reviewed": "Public CLI rejection/model-not-called and preservation checks added",
+      "installed_module_sha256": {
+        "native_client_stores.py": "ae7d60185b844ca0c688c9c014643d1a507227a8855192919b791216f01f760d",
+        "native_session_auto.py": "7e856540ea25d2fa2ca1af4dd6c5d77805785a33d3b095e037d022f4e5743382",
+        "unified_transfer.py": "8cd7b2283631fc5a16b08b56236237affaab7940b5aa1f2cf679c08be52717de",
+        "native_continuation.py": "dc4845805dca1fe91c7100d189503a7da382bc0cb22efd494d2f6cd0ef28dc84"
+      },
+      "artifact_sha256": {
+        "archive": "05a55da3daebbefb5b393e9cf047847865b9f68068be0ef58be866b0352ff692",
+        "backup": "36bc691e742e46b278182e986e849ad7872f1a0861904c2b6e339fde6b0e5910",
+        "context": "45d03d95a2d1556fe35b4475c1750c476be6c9f422824dc288da02670698d238",
+        "history_view": "f2ce4b4cb3dc8c7b50a1f401d8074176ac888b221994f6291e81ee666bcaeb53",
+        "receipt": "7dcba60c18140f0dfda6ba190bb0fbfcd26e436c979d486413e06427637e9191",
+        "terminal": "9846f1d48ebb250247f2e1841bfc142f840602ea3ee687ceb5ba318d97c3dc88",
+        "source_stdout": "7989cfdcd7917f82b3c41a0444390dae5b3412a8d6cd2e67bb3589837403de7e",
+        "source_stderr": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+        "baseline_tests": "7388f819b5249537a9d7533f16d6e8bcc22194dfac7aa18a462d92af83bbc3dc",
+        "recipient_tests": "2f4ace015f05341794ee5d82e9ecc479f4b5aacb88497505f46b8ce252c3ff0c",
+        "independent_checks": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "final_reader_matches_live_transferred_messages": true,
+      "source_archive_verified": "VERIFIED_UNIFIED_OWL_TRANSFER"
+    },
+    {
+      "source": "opencode",
+      "target": "codex",
+      "acceptance_status": "PASS",
+      "result": {
+        "status": "REAL_REVERSE_HANDOFF_PASSED",
+        "source": "opencode",
+        "target": "codex",
+        "source_native_store_unchanged": true,
+        "source_project_unchanged": true,
+        "source_native_sha256": "06a46565d471e9d1027aa928469f7333f966c6e29daae20863426affbbe45284",
+        "history_only_agreement_preserved": true,
+        "source_tests_passed": true,
+        "independent_cases_passed": 3,
+        "verified_recipient_contexts": 2,
+        "imported_history_sessions": 1,
+        "changed_files": [
+          "tests/test_reverse_pending.py",
+          "workledger/native_continuation.py"
+        ],
+        "new_files": [],
+        "pty_wizard": true,
+        "installed_package_used": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false
+      },
+      "visible_messages": 2,
+      "losses": {
+        "native_session_metadata": 1,
+        "non_text_parts": 44,
+        "nonfinal_or_nonpublic_messages": 10
+      },
+      "source_projection_fingerprint": "abb3e1015686a543ebe523a0c1ce559c8f281584e101e9b69b8bca343afca976",
+      "source_fingerprint_kind": "selected-visible-session",
+      "source_store_bytes_sha256": "06a46565d471e9d1027aa928469f7333f966c6e29daae20863426affbbe45284",
+      "source_project_files": 376,
+      "source_tests_passed": 3,
+      "baseline_failure_summary": "FAILED (failures=2, errors=1)",
+      "test_changes_reviewed": "Corrected public_cli.main expectation to exit 2; retained model-not-called and added preservation check",
+      "installed_module_sha256": {
+        "native_client_stores.py": "ae7d60185b844ca0c688c9c014643d1a507227a8855192919b791216f01f760d",
+        "native_session_auto.py": "7e856540ea25d2fa2ca1af4dd6c5d77805785a33d3b095e037d022f4e5743382",
+        "unified_transfer.py": "8cd7b2283631fc5a16b08b56236237affaab7940b5aa1f2cf679c08be52717de",
+        "native_continuation.py": "dc4845805dca1fe91c7100d189503a7da382bc0cb22efd494d2f6cd0ef28dc84"
+      },
+      "artifact_sha256": {
+        "archive": "328f3dc7226e26c62fdf1ed1fadb9cc045ed6e33f4e4d4546910c04c0d0fc0d0",
+        "backup": "f751aa76e804739eff7af70fb6010c45c61e29e8752706c16b443a6a532028b5",
+        "context": "6a5527a0d0ae271b252acf8fb705a5a8f67a33b76b18752e4e2629c79d55cb3b",
+        "history_view": "bba877ffb1ad960b6a86cf05f276d86ceb95eb073ae7efe12868a7e677c024aa",
+        "receipt": "b1fbfe488a99f121b6cbaa88c27e1503c090802df9db65c4a60fe13358182937",
+        "terminal": "75ad54e05b986c36a03368d67256e6a039e34e3b71a6f5a8f5b42d23f69bbed5",
+        "source_stdout": "2223d140f8eebd6306ac7d649ecde6c374db5e673ed30c3a1b550a4340807fc4",
+        "source_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "baseline_tests": "bdca4f02c7cda445cf986bf0625cde8360743460a1cd57e073a6b6cf206c13d5",
+        "recipient_tests": "1725d5f3d44b372248a4d88403e1b8c853d31bcd3116a987a31e9b41d1a61976",
+        "independent_checks": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "final_reader_matches_live_transferred_messages": true,
+      "source_archive_verified": "VERIFIED_UNIFIED_OWL_TRANSFER"
+    },
+    {
+      "source": "hermes",
+      "target": "codex",
+      "acceptance_status": "PASS",
+      "result": {
+        "status": "REAL_REVERSE_HANDOFF_PASSED",
+        "source": "hermes",
+        "target": "codex",
+        "source_native_store_unchanged": true,
+        "source_project_unchanged": true,
+        "source_native_sha256": "9947207788fc4c7cfd16e8759cf0970945c0271b3d21d7134505047401cf766b",
+        "history_only_agreement_preserved": true,
+        "source_tests_passed": true,
+        "independent_cases_passed": 3,
+        "verified_recipient_contexts": 2,
+        "imported_history_sessions": 1,
+        "changed_files": [
+          "tests/test_reverse_pending.py",
+          "workledger/native_continuation.py"
+        ],
+        "new_files": [],
+        "pty_wizard": true,
+        "installed_package_used": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false
+      },
+      "visible_messages": 2,
+      "losses": {
+        "native_session_metadata": 1,
+        "tools_or_nonpublic_records": 12
+      },
+      "source_projection_fingerprint": "c5762884b6bb65099942d08762655f650f67b2e6a4d2151f7cca7dfa9463fd47",
+      "source_fingerprint_kind": "selected-visible-session",
+      "source_store_bytes_sha256": "9947207788fc4c7cfd16e8759cf0970945c0271b3d21d7134505047401cf766b",
+      "source_project_files": 376,
+      "source_tests_passed": 3,
+      "baseline_failure_summary": "FAILED (failures=3)",
+      "test_changes_reviewed": "Public CLI rejection/model-not-called and preservation checks added",
+      "installed_module_sha256": {
+        "native_client_stores.py": "ae7d60185b844ca0c688c9c014643d1a507227a8855192919b791216f01f760d",
+        "native_session_auto.py": "7e856540ea25d2fa2ca1af4dd6c5d77805785a33d3b095e037d022f4e5743382",
+        "unified_transfer.py": "8cd7b2283631fc5a16b08b56236237affaab7940b5aa1f2cf679c08be52717de",
+        "native_continuation.py": "dc4845805dca1fe91c7100d189503a7da382bc0cb22efd494d2f6cd0ef28dc84"
+      },
+      "artifact_sha256": {
+        "archive": "291cc54c9d5b2737786066063d8339594e012b5682c82ba75741923c6de48d3c",
+        "backup": "0b6527507253c11594260d7c9f553f331e9d147f60a5bd9b157669d35bea6e37",
+        "context": "df9be298ea9d0ea2879ec59d59c8b4b0374d5338a640988b04a7784e47ff3ead",
+        "history_view": "9e7fb79c83944c8a8b4fb75a0d0c9e17c500d3c8957bd1b50d20384cbc04c3f0",
+        "receipt": "7bb735a781fef6518b5ed5d1d2072a7fbf9447f19c3bc59d290bdc930f05b42e",
+        "terminal": "496166d51552895e1fb72cc60ab564c6403851ee341dc279bd3eb1354f74018d",
+        "source_stdout": "a36c06ec3301aa10329cb04698032286e2cb14f41f98e8612de7ef26e47bb6b4",
+        "source_stderr": "c80f889d8181c8b917c9604359fd59130a3c99c22166cf5aac596e3ed0abd418",
+        "baseline_tests": "d94e6e45a075d9d61f105f277c5dcd3eada98d965339dd4609a08a14d3c8c12f",
+        "recipient_tests": "fa4562dec13ee1ef80fcc593a80de040297f63892c4ca36edbf7538591ed085f",
+        "independent_checks": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "final_reader_matches_live_transferred_messages": true,
+      "source_archive_verified": "VERIFIED_UNIFIED_OWL_TRANSFER"
+    }
+  ],
+  "native_source_invocations": 3,
+  "native_recipient_invocations": 3,
+  "independent_history_cases_total": 9,
+  "billing": "Three source and three recipient CLI task invocations; each can make multiple model requests. OpenCode used beam-free without provider credentials; dollar costs unavailable.",
+  "limits": [
+    "Fresh Codex sessions using supported visible history; original native IDs, tools, reasoning, credentials and automations are not restored.",
+    "Only these new isolated OWL projects and native stores selected; source bytes preserved; Asya and corporate data untouched.",
+    "Installed runs predate final scope/part-link hardening; final readers independently reproduce exactly the transferred messages without model calls; offline regressions cover hardening.",
+    "SQLite source projection fingerprint hashes selected visible text and losses, not entire database bytes. Separate raw source store hashes are QA-only evidence.",
+    "OpenCode wrote one incorrect public CLI exception assertion; recipient corrected it without weakening meaningful rejection checks. Real regression test counts are not an unmodified-source-tests claim."
+  ],
+  "local_validation": {
+    "tests": 765,
+    "skipped": 22,
+    "status": "OK",
+    "new_regressions": 20,
+    "suite_log_sha256": "8e5105c6dbf22cb9bea47b2fda09b3a917a20222ece3096b5899fcf389bbf9f2",
+    "final_module_sha256": {
+      "native_client_stores.py": "25c8635dd01820fc9ee8ec5a4d1bd4b81371b73c0a3ca9ffb78b3422fd556d2c",
+      "native_session_auto.py": "7e856540ea25d2fa2ca1af4dd6c5d77805785a33d3b095e037d022f4e5743382",
+      "unified_transfer.py": "c430da90ec37b39f4fbd4299cb613da2e6a900e849dee40f07c6a2417fc87ae1",
+      "native_continuation.py": "dc4845805dca1fe91c7100d189503a7da382bc0cb22efd494d2f6cd0ef28dc84"
+    }
+  }
+}

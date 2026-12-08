@@ -1,0 +1,16 @@
+ARG PYTHON_VERSION=3.11
+ARG NODE_IMAGE=node:22-bookworm-slim
+ARG PYTHON_IMAGE=python:${PYTHON_VERSION}-slim-bookworm
+FROM ${NODE_IMAGE} AS node
+FROM ${PYTHON_IMAGE}
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm && ln -s ../lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx
+RUN ulimit -c 0 && npm install --global --no-audit --no-fund opencode-ai@1.19.5
+RUN python -m pip install --no-cache-dir --index-url https://pypi.org/simple build wheel 'setuptools>=68' cryptography==48.0.1
+RUN useradd --create-home --uid 1000 tester && mkdir /acceptance && chown tester:tester /acceptance
+COPY --chown=tester:tester install.sh manifest.json open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl open_work_ledger_bootstrap-0.2.0rc1.tar.gz source-task-original-rc1.tar.gz /delivery/
+USER tester
+ENV HOME=/home/tester PIP_CONFIG_FILE=/dev/null PIP_DISABLE_PIP_VERSION_CHECK=1 PYTHONDONTWRITEBYTECODE=1
+WORKDIR /acceptance
+CMD ["sleep","infinity"]

@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.owlpack
+*.owlpack.sig
+*.sig
+*.log
+state/
+secrets/
+
+# Synthetic Shunt test outputs from the existing main branch.
+/experiments/shunt/fixtures/
+/experiments/shunt/artifacts/
+
+# Workflow requires GitHub OAuth workflow scope; keep local until authorized
+.github/workflows/

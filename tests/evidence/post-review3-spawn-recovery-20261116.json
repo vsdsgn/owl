@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-16",
+  "status": "POST_REVIEW3_DEVELOPMENT_PATCH_LOCALLY_VERIFIED",
+  "pr": 41,
+  "baseline_head": "c8a8bb2592315309fc7858aa24dc775650168c7d",
+  "last_live_accepted_candidate": "0.2.0rc1-review3",
+  "baseline_bundle_unchanged": true,
+  "development_source_commit": "b003f6797f6b349914c1556dade82f111202fa74",
+  "manifest": {
+    "schema": "owl-release-candidate-1",
+    "source_commit": "b003f6797f6b349914c1556dade82f111202fa74",
+    "version": "0.2.0rc1",
+    "source_snapshot": "git archive; untracked files excluded",
+    "sdist_reproduces_wheel": true,
+    "source_test_suite_passed": true,
+    "dependency_wheels_included": false,
+    "python": "3.11.16",
+    "platform": "darwin",
+    "artifacts": {
+      "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+      "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "71fab5788fbf24a20bb7a012cfdec851c3983e9b8e4464967305c15d64508a18",
+      "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "3cdebbe6f5a52062b5cb3db901f3290d7f37bacb71be3c3ec99f6316be74d4af"
+    },
+    "hosted_ci_verified": false,
+    "native_session_restoration_claimed": false
+  },
+  "artifacts_directory": "dist/owl-post-review3-spawn-recovery-final",
+  "artifact_checksums_sha256": "06146e5e5ae122b537a8c437409a4d3281c3bedbaf4c56e13095010c4e760367",
+  "changed_product_payload_files": [
+    "workledger/continuation_clients.py",
+    "workledger/native_continuation.py",
+    "workledger/quickstart.py"
+  ],
+  "installed_payload": {
+    "installed_product_files": 110,
+    "retained_receipt": {
+      "model_calls": 0,
+      "native_process_started": false,
+      "os_errno": 8,
+      "provider_call_attempted": false,
+      "reason": "Native executable could not start (OS error 8). Check the CLI installation and launch limits.",
+      "schema": "owl-native-continuation-1",
+      "setup_failure": "native_process_not_started",
+      "source_archive_sha256": "176be9ad3e120132d66b96a1bf9370cacac5e5f5dc35eca4deac7005e9a7e115",
+      "status": "NATIVE_CLIENT_SETUP_REQUIRED",
+      "target": "opencode"
+    },
+    "diagnostics_sha256": {
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt.json": "9e4524a0cc1cae351adcb9ed64b771b8d2409a60a9edd04b4ea0b2e28772ce01"
+    }
+  },
+  "full_sdist_suite": {
+    "macos": {
+      "tests": 847,
+      "skipped": 23,
+      "status": "OK"
+    },
+    "linux_arm64": {
+      "tests": 847,
+      "skipped": 26,
+      "status": "OK"
+    },
+    "new_tests_since_review3": 11,
+    "macos_extra_skip": "Linux-only real E2BIG test; 22 existing legacy opt-ins",
+    "linux_skip_groups": {
+      "legacy_opt_ins": 22,
+      "optional_age_cli_absent": 4
+    }
+  },
+  "review3_kernel_blocker": {
+    "status": "OLD_BLOCKER_REPRODUCED",
+    "os_exec_refused": true,
+    "pending_blocked": true,
+    "model_requests": 0
+  },
+  "current_kernel_recovery": {
+    "status": "SPAWN_RECOVERY_VERIFIED",
+    "os_exec_refused": true,
+    "pending_available_after_refusal": true,
+    "recovered_local_fixture": true,
+    "diagnostics_retained": true,
+    "completed_call_replay_denied": true,
+    "model_requests": 0
+  },
+  "installed_pty_wizard": {
+    "status": "PASS",
+    "verified_recipient_workspaces": 4,
+    "independent_cases_passed": 3,
+    "continuation_status": "NATIVE_AGENT_RESPONDED",
+    "new_files": [
+      "src/tickets.py"
+    ],
+    "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+    "recovered_after": "NATIVE_CLIENT_SETUP_REQUIRED",
+    "reused_verified_transfer": true,
+    "new_backup_password_prompt": false,
+    "native_process_started_before_recovery": false,
+    "launch_diagnostics_retained": true,
+    "clean_install": true,
+    "installed_package_used": true,
+    "pty_wizard": true,
+    "fixed_wheel_sha256": "71fab5788fbf24a20bb7a012cfdec851c3983e9b8e4464967305c15d64508a18",
+    "update_tested": true,
+    "native_client": "deterministic subprocess fixture",
+    "target": "opencode",
+    "live": false,
+    "sources_unchanged": true,
+    "passphrase_hidden": true,
+    "history_content_not_echoed": true,
+    "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+    "passphrase_entry_count": 1
+  },
+  "real_native_cli_probe": {
+    "status": "PASS",
+    "real_kernel_e2big_classified_before_native_exec": true,
+    "real_opencode_version_after_clearing_bad_environment": "1.19.5",
+    "model_inference": false,
+    "container_network": "none"
+  },
+  "linux_container_isolation": "\"none\" [] \"tester\" [\"ALL\"] [\"no-new-privileges\"]",
+  "external_model_acceptance_added": false,
+  "existing_cross_client_routes": "14/20 unchanged",
+  "replay_boundary": "Only known exec errno attributed to command[0] during Popen construction is typed as no executable started. Unknown constructor errors, other filenames, timeout, wait/cleanup errors, process exit and canonical evidence remain non-replayable. No historical receipts unlock evidence.",
+  "qa_corrections": [
+    "Offline fake-client PATH is now exclusive; OS path search may otherwise fall through after an invalid executable.",
+    "Two discarded initial PTY probes timed out without a captured response before PATH isolation was corrected. They may have reached the installed OpenCode via fallback; provider activity was not verified. No personal credentials were forwarded by the launcher, whose selected route was opencode/beam-free. These probes are not offline or model acceptance evidence.",
+    "Initial macOS sandbox suite had eight localhost bind errors; rerun with loopback permission exposed a PTY EOF/exit cleanup race. A short reap grace and unconditional transcript preservation fixed QA; final full suite passes."
+  ],
+  "scope": "Validated Linux tests use network none and local subprocess fixtures. Genuine OpenCode is checked only via --version, including real E2BIG before exec; no inference claim. Review3 remains the last real task acceptance.",
+  "local_log_sha256": {
+    "macos_verified_suite": "039b1fecb6e59753e68b9fdd5ef3e1453e9105dd988fc06f4603dbda3f53ccb3",
+    "linux_suite": "1c40dfb784d3261fe4357ff2342396a7882f1b3f3a9d3f4c4062124d4e8bceb6",
+    "installed_wizard": "d54c6c5acec240c19a56bd26cc58d783b01ebceca108155d7d137f97427c3a63",
+    "old_probe": "67831cd97e04ffe4ceeadf683c7bce5951bf710484d7eae34a6a3855d9df32f1",
+    "current_probe": "b1c4d7895aad7d109395f8dfda1a83f692be4653c3db0586e32271b94c48a670",
+    "real_cli_version": "d373eb07e6ad8d02773daedb5c5ac7f45abe8ae3fcb0433c817372343b53474f",
+    "blackbox_probe_code": "54e3af5b3ca3025dab47a6d162d4bd60c08325c4be36ffdc48547da364c38835",
+    "native_version_probe_code": "060ff0337b936da8d1753523f05ae74cac85d5f131363b9a698fcbf51e3e3421"
+  },
+  "hosted_ci": "deferred; no hosted dispatch/rerun; skip-ci commits",
+  "main_merged": false,
+  "release_or_deploy_performed": false,
+  "owner_gates": [
+    "Unfamiliar-user/loss acceptance",
+    "Explicit owner decision to resume hosted CI",
+    "Explicit authorization before merge/release/deploy",
+    "Separate agreed budget before any new paid API testing"
+  ]
+}

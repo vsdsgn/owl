@@ -1,0 +1,58 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-12-08",
+  "status": "NOT_RUN_KEY_CAP_PREFLIGHT_BLOCKED",
+  "authorization": {
+    "total_usd": 5,
+    "max_inference_post_attempts": 3
+  },
+  "masked_local_key_setup_complete": true,
+  "key_file_permissions_verified": true,
+  "preflight": {
+    "limit": 25,
+    "limit_reset": "monthly",
+    "include_byok_in_limit": false,
+    "is_management_key": false,
+    "is_provisioning_key": false,
+    "ready": false
+  },
+  "isolated_preparation": {
+    "source_sessions": 49,
+    "selected_original_messages": 1,
+    "selected_session": "66500eb4c2dafc79d863",
+    "selected_message": 473,
+    "original_source_fingerprint_matches": true,
+    "function_matches_current_checkout": true,
+    "request_bytes": 3080,
+    "full_history_sent": false,
+    "native_session_resumed": false,
+    "model_calls": 0
+  },
+  "inference_post_attempts": 0,
+  "automatic_retries": 0,
+  "provider_reported_task_cost_usd": null,
+  "model_output_or_edit_received": false,
+  "native_session_resumed": false,
+  "hosted_ci_started": false,
+  "account_key_settings_changed_by_owl": false,
+  "offline_budget_tests": {
+    "run": 6,
+    "result": "PASS",
+    "real_inference": false
+  },
+  "renewed_confirmation_preflight": {
+    "stored_key_limit": 25,
+    "stored_key_reset": "monthly",
+    "stored_key_byok_included": false,
+    "inference_post_reserved": false,
+    "inference_post_sent": false,
+    "same_settings_observed_after_owner_confirmation": true
+  },
+  "setup_fix": {
+    "replacement_supported": true,
+    "new_key_verified_before_replace": true,
+    "previous_key_preserved": true,
+    "new_local_key_tests_pass": 4,
+    "total_related_tests_pass": 10
+  }
+}

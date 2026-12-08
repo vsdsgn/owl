@@ -1,0 +1,91 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-12-08",
+  "status": "PASS_INSTALLED_WIZARD_API_THEN_CLI_REVIEW_APPLY",
+  "budget_package_commit": "0e75aaa",
+  "cli_wizard_commit": "d87c8cd",
+  "model": "anthropic/claude-haiku-5.5",
+  "accounting": {
+    "authorized_usd": 5,
+    "authorized_posts": 3,
+    "phase_posts": 1,
+    "phase_provider_reported_usd": "0.0010329",
+    "total_posts": 3,
+    "remaining_posts": 0,
+    "total_provider_reported_usd": "0.0032128",
+    "is_byok": false,
+    "prompt_tokens": 879,
+    "completion_tokens": 1890,
+    "automatic_retry": false
+  },
+  "source_scope": {
+    "sessions": 49,
+    "visible_messages": 2276,
+    "original_messages_sent": 1,
+    "original_session": "66500eb4c2dafc79d863",
+    "original_message": 473,
+    "full_history_uploaded": false,
+    "task_independently_discovered": false
+  },
+  "workflow": {
+    "installed_wizard_agent_supplied_answers": true,
+    "installed_main_cli_review_apply": true,
+    "review_sha256": "14231d578cf75c5d6289c39bd6b37011fde38f25a54b1f10a34a5d61b7f00cf9",
+    "separate_application_approval": true,
+    "generated_code_automatically_executed": false,
+    "native_session_restored": false,
+    "independent_human_or_pty_acceptance": false
+  },
+  "verification": {
+    "model_tests_unchanged_pass": 8,
+    "baseline_failures": 1,
+    "independent_oracle_pass": true,
+    "new_product_regressions": 19,
+    "full_checkout_tests_ok": 1031,
+    "full_checkout_skipped": 23,
+    "release_gates_pass": 11,
+    "entire_frozen_isolated_project_suite_claimed": false
+  },
+  "installation": {
+    "live_wheel_sha256": "36fcc511d1f2414ecb2227168a7f6a0d679d5e6731365264e2de044d66f41692",
+    "final_wheel_sha256": "935c415fc0a51dfba5c2e54a66c8c5e5334ecc292cb7eeb67f65cdd4a5cf26a4",
+    "final_only_python_module_delta": "pasted key-file path secret guard in workledger/openrouter_continuation.py",
+    "final_guard_tested_offline": true,
+    "fresh_offline_venv_entrypoint_prepares_real_history": true,
+    "matching_python_modules": 114,
+    "module_count_excludes_non_python_payload": true,
+    "daily_mac_launcher_updated": false,
+    "daily_mac_source": "dce727a"
+  },
+  "preservation": {
+    "original_preparation_unchanged_entries": 553,
+    "changed_live_workspace_files": [
+      "workledger/native_continuation.py"
+    ],
+    "added_live_workspace_files": [
+      "tests/test_openrouter_focus_cli.py"
+    ]
+  },
+  "resourcectl_background_used": true,
+  "hosted_ci_started": false,
+  "native_matrix": "14/20 unchanged",
+  "merge_release_deploy": false,
+  "private_evidence_sha256": {
+    "installed-live-proof.json": "a1a350568ce74c0125d8ef37aeb7fa671046237dbc650456a5609188a7bd3b9d",
+    "fresh-install-audit.json": "cd5836cc8142672e4cd5e4a2c162b392265bcd61e2356cffde8335257772e49e",
+    "release-full-tests.log": "27c841f0e8b0b5ac10fcaa36ac7a53c59be0ad2dceabceeaaa67793265b2ef62",
+    "release-gates.log": "3ca93dbbcaf7acd4a4a45c439db2506f8eb697f81b8de9c5c8f3cf127c248369",
+    "live-wizard.log": "5b216f5af67c1bfd811be226cf907130f8a4026b66ba111a746ce6d95158e197",
+    "installed-cli-review.log": "c3f7b5545039003dd18c9be298efec344cb1d436753e4e5c657b2947af3345e7",
+    "installed-cli-apply.log": "5739ca440a0077bec3ebf856c5a70cb4de4607151d1ecba66cca01900bfd8aaf",
+    "installed-red-tests.log": "66537aa96cc54541f0c4dbd40e187fef412d044d2d6c74fae2ca134caec0a3b1",
+    "installed-green-tests.log": "133449d6f429f0588126e0403937f271f33f90517460d5c4b39d69c2eeda0f25",
+    "installed-independent.log": "ca4e9bbfdb4d3afda3939c287b8fc6be10ab7aec231296865a56658ab77b2f35",
+    "fresh-install.log": "3334861cb64d1097f64f03370e9c3b0b5565f8cc2a9932f01b81975b0b98c451",
+    "fresh-entrypoint.log": "d7a67d6f68c653cb1bb644105b0e213675b25123c3b290dc82ef2db6d6bd2b0b",
+    "run/openrouter-proposal/plan.json": "d3a163d71225d0026f053f49c4887ff0a9e1c683ec1eb0b02ffa76715a0331de",
+    "run/openrouter-proposal/response.json": "d82d59de1af00714083b5cdad3d10d84a3e1942fb0fa4f85105b2906beb9610f",
+    "run/openrouter-proposal/response-receipt.json": "625b6456e7067c21c3af165481fb3b35c2bb34326ee9f9c7b7d6b3b330302ad7",
+    "run/openrouter-proposal/applied.json": "4b92e205392630a3c386af2b4bfe1bc9860c49d3b647aeae0bacdfafbdcc79cb"
+  }
+}

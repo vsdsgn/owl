@@ -1,0 +1,117 @@
+{
+  "schema": "owl-user-acceptance-preparation-1",
+  "date": "2026-11-17",
+  "source_commit": "0049647771df5fa14bc4042e3d53164cde2d0ecd",
+  "independent_human_acceptance": {
+    "status": "NOT_RUN",
+    "participant_designated": false,
+    "reason": "requires a real participant unfamiliar with implementation"
+  },
+  "technical_operator_acceptance": {
+    "platform": "native Linux x86_64",
+    "python": "3.12.16",
+    "qemu": false,
+    "suite": {
+      "tests": 862,
+      "skipped": 26,
+      "status": "OK",
+      "network_disabled": true
+    },
+    "real_task": {
+      "status": "PASS",
+      "source": "real OpenCode",
+      "recipient": "real OpenCode",
+      "installed_wizard": true,
+      "installed_payload_files": 110,
+      "wheel_sha256": "228aff9e2ec0691a44b3f7456087a7bf131ffc69c1007e0ef4fe7f05208085f6",
+      "task_tests": 4,
+      "tests_unchanged": true,
+      "source_and_native_store_unchanged": true,
+      "one_hidden_passphrase_pair": true,
+      "history_only_agreement_used": true,
+      "native_session_resumed": false,
+      "omitted_source_files": [
+        "public/.github/workflows/ci.yml"
+      ],
+      "recipient_invocations": 1,
+      "real_source_reused_from_prior_native_trial": true,
+      "recipient_attempt_new": true,
+      "report_mode": "0600",
+      "loss_example_before_consent": true,
+      "task_workspace_recorded": true,
+      "native_client_version": "1.19.5",
+      "model": "opencode/beam-free",
+      "catalog_costs_zero": true,
+      "catalog_is_not_billing_receipt": true,
+      "installed_contract_cases": 12,
+      "recipient_contract_cases": 12,
+      "independent_delivery_copies": 2,
+      "exact_visible_messages": 2,
+      "network_disabled_reverification": true
+    },
+    "real_task_log_sha256": {
+      "terminal.log": "f74868ad77cbc94997124979e90b7657dd1cd5ec8fb7dc431ed16332190be87a",
+      "task-tests.log": "42d7c170baf412c0a64b91405f0bca0d5cf3c27303acf62deadb60967b867ca7",
+      "installed-contract.log": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+      "recipient-contract.log": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+      "delivery.log": "34807a9afb5fbfb0ff6feac97beda403f8f44e69ad5b45e152dd30daafcbc6dd"
+    },
+    "ux_fixture_runs": [
+      {
+        "status": "PASS",
+        "scope": "automated installed-artifact UX regression; not human usability acceptance",
+        "recovery": false,
+        "mode": "0600",
+        "loss_examples_before_consent": true,
+        "sensitive_sample_hidden": true,
+        "task_workspace_recorded": true,
+        "report_outside_recipient_payloads": true
+      },
+      {
+        "status": "PASS",
+        "scope": "automated installed-artifact UX regression; not human usability acceptance",
+        "recovery": true,
+        "mode": "0600",
+        "loss_examples_before_consent": true,
+        "sensitive_sample_hidden": true,
+        "task_workspace_recorded": true,
+        "report_outside_recipient_payloads": true
+      }
+    ]
+  },
+  "wheel_sha256": "228aff9e2ec0691a44b3f7456087a7bf131ffc69c1007e0ef4fe7f05208085f6",
+  "sdist_sha256": "a6fc965c5c57c4e770075bc46149f4be407d1e950387e98e7f1125f5116e3390",
+  "hosted_ci_run": false,
+  "paid_model_route_used": false,
+  "release_promoted": false,
+  "baseline": {
+    "source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+    "shipping_archive_sha256": "9c93603162b9f765c8c52d2c8da97a8cada18b85c11ca05a97f2234093444472",
+    "native_reconstructed_archive_sha256": "685508a166350da4b519eb8c6372bdb14eaf5001420c40ebf98e8be54d87dcba",
+    "payload_all_shipping_checksums_verified": true,
+    "compressed_archive_byte_identity_claimed": false,
+    "installed_fixture_wizard_passed": true,
+    "loss_preview": "counts without examples",
+    "persistent_loss_report": false
+  },
+  "macos_suite": {
+    "python": "3.11.16",
+    "tests": 862,
+    "skipped": 23,
+    "status": "OK"
+  },
+  "final_delivery": {
+    "archive_sha256": "a92febcfb3e47819a810003fa1d966d8a790234c77718ed50ee1aa83e02e874a",
+    "deterministic_compressed_archive_reproduced_on_native_linux": true,
+    "exact_archive_all_12_payload_checksums_verified": true,
+    "archive_unpacked_on_native_linux": true,
+    "offline_fresh_install_and_same_version_update": true,
+    "installed_pty_fixture_wizard": true,
+    "recipient_contexts": 4,
+    "fixture_task_cases": 3,
+    "loss_preview_and_report_assertions": true,
+    "real_client_result_uses_identical_product_and_dependency_payload": true,
+    "scope": "Technical operator check, not independent human usability acceptance",
+    "bundle_embedded_evidence": "technical snapshot before this final archive check"
+  }
+}

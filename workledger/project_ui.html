@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>OWL — Project handoff</title><link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script></head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">◉</div><div><strong>OWL</strong><span>Open Work Ledger</span></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav aria-label="Разделы"><div class="nav-active"><span>◧</span> Перенос проекта</div><div class="nav-muted"><span>◇</span> Адаптеры <small>4 API</small></div><div class="nav-muted"><span>▤</span> Автоматизации <small>Позже</small></div></nav>
+    <div class="sidebar-bottom"><div class="local-marker"><span class="local-dot"></span> Local only · No API calls</div><p>OWL передаёт проверенные файлы и контекст. Сессии агентов, токены и выполняемые инструменты пока не переносятся.</p></div>
+  </aside>
+  <main>
+    <header class="topbar"><div><span class="eyebrow">PORTABILITY / PROJECTS</span><h1>Перенос проекта <span>↗</span></h1><p class="subtitle">Из выбранных файлов в другую LLM — с контролем потерь и целостности.</p></div><div class="top-status">◉ Offline MVP</div></header>
+    <div class="steps" aria-label="Этапы"><div class="step active"><span>01</span> Выбрать</div><div class="step" id="step-review"><span>02</span> Проверить</div><div class="step" id="step-package"><span>03</span> Передать</div></div>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <section class="panel" aria-labelledby="source-title">
+      <div class="panel-heading"><div><span class="eyebrow">01 / SOURCE</span><h2 id="source-title">Источник и файлы</h2></div><span class="hint">Только выбранные файлы</span></div>
+      <div class="fields"><label class="field"><span>Проект</span><select id="project"><option value="">Загрузка проектов…</option></select></label><label class="field"><span>Файл с исходным контекстом</span><select id="sourcefile"><option value="">Выберите файлы</option></select></label></div>
+      <div class="file-top"><div><strong>Файлы для переноса</strong><small id="file-count">0 выбрано · До 24 файлов</small></div><span class="hint">UTF-8 · до 16 КБ/файл</span></div>
+      <div id="files" class="file-list" aria-label="Доступные файлы"></div>
+    </section>
+    <section class="panel" aria-labelledby="target-title">
+      <div class="panel-heading"><div><span class="eyebrow">02 / DESTINATION</span><h2 id="target-title">Назначение</h2></div><span class="hint">Формат запроса, без отправки</span></div>
+      <div class="fields"><label class="field"><span>Провайдер</span><select id="provider"><option value="openrouter">OpenRouter</option><option value="anthropic">Claude (Anthropic API)</option><option value="openai">OpenAI API</option><option value="gemini">Gemini API</option></select></label><label class="field"><span>Модель</span><input type="text" id="model" value="google/gemini-3.1-flash-lite" autocomplete="off" spellcheck="false"></label></div>
+      <label class="field full"><span>Что должен продолжить агент</span><textarea id="goal" rows="3" placeholder="Что должен продолжить новый агент?">Продолжи проект, сохрани все требования и укажи неизбежные потери контекста.</textarea></label>
+      <div class="action-line"><span class="subtle">Сначала изучите предпросмотр. Ни одна модель не вызывается.</span><button id="preview-btn" class="primary" type="button">Проверить перенос <span>→</span></button></div>
+    </section>
+    <section id="review-panel" class="panel" aria-labelledby="review-title" hidden>
+      <div class="panel-heading"><div><span class="eyebrow">03 / REVIEW</span><h2 id="review-title">Перед подтверждением</h2></div><span class="pill">Безопасный предпросмотр</span></div>
+      <div class="stats"><div><strong id="preview-count">—</strong><span>файлов</span></div><div><strong id="preview-size">—</strong><span>данных</span></div><div><strong>0</strong><span>сетевых вызовов</span></div></div>
+      <div class="warning"><strong>Что не переносится</strong><p>Активная сессия агента, скрытые рассуждения, авторизация, исполняемые скиллы, состояние инструментов и автоматизации. Файлы сохраняются в переносимом пакете в открытом виде.</p></div>
+      <div id="hash-list" class="hash-list"></div>
+      <div class="check-line"><label><input id="consent-plaintext" type="checkbox"><span>Я проверил файлы и понимаю, что они попадут в пакет в открытом виде.</span></label></div>
+      <div class="check-line"><label><input id="consent-provider" type="checkbox"><span>При последующей отправке содержимое будет раскрыто выбранному провайдеру.</span></label></div>
+      <div class="action-line"><span class="subtle">Любое изменение файла потребует новый предпросмотр.</span><button id="prepare-btn" class="primary" type="button" disabled>Создать пакет <span>→</span></button></div>
+    </section>
+    <section id="result-panel" class="panel" aria-labelledby="result-title" hidden>
+      <div class="panel-heading"><div><span class="eyebrow">04 / OUTPUT</span><h2 id="result-title">Пакет готов</h2></div><span class="pill success">Проверено OWL</span></div>
+      <p class="subtle">Контекст сохранён. Запрос подготовлен, но не отправлен в API. Никакие задачи агента не запускались.</p>
+      <div class="path-box"><code id="package-path"></code><button id="copy-path" type="button">Копировать путь</button></div>
+      <div class="action-line"><span id="verify-result" class="subtle"></span><button id="verify-btn" class="secondary" type="button">Повторно проверить целостность</button></div>
+      <details class="next-details"><summary>Следующий переход между моделями</summary>
+        <p class="subtle">Вставьте JSON-ответ, полученный вами отдельно. OWL не подтверждает подлинность ответа.</p>
+        <label class="field full"><span>Ответ провайдера (JSON)</span><textarea id="response-json" rows="5" spellcheck="false" placeholder="JSON-ответ модели"></textarea></label>
+        <div class="fields"><label class="field"><span>Следующий провайдер</span><select id="next-provider"><option value="openai">OpenAI API</option><option value="openrouter">OpenRouter</option><option value="anthropic">Claude API</option><option value="gemini">Gemini API</option></select></label><label class="field"><span>Модель</span><input id="next-model" type="text" value="gpt-4.1-mini"></label></div>
+        <div class="check-line"><label><input id="consent-response" type="checkbox"><span>OWL не аутентифицирует предоставленный JSON-ответ.</span></label></div>
+        <div class="action-line"><span class="subtle">Без вызова API, максимум 3 перехода.</span><button id="next-btn" type="button" class="secondary">Подготовить следующий запрос →</button></div>
+      </details>
+    </section>
+    <footer><span>OWL · Verified static artifact handoff</span><span>Local-first · Read-only source · No secrets</span></footer>
+  </main>
+</div></body></html>

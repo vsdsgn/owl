@@ -1,0 +1,96 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-12-08",
+  "status": "PASS_AUTHORIZED_CLEAN_INSTALL_AND_FREE_TRANSFER_PUBLIC_DISTRIBUTION_BLOCKED",
+  "repository_access": {
+    "visibility": "private",
+    "connected_metadata_confirmed": true,
+    "anonymous_clean_clone_exit": 128,
+    "anonymous_clone_error": "could not read Username for https://github.com: terminal prompts disabled",
+    "authorized_fresh_clone_pass": true,
+    "visibility_or_credentials_changed": false
+  },
+  "installer_commit": "ee6bbe9",
+  "free_wizard_commit": "452117c",
+  "technical_acceptance": {
+    "status": "PASS_CLEAN_GITHUB_SOURCE_INSTALL_FREE_TRANSFER",
+    "source_commit": "26499d055368a211ed1442b59bd675f887348b37",
+    "python": "3.11.16",
+    "machine": "arm64",
+    "platform": "darwin",
+    "installer_sha256": "9d1312c32e127fe19404e28c9bc5e2ed01374e08275a14fba53bccf022ea4098",
+    "matching_python_modules": 114,
+    "default_install_location": true,
+    "actual_installer_start_pty": true,
+    "second_pty_os_sandbox": {
+      "network": true,
+      "external_exec": true
+    },
+    "genuine_preserved_history_messages": 2,
+    "completed_transfers": 2,
+    "saved_tasks": 2,
+    "independent_oracles": [
+      {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 1,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 1,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 1,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      }
+    ],
+    "source_and_relocated_native_db_unchanged": true,
+    "fixture_sha256": "22f2b02753e9eea4cc4cafff8841e2477fb1da0c58facd2029cc598dc145551b",
+    "original_fixture_db_sha256": "e9ab07aaa1c9a8fd21107d519ec9160e25823a4788dd568d92b3d61f185e9d75",
+    "fixture_scope_rebound_only": true,
+    "credentials_inherited": false,
+    "dependency_installation": "offline explicit wheelhouse, isolated source build",
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "native_session_restored": false,
+    "independent_human_usability": "NOT_RUN",
+    "new_linux_acceptance": false
+  },
+  "tests": {
+    "new_product_regressions": 10,
+    "full_checkout_tests_ok": 1041,
+    "skipped": 23,
+    "release_gates_pass": 11,
+    "installed_python_modules_match_current_checkout": 114
+  },
+  "dependency_wheels_sha256": {
+    "cffi-2.1.1-cp311-cp311-macosx_11_0_arm64.whl": "398aff33cee2767e3e781d2554c54bd0dff386bb437581e0d8011fde1a942ec1",
+    "cryptography-48.0.1-cp311-abi3-macosx_10_9_universal2.whl": "3e4a1a3232eef2e6c732827d5722db29a0cc8b27af2a4d865b094cf954be9ca1",
+    "pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "setuptools-84.2.1-py3-none-any.whl": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+  },
+  "private_evidence_sha256": {
+    "full-tests.log": "8f1ab3cb2510bd52fccd5715070853b4e34c8a8e44ace6179b82aa7145713fc6",
+    "full-tests-initial-env.log": "569291b3d92507571f2257ee2305d0f1b894db7698c6f8f3ebf5338ab4b3984a",
+    "gates.log": "3314c26209f7491085294b8d449cca4e171a1e3762ea91d8625a1fa717f4c396",
+    "clean install/result.json": "79f6f8bd0f8cd42256c1f7d6f7b4c0cdb76a025461a0ea04024cdca38599a821",
+    "clean install/install-start-pty.log": "bc1e816ff08d30cb57758ed109af4b8085800e3f68719c19ecc55f2634d0a7ea",
+    "clean install/sandbox-free-pty.log": "ac0a9afaec6312dd84fb2cc5f4127ddbee241d9f4a3fbd787a9e3653d9954b72",
+    "clean install/sandbox.sb": "d5fbfde766761bb7b9ca11d15183ed275615325175794d5cc6a82344517a1e27"
+  },
+  "resourcectl_background_used": true,
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "daily_mac_launcher_changed": false,
+  "native_matrix": "14/20 unchanged",
+  "independent_human_usability": "NOT_RUN",
+  "new_linux_acceptance": false,
+  "merge_release_deploy": false
+}

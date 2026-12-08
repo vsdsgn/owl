@@ -1,0 +1,69 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-11-30",
+  "status": "PASS",
+  "scope": "one real read-only Claude history retrieval check, not an editing task or native session restoration",
+  "prompt_source_commit": "fb65033",
+  "installed_runtime_unchanged": "dce727a",
+  "native_cli": "Claude Code 2.1.323",
+  "model": "claude-opus-5-5",
+  "authorization": "owner-confirmed personal Team subscription",
+  "auth": {
+    "authMethod": "claude.ai",
+    "apiProvider": "firstParty",
+    "subscriptionType": "team",
+    "apiKeySource": "none"
+  },
+  "native_cli_invocations": 1,
+  "automatic_retries": 0,
+  "native_process_exit_code": 0,
+  "paid_api_invocations": 0,
+  "hosted_ci_started": false,
+  "independent_oracle": {
+    "status": "PASS",
+    "exact_source_citations": 2,
+    "tool_calls": 8,
+    "history_range_reads": 3,
+    "workspace_unchanged": true,
+    "native_turns": 9,
+    "original_source_prefix_unchanged": true,
+    "original_source_message_fingerprints_match": 2
+  },
+  "reference_answers": [
+    {
+      "topic": "free_route",
+      "portable_session_id": "66500eb4c2dafc79d863",
+      "message": 341,
+      "quote": "Нет — продолжай доступные проверки без модельных вызовов"
+    },
+    {
+      "topic": "mac_acceptance",
+      "portable_session_id": "66500eb4c2dafc79d863",
+      "message": 441,
+      "quote": "Через чат: вводи ответы за меня и объясняй результат"
+    }
+  ],
+  "workspace_files_and_directories": 553,
+  "private_evidence_sha256": {
+    "events.jsonl": "c9e18c4b5f8a4aa247ca3fe6390ba2bc43c6482523483e81dfc130da618794a5",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt.txt": "062984945190ca151003602ea0e1e0a8406800b0840ca1c242a7c9252b6ff701",
+    "before.json": "23dee0eafb34c2d1578a00e50524a3d9151669938a4809242d23e10fc6226bfd",
+    "after.json": "23dee0eafb34c2d1578a00e50524a3d9151669938a4809242d23e10fc6226bfd",
+    "receipt.json": "1b9bfa543c9a439035db9a06fc55a07ed02488794f336ad17a16c20c3f31ac1a",
+    "independent-result.json": "71d64deddf16af8b8a5a99c6d03796e7997bc5cf1f606e962d3312971a14c017"
+  },
+  "new_offline_oracle_tests": {
+    "run": 3,
+    "result": "PASS"
+  },
+  "native_session_resumed": false,
+  "new_live_route_claimed": false,
+  "editing_task_completed": false,
+  "independent_human_acceptance": false,
+  "merge_release_deploy": false,
+  "targeted_offline_tests": {
+    "run": 46,
+    "result": "PASS"
+  }
+}

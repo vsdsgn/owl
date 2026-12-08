@@ -1,0 +1,60 @@
+{
+  "status": "LIVE_TASK_PASS",
+  "recipient_workspaces": 2,
+  "native_session_resumed": false,
+  "model_invocations": 1,
+  "recipient": "gemini",
+  "history_read_observed": true,
+  "independent_cases_passed": 3,
+  "only_changed_file": "tickets.py",
+  "reported_cost_usd": null,
+  "native_version": "0.67.0",
+  "model": "gemini-3.8-flash",
+  "sources_unchanged": true,
+  "date": "2026-11-13",
+  "evidence_kind": "local native runtime observation; unsigned",
+  "auth_source": "native_loader",
+  "invocation_unit": "native_cli_process_not_provider_requests",
+  "native_stats": {
+    "total_tokens": 28396,
+    "input_tokens": 25857,
+    "output_tokens": 593,
+    "cached": 13177,
+    "input": 12680,
+    "duration_ms": 19416,
+    "tool_calls": 5,
+    "models": {
+      "gemini-3.8-flash": {
+        "total_tokens": 28396,
+        "input_tokens": 25857,
+        "output_tokens": 593,
+        "cached": 13177,
+        "input": 12680
+      }
+    }
+  },
+  "artifact_sha256": {
+    "native.jsonl": "079d613713df1c58c9e470fc1ffdb62ac224f934114422772ecfa2df9a5a16fd",
+    "attempt.json": "fc14a523650e1ab93a9eb8c642b404c9a3ae5a3f8adbee3ddb805eba3c5cdaa8",
+    "migration/backups/Tickets.owlsealed": "9af10e89fd6daec25dccd297def5ba0e5cbdead76920b0e04eea5b4dae486566"
+  },
+  "implemented_source": "def format_ticket(index):\n    return f\"OWL-56EAD6C2:{index + 37:05d}\"\n",
+  "successful_tool_names": [
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "replace"
+  ],
+  "validation_boundary": "Explicit local instruction read; successful archive-derived history read; independent task checks; no native session restoration.",
+  "prior_attempts": [
+    {
+      "outcome": "isolated profile could not see native stored key; no inference"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "outcome": "provider returned 404 model unavailable to new users",
+      "reported_total_tokens": 0
+    }
+  ]
+}

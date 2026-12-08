@@ -1,0 +1,80 @@
+# Free local transfer from GitHub
+
+OWL is MIT-licensed. The core transfer workflow requires no OWL account, API key,
+subscription, VPS or model invocation. Python dependencies are free downloads;
+external model usage, if separately requested later, follows the receiving
+client's terms. No universal free inference is promised.
+
+## Install and start
+
+On macOS/Linux with Git and Python 3.11+ (`venv`/pip available):
+
+```sh
+git clone https://github.com/vsdsgn/owl.git
+cd owl
+sh install.sh --start
+```
+
+This is the public source preview, not a tagged stable release. If the
+checkout already exists, use it instead of cloning a duplicate. No remote shell
+script is piped into a shell. The local installer creates a venv at
+`~/.local/share/owl/venv`; packages/build dependencies may be downloaded. It does
+not modify shell profiles or replace an unrelated existing `owl` command.
+
+
+Start again with `~/.local/share/owl/venv/bin/owl`. If `~/.local/bin` is on PATH
+and its command is not owned by another installation, `owl` also works.
+For a particular Python, set `OWL_PYTHON` for the installer invocation, for example
+`OWL_PYTHON=python3.12 sh install.sh --start`. Unsupported Python or missing
+venv/pip modules are refused before creating installation directories. Minimal
+Linux distributions may need their Python venv package installed first.
+`sh install.sh --help` never installs or starts anything.
+
+## Transfer without a model
+
+1. Press Enter on the first screen for free transfer.
+2. Press Enter for automatic source discovery. Select the listed project(s), or
+   provide an exact folder if nothing is found. `project` selects an exact folder
+   directly; `1` selects a parent directory of projects. Discovery availability
+   depends on supported local client stores; it does not log into accounts.
+   To use an already downloaded Claude account JSON/ZIP, enter `export` instead.
+   All supported conversations/project metadata in that file are included.
+3. Choose one recipient. The client need not be installed or signed in to
+   prepare its files. Supported visible project histories are included together;
+   no individual chat selection is required.
+4. Review sources and known losses, approve the transfer and choose a local
+   backup passphrase. This is an encryption passphrase, not an API key. Keep it
+   to restore the backup later.
+5. Enter an optional task for later, or press Enter to use the default. For a
+   batch, select which transferred project should get a saved task now.
+
+OWL ends after verification. It displays the separate working copy, saved task
+and `MIGRATION_REPORT.txt`, including recorded losses. This flow has no model,
+API-key or sign-in prompt, even if credentials/clients exist on the computer.
+The original project and source history remain in place. Copies/backups use
+private directories under the OWL configuration's `transfers` folder; prepared
+workspaces contain readable history and should be treated as private data.
+
+`owl migrate --offline` runs the same flow directly in an interactive terminal.
+It cannot be combined with `--continue-task`. Original numbered wizard actions
+still work; **a. Advanced** displays them. Registered cloud-export handling remains
+in Advanced, separate from the short local-project workflow.
+
+## Later work and recovery
+
+`owl continue list` / `--json` lists verified OWL-managed saved preparations
+without model calls. Opening **Advanced → 7. Run prepared task** separately asks
+whether to launch the installed recipient and allow edits. That later action may
+use a client subscription/API and is outside the free no-inference workflow.
+Use the displayed working-copy path for project edits; reference copies have
+their own paths in the report. Edited/attempted tasks are not reusable pristine
+preparations. **Advanced → 9. Restore backup** creates a fresh saved preparation
+from an encrypted backup without calling a model.
+
+Visible history is context for a new task. Native session identity, tool state,
+provider login, active automations and every source format are not restored.
+Zero recorded losses is not proof of universal lossless migration. See
+[supported discovery](PROJECT_DISCOVERY.md), [losses](INITIAL_CONTINUATION_LOSSES.md)
+and [public readiness](PUBLIC_READINESS.md). Current public-source verification
+is recorded in the public repository; older engineering records refer to earlier
+snapshots and do not establish this snapshot's live-model/platform coverage.

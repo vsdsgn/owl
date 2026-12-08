@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-work-ledger-bootstrap"
+version = "0.2.0rc1"
+description = "Offline portable LLM conversation handoff with explicit loss validation"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+secure = ["cryptography>=41,<49"]
+
+[project.scripts]
+owl = "workledger.public_cli:main"
+owlpack = "workledger.__main__:main"
+owl-recovery = "workledger.recovery_cli:main"
+owl-journal = "workledger.journal_cli:main"
+owl-sign = "workledger.signing_cli:main"
+owl-envelope = "workledger.envelope_cli:main"
+owl-taskos = "workledger.taskos_cli:main"
+owl-assets = "workledger.assets_cli:main"
+owl-migrate = "workledger.migrate_cli:main"
+owl-vendor = "workledger.vendor_cli:main"
+owl-handoff = "workledger.handoff_cli:main"
+owl-compat = "workledger.compat_cli:main"
+owl-matrix = "workledger.multihop_matrix:main"
+owl-project-chain = "workledger.project_chain_acceptance:main"
+owl-project-source = "workledger.project_source_bridge:main"
+owl-project-flow = "workledger.project_flow:main"
+owl-project-user = "workledger.project_user_flow:main"
+owl-project-ui = "workledger.project_ui:main"
+owl-auto = "workledger.auto_cli:main"
+owl-paperclip = "workledger.paperclip_integration:main"
+owl-interop = "workledger.interop_cli:main"
+owl-bridge = "workledger.bridge_cli:main"
+owl-structured = "workledger.structured_cli:main"
+owl-opencode = "workledger.opencode_cli:main"
+owl-agent = "workledger.agent_cli:main"
+owl-moirai = "workledger.moirai_chat_cli:main"
+owl-route = "workledger.route_cli:main"
+owl-mvp = "workledger.mvp_cli:main"
+owl-inert-tools = "workledger.inert_tool_continuation:main"
+owl-workspace = "workledger.workspace_patch_receipt:main"
+owl-project = "workledger.project_capsule:main"
+owl-hermes = "workledger.hermes_cli:main"
+owl-openrouter = "workledger.openrouter_cli:main"
+owl-openrouter-recovery = "workledger.openrouter_shape_recovery_cli:main"
+owl-provider-response = "workledger.provider_response_cli:main"
+
+[tool.setuptools]
+packages = ["workledger"]
+
+[tool.setuptools.data-files]
+"share/owl/schemas" = ["schemas/owl-work-state-1.schema.json", "schemas/owl-context-envelope-1.schema.json"]
+
+[tool.setuptools.package-data]
+workledger = ["project_ui.html", "project_ui.css", "project_ui.js", "native_key.mjs"]

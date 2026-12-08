@@ -1,0 +1,332 @@
+{
+  "date": "2026-11-16",
+  "pr": 41,
+  "tested_input": "0.2.0rc1-review1",
+  "input_wheel_sha256": "6766c9026797df6f16df5a64f846a9ee952bab7c3316275322cebb1e4f18e9d4",
+  "resolved_findings": [
+    {
+      "priority": "P1",
+      "id": "linux-opencode-e2big",
+      "fix_commit": "11fc0c4",
+      "reproduction": {
+        "status": "REPRODUCED",
+        "errno": 7,
+        "policy_env_bytes": 309210,
+        "native_client_executed": false,
+        "model_requests": 0,
+        "original_wizard_receipt_present": false
+      },
+      "resolution": "Large exact policies use private file + disable project config; small inline policies unchanged."
+    },
+    {
+      "priority": "P1",
+      "id": "automatic-source-file-loss",
+      "fix_commit": "1b1eec7",
+      "before_omitted_files": 18,
+      "recovered_source_files": 15,
+      "added_suffixes": [
+        ".mjs",
+        ".cjs"
+      ],
+      "added_exact_names": [
+        "MANIFEST.in",
+        "setup.cfg"
+      ],
+      "secret_and_path_guards_preserved": true
+    }
+  ],
+  "delivery_revision": "0.2.0rc1-review3",
+  "manifest": {
+    "schema": "owl-release-candidate-1",
+    "source_commit": "f8465bc7bcc08c30d06212da2e66ba447e898cdc",
+    "version": "0.2.0rc1",
+    "source_snapshot": "git archive; untracked files excluded",
+    "sdist_reproduces_wheel": true,
+    "source_test_suite_passed": true,
+    "dependency_wheels_included": true,
+    "python": "3.11.18",
+    "platform": "linux",
+    "artifacts": {
+      "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+      "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "ae96aea0d22d1521e1f72072117f8e6995b603506bc806617ba5bc540ca1f29d",
+      "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "a6ec17d677a361e1c07c743a93c5940fc08fa7995c1bf2ba93ff4ac4994ebb1c",
+      "wheelhouse/cffi-2.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": "3311ed60d36f83378794e1009ac6258bafbf81f7888b4caa7b35a521e3f95813",
+      "wheelhouse/cryptography-48.0.1-cp311-abi3-manylinux_2_34_aarch64.whl": "66fd0771e7b9c6dcd44cf1120690d2338d16d72795cf40cae2786a39eba65429",
+      "wheelhouse/pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    "hosted_ci_verified": false,
+    "native_session_restoration_claimed": false,
+    "delivery_revision": "0.2.0rc1-review3-linux-arm64-py311",
+    "application_wheel_unchanged": true,
+    "build_platform": "darwin",
+    "machine": "aarch64",
+    "linux_wheel_reproduced": true,
+    "linux_source_suite": {
+      "tests": 836,
+      "skipped": 26,
+      "status": "OK"
+    },
+    "native_acceptance": {
+      "client": "OpenCode",
+      "version": "1.19.5",
+      "model": "opencode/beam-free",
+      "installed_wizard": "PASS",
+      "task_tests": 4,
+      "independent_contract_cases": 12
+    }
+  },
+  "bundle": {
+    "path": "dist/owl-0.2.0rc1-review3-linux-arm64-py311-bundle.tar.gz",
+    "sha256": "baf3f694b996d3d467322be12974349830110037f291e65a6ad4c180bb01d263",
+    "bytes": 5992400
+  },
+  "environment": {
+    "vm": "separate temporary Colima/VZ profile; original profile unchanged",
+    "container": "Debian 12 bookworm",
+    "kernel": "Linux 6.8.0-90-generic",
+    "arch": "aarch64",
+    "python": "3.11.18",
+    "node": "22.23.5",
+    "opencode": "1.19.5",
+    "uid": 1000,
+    "host_mounts_in_container": false,
+    "capabilities": "ALL dropped",
+    "no_new_privileges": true,
+    "privileged": false,
+    "existing_personal_profiles_or_credentials_forwarded": false,
+    "docker_base_images": [
+      "[\"node:22-bookworm-slim\"] [\"node@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee\"] sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee",
+      "[\"python:3.11-slim-bookworm\"] [\"python@sha256:a83ba18aef0f865b1a4a611c2cf460fe446f2795673bbb9fe43be570439e3b39\"] sha256:a83ba18aef0f865b1a4a611c2cf460fe446f2795673bbb9fe43be570439e3b39"
+    ],
+    "final_image_id": "sha256:4bb484001d0180dad3ff894c81dedf0c1f7ca8fc1bf0482f354055faa85cf36b"
+  },
+  "source_package_suite_linux": {
+    "tests": 836,
+    "skipped": 26,
+    "status": "OK",
+    "skip_groups": {
+      "legacy_explicit_opt_in": 22,
+      "age_cli_absent": 4
+    }
+  },
+  "source_package_suite_macos": {
+    "tests": 836,
+    "skipped": 22,
+    "status": "OK"
+  },
+  "original_source_project": {
+    "revision": "9a6c97d31ca3d17f9cd7c771b7281c87262a4ed8",
+    "native_source": "genuine new OpenCode plan session",
+    "test_cases_operator_supplied": 4,
+    "baseline_valid_failures": 4,
+    "native_source_edited_files": 0
+  },
+  "real_installed_wizard": {
+    "status": "PASS",
+    "source": "real OpenCode",
+    "recipient": "real OpenCode",
+    "installed_wizard": true,
+    "installed_payload_files": 110,
+    "wheel_sha256": "ae96aea0d22d1521e1f72072117f8e6995b603506bc806617ba5bc540ca1f29d",
+    "task_tests": 4,
+    "tests_unchanged": true,
+    "source_and_native_store_unchanged": true,
+    "one_hidden_passphrase_pair": true,
+    "history_only_agreement_used": true,
+    "native_session_resumed": false,
+    "omitted_source_files": [
+      "PKG-INFO",
+      "open_work_ledger_bootstrap.egg-info/PKG-INFO",
+      "public/.github/workflows/ci.yml"
+    ],
+    "receipt": {
+      "added_files": 0,
+      "changed_files": 1,
+      "exit_code": 0,
+      "mode": "workspace-write",
+      "native_session_resumed": false,
+      "original_source_modified": false,
+      "provider_call_attempted": true,
+      "response_chars": 137,
+      "response_sha256": "85dc8d3266c537f6a390056962ad06d3ae78e4c75ce44409420f0133bacc2dd1",
+      "schema": "owl-native-continuation-1",
+      "status": "NATIVE_AGENT_RESPONDED",
+      "target": "opencode",
+      "task_completion_independently_verified": false
+    },
+    "recipient_invocations": 1
+  },
+  "final_metadata": {
+    "source_native_store_sha256": "6828d94cdda160a9fa6d8db34f1091e9f7261f9113c09ad23042ccd3d25661f5",
+    "source_project_inventory_sha256": "ef664eca2d9515fe57ea36785c08eb0c1c06498fbab023ddd8428de0c959e3a3",
+    "source_test_sha256": "a9b049d266a3abd1e875c12549d7fa53d7aeb1f94900e2c40d15cd45f07de624",
+    "policy_bytes": 318182,
+    "policy_mode": "0600",
+    "installed_product_files": 110,
+    "source_and_store_unchanged_after_full_recipient_validation": true,
+    "log_sha256": {
+      "source_stdout": "e9129ec76984e21801dc31fb74cf81f57f6bf0aa229024fdf79f626dc15fbb1b",
+      "source_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "baseline": "8382bc722d2f80a59007cc0fcf23e34a18c90c293709ff729b69a1aef3f9eaab",
+      "terminal": "05713079344ddb575268549aa929e47e538cb7cbe3fe06f86dcf2f6e034cf634",
+      "receipt": "80b219c200a233d51ced8e112d99942029d19d37aaf75352af8bb008a03a0e92",
+      "native_stdout": "dff41e4e7c9a9bba0f8a2e644ecdc52dfada1fe7b5dc35967abf276411f58b2e",
+      "native_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "policy": "32f7ee8335cc6c746059da4a81f0393656483c7e3364d0a46a6ea4455730ece8",
+      "task_tests": "a10fceef079a255b981b7c5c4e352ae257d983e178e61b963b698b436295a1b6"
+    }
+  },
+  "independent_delivery": {
+    "status": "PASS",
+    "projects": 1,
+    "recipient_copies": 2,
+    "visible_messages": 2,
+    "exact_visible_history_in_recipients_and_continuation": true,
+    "appended_history_instruction_prefixes_preserved": 0,
+    "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+    "owl_modules_imported": false
+  },
+  "contract_cases_per_installed_and_recipient": 12,
+  "restored_project_suite": {
+    "tests": 826,
+    "skipped": 26,
+    "status": "OK",
+    "source_revision": "original RC1 plus unchanged task tests and one recipient implementation edit"
+  },
+  "restored_project_node_interop": {
+    "tests": 22,
+    "skipped": 0,
+    "status": "PASS",
+    "python_to_node_to_python": true,
+    "offline_cli": true,
+    "restored_mjs_files_executed": true
+  },
+  "actual_same_version_review1_to_review3_update": {
+    "status": "PASS",
+    "checks": [
+      {
+        "artifact": "review1",
+        "modules": false,
+        "large_policy": false
+      },
+      {
+        "artifact": "review3",
+        "modules": true,
+        "large_policy": true
+      }
+    ],
+    "same_version_real_payload_replaced": true
+  },
+  "offline_artifact_update_and_recovery": {
+    "status": "PASS",
+    "verified_recipient_workspaces": 4,
+    "independent_cases_passed": 3,
+    "continuation_status": "NATIVE_AGENT_RESPONDED",
+    "new_files": [
+      "src/tickets.py"
+    ],
+    "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+    "recovered_after": "NATIVE_CLI_MISSING",
+    "reused_verified_transfer": true,
+    "new_backup_password_prompt": false,
+    "clean_install": true,
+    "installed_package_used": true,
+    "pty_wizard": true,
+    "fixed_wheel_sha256": "ae96aea0d22d1521e1f72072117f8e6995b603506bc806617ba5bc540ca1f29d",
+    "update_tested": true,
+    "native_client": "deterministic subprocess fixture",
+    "target": "opencode",
+    "live": false,
+    "sources_unchanged": true,
+    "passphrase_hidden": true,
+    "history_content_not_echoed": true,
+    "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+    "passphrase_entry_count": 1
+  },
+  "native_usage": {
+    "source_invocations": 1,
+    "actual_recipient_invocations": 2,
+    "wizard_attempts": 3,
+    "first_review1_native_executable_started": false,
+    "review2_task_passed_but_source_file_losses_found": true,
+    "final_review3_passed": true,
+    "uncertain_model_call_replayed": false,
+    "route": "OpenCode/beam-free; no personal API credential supplied",
+    "provider_requests_per_invocation": "multiple possible; cost/usage receipts unavailable"
+  },
+  "negative_results_and_qa_corrections": [
+    "Review1 kernel E2BIG prevented native spawn; the original PTY driver timed out at the returned menu. Backup/recipients retained and separately verified.",
+    "A config-file-only prototype allowed project config to override denials. OPENCODE_DISABLE_PROJECT_CONFIG was verified against root and .opencode poisoned configs before model use.",
+    "OpenCode debug config output over 64KiB was truncated through a pipe; regular-file stdout preserved it and exact read-only/write rules were verified with no inference.",
+    "Review2 native task passed; initial QA assumed every sdist file was portable and stopped on setup.cfg. Added declared-inventory diff and offline verification without replay; found/fixed essential .mjs/build-descriptor losses before final review3 run."
+  ],
+  "large_policy_actual_native_debug": {
+    "status": "PASS",
+    "cases": [
+      {
+        "write": false,
+        "policy_file_bytes": 268761,
+        "exact_rules_preserved": true,
+        "poisoned_project_configs_ignored": true,
+        "model_calls": 0
+      },
+      {
+        "write": true,
+        "policy_file_bytes": 537399,
+        "exact_rules_preserved": true,
+        "poisoned_project_configs_ignored": true,
+        "model_calls": 0
+      }
+    ]
+  },
+  "failed_review1_transfer_integrity": {
+    "status": "PASS",
+    "projects": 1,
+    "recipient_copies": 2,
+    "visible_messages": 2,
+    "exact_visible_history_in_recipients_and_continuation": true,
+    "appended_history_instruction_prefixes_preserved": 0,
+    "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+    "owl_modules_imported": false
+  },
+  "local_log_sha256": {
+    "source-suite-review1.log": "944dc8b0b3f65e9f45c1f33458e5a1ec8cf6122ad4a92e2b95aac3ae37d62c8e",
+    "source-suite-review2.log": "dd3344473159f136e2846191c0a6145cf8f12fa2dff0c188648111663f63e392",
+    "source-suite-review3.log": "0ac17fd00e79dc8f29a09573000ba85628bfd76e7708581064d4cd3f47a501fd",
+    "e2big-reproduction.log": "90e8c50b82b1a2e2dbbd7fd40d4b00481b8dcfa1e239a0a1d9a34038285fe376",
+    "config-probe.log": "e5e282cfe472360ae01e717cf2bdcc72bf276f92bcb56188b6f7762380cc7444",
+    "config-disabled-probe.log": "820157eedded76e4bef4c967f130891a3521f8142495c22d01516c283c90418a",
+    "large-policy-files-check.log": "6fe078b90d7209847de0188222746365fed9bcca58b2396e811eabc99fff6937",
+    "live-handoff-review1.log": "aa7bd7298c9c59358b4001854a4f18465299a2ab70a7fd54b11701a66b3b0125",
+    "live-handoff-review2.log": "f02fe72a6df217487e8015804371bf69af34bae7b66e110bba981a4417851d3f",
+    "live-review2-offline-verification.log": "ae7b86b74e5390826b4e94789b41c8caad97ab659de61de9bbbdf164ba7f0d46",
+    "live-handoff-review3.log": "6a13dd602509725ee8c27c4639f4fcc6954360dbd44b66c27ce957725c3ea8e9",
+    "linux-review3-rebuild.log": "5221daee5ebf2f6252f1da9e3604e8076889be634239a9a509c102dbdbf7e256",
+    "offline-wizard-review3.log": "a130dfbee516663b279c617a52c44f408397cf3c5ffd223d4527181a02905576",
+    "review1-to-review3-update.log": "ae5751b5402dd4f49fbdb6f435cdfa87e435c7ac94a6995c46a2f2bcbbd86d57",
+    "recipient-validation/suite.log": "66e0bbf51fc7862ba8bdfab63e6f04132869407d0ac3ee9e00e21d30196bcc6e",
+    "recipient-validation/node-tests.log": "3cf77ade844c6e201b56a73b940afa89987c8b69a5456c42f9b88153df8cb548",
+    "recipient-validation/python-verify-node.log": "24d1d5e41dfb973dcce7302d8d2ab5e2104a61ad101f852c11b8e817b923a397",
+    "recipient-validation/node-cli.log": "a3ef79f501f86903833f4f5ecd78044277e2d8628b0e4806b2926e8902d71e90"
+  },
+  "qa_sha256": {
+    "linux_task_tests.txt": "a9b049d266a3abd1e875c12549d7fa53d7aeb1f94900e2c40d15cd45f07de624",
+    "linux_acceptance.py": "31aaaf0e1f50f6474916466ce4dade4ed67209a086f1b58ee8d48bc7460e093d",
+    "contract_oracle.py": "4a68a6c20a49735180ff4480ac8739d77b09bff68c456589910b2b6481473645",
+    "Dockerfile.linux": "dcd6ab4b240dadbd6ecbd783d872c31d606a2d6e5c93188a60d5f1a0a697d0df",
+    "verify_delivery.py": "1a87cf2b89a105c278043c2857e769a5865fc87f236ab3ab256e5e9ef489a403"
+  },
+  "preserved_earlier_artifacts": true,
+  "hosted_ci": "deferred; all new commits carry skip-ci; no hosted run requested",
+  "main_merged": false,
+  "release_published": false,
+  "native_session_identity_restored": false,
+  "external_unfamiliar_user_trial": false,
+  "cross_client_route_coverage": "14/20 unchanged; this Linux task is OpenCode fresh-session continuation",
+  "limits": [
+    "Linux arm64/Debian12/Python3.11 only; x86_64/Python3.12+ and other native Linux client/auth routes not exercised here.",
+    "Remaining source exclusions are declared: generated PKG-INFO metadata and a nested hidden public/.github workflow; no lossless whole-tree claim.",
+    "Visible history is portable; hidden reasoning/tool/native identity/auth/automation state is not restored.",
+    "Technical operator acceptance, not a separate external-user trial. No Asya/production Paperclip or existing user projects/sessions selected or modified."
+  ]
+}

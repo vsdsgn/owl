@@ -1,0 +1,24 @@
+{
+  "status": "NOT_RUN",
+  "participant_id": null,
+  "participant_is_human": null,
+  "prior_owl_use": null,
+  "familiar_with_implementation": null,
+  "bundle_sha256": null,
+  "practice_source_origin": null,
+  "steps": {
+    "install": null,
+    "select_source_and_recipient": null,
+    "notice_omissions_before_consent": null,
+    "continue_task": null,
+    "find_changed_workspace": null,
+    "reopen_loss_report": null,
+    "recover_blocked_setup": null
+  },
+  "teach_back_answers": [],
+  "assistance_given": [],
+  "independent_task_verification": null,
+  "source_preservation_verified": null,
+  "participant_conclusion": null,
+  "moderator_conclusion": null
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-25",
+  "actor": "AI_AGENT_AT_OWNER_REQUEST",
+  "acceptance_type": "GUIDED_THROUGH_CHAT",
+  "independent_human_usability": "NOT_RUN",
+  "status": "PASS_TECHNICAL_NO_INFERENCE",
+  "fresh_wizard_processes": 4,
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "original_preparation_unchanged": true,
+  "recovered_workspace_matches_original": true,
+  "source_project_and_database_unchanged": true,
+  "migration_oracle": {
+    "status": "PASS",
+    "projects": 1,
+    "recipient_copies": 1,
+    "visible_messages": 2,
+    "exact_visible_history_in_recipients_and_continuation": true,
+    "appended_history_instruction_prefixes_preserved": 0,
+    "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+    "owl_modules_imported": false
+  },
+  "recovery_oracle": {
+    "status": "PASS",
+    "exact_source_files": 421,
+    "instruction_prefixes_preserved": 0,
+    "history_sessions": 1,
+    "visible_messages": 2,
+    "authenticated_archive_exact": true,
+    "canonical_history_exact": true,
+    "owl_imports": false,
+    "loss_report": {
+      "recorded_counts": {
+        "Unsupported/private/ignored project entries": 1,
+        "Linked or special project entries": 0,
+        "History redactions": 0,
+        "Omitted history records or blocks": 10,
+        "Unexported compressed Codex sessions": 0,
+        "Other unexported sessions": 0
+      },
+      "private_report_matches_archive": true,
+      "report_mode": "0600",
+      "workspace_path_present": true,
+      "report_sha256": "54d0524fe0daa5f8faeb976f3edc6094b2205dc98333a1710022c21237508619"
+    }
+  },
+  "native_session_restoration": false,
+  "participant_copy_state": "PREPARED_AND_RECOVERED_BY_AGENT_AT_OWNER_REQUEST",
+  "owner_feedback": "PENDING; template untouched",
+  "practice_passphrase": "Local-only newly generated fixture, 0600; value omitted",
+  "product_code_changed": false,
+  "checks": "Four real installed wizard processes and independent crypto/archive/history/file/loss checks; not a new unit-suite claim"
+}

@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-14",
+  "evidence_kind": "local unsigned public CLI acceptance on synthetic data",
+  "runs": [
+    {
+      "agent": "opencode",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "opencode",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 0,
+          "changed_files": 1,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 5,
+          "response_sha256": "ed251864987c367e9641fbdc89c1d83e9bf0fa2e3eecef8f301c79f619bfac81",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "opencode",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "evidence_sha256": {
+        "source.owltransfer": "518662818f341ca90d124765b37afc5ab9138752a637f9404a2f53e8134823ac",
+        "run/evidence/stdout.log": "5ec045ae3529b6e48660759e8db68180109e8c9cb5b87c095036c8d185b000f4",
+        "run/evidence/receipt.json": "ee107a495a7f42912664c46bf39cabdc615e0ac8d772f9491629c382583d8e9a"
+      }
+    },
+    {
+      "agent": "gemini",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "gemini",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 0,
+          "changed_files": 1,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 578,
+          "response_sha256": "6390abd3fc53c76edcaad8c67b9e92a97c707fbe3be5e7387ce7506005dc8910",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "gemini",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "evidence_sha256": {
+        "source.owltransfer": "da2fb8db205fff8b98c9e28971972098bc9c806cf908dac4d1638ce7501e527c",
+        "run/evidence/stdout.log": "3542ad42fc0ca1c7f7be309d7709e8b1109fdb1e4cca3b984401fadac399ab86",
+        "run/evidence/receipt.json": "cd8048a1efa0cdbbd3c80c36bce40aad5b241f1c7e7f4ab48b5f117878d90f0f"
+      }
+    },
+    {
+      "agent": "hermes",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "hermes",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 0,
+          "changed_files": 1,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 290,
+          "response_sha256": "4ea351210350719aa8e5d555192201e419ea155d6cdf0b1fbdf6f55d635f1f73",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "hermes",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "evidence_sha256": {
+        "source.owltransfer": "1503215f32430bbe120cd8d2564f8c9bebd9f593cc1838447d2bbe80a743d4df",
+        "run/evidence/stdout.log": "f46704afc497c63f1ed1053f54e43b1e83ae384b0acbab55e0410e7953a7be56",
+        "run/evidence/receipt.json": "f775a9f46c114f4aa5d51527f4c4404a0b7206f2a79f293b1e142fd78599427a"
+      }
+    }
+  ]
+}

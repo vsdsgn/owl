@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-22",
+  "evidence_kind": "local unsigned no-inference installed acceptance; live model continuation remains blocked",
+  "overall_live_status": "BLOCKED_UNVERIFIED_PROVIDER_COST",
+  "product_revision": "8ff0660d2a71b7a19d69b6ee0aeb10a1db62e7f8",
+  "wheel_sha256": "d13c0225c9157a6cf117b969f35ca5b110d0eb0e22c3c0cc4a7dba0f7527a4f2",
+  "sdist_sha256": "eeaaac1d99e1201e624fd5b636f71c02d6119243dbeee7b632eb403acb7be921",
+  "sdist_reproduces_wheel": true,
+  "runtime": {
+    "platform": "darwin",
+    "machine": "arm64",
+    "python": "3.11.16"
+  },
+  "native_version_probes": {
+    "gemini": {
+      "version": "0.67.0",
+      "command": "--version",
+      "exit_code": 0,
+      "model_requested": false
+    },
+    "hermes": {
+      "version": "0.21.3",
+      "upstream_revision": "14efb460",
+      "command": "--version",
+      "exit_code": 0,
+      "model_requested": false
+    }
+  },
+  "auth_metadata": {
+    "gemini_selected_auth_type": "gemini-api-key",
+    "gemini_oauth_cache_present": false,
+    "environment_key_present": false,
+    "key_free_or_paid_tier_verified": false,
+    "credential_files_opened_by_qa": false,
+    "native_key_loader_invoked": false
+  },
+  "source_kind": "preserved genuine isolated Codex session from the prior 2026-11-22 acceptance",
+  "source_not_regenerated": true,
+  "new_source_model_invocations": 0,
+  "new_recipient_model_invocations": 0,
+  "native_client_inference_verified": false,
+  "hosted_ci_started": false,
+  "paid_api_invocations": 0,
+  "human_usability": "NOT_RUN",
+  "runs": [
+    {
+      "status": "PREPARED_NO_INFERENCE",
+      "direction": "codex-gemini",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "b4052f88e61e1b43b3fa84b70c020a5928d6717a48f411d75c1007655a753acb",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": false,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "history_decision_present_in_imported_visible_messages": true,
+      "verified_recipient_workspaces": 3,
+      "changed_files": [],
+      "migration_recipients": [
+        "gemini",
+        "opencode",
+        "hermes"
+      ],
+      "imported_native_history_sessions": 1,
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "automatic_source_selected": true,
+      "provider_call_attempted": false,
+      "task_continuation_verified": false,
+      "native_session_resumed": false,
+      "independent_delivery": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 3,
+        "visible_messages": 6,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "saved_task": {
+        "status": "SAVED_TASK_VERIFIED_NO_INFERENCE",
+        "target": "gemini",
+        "installed_payload_files_match": 112,
+        "passphrase_prompted_again": false,
+        "provider_call_attempted": false,
+        "transfer_files_unchanged": true,
+        "private_report_has_actual_workspace": true
+      },
+      "artifact_sha256": {
+        "install.log": "dc7fcd78051b3a1373b67d651474e76b3dda73ee444f3ed0b82f47ddc9faaffd",
+        "source-catalog.json": "3f9bd074c2e9948fcdae71613c3aeba2edb074a270dd5a45812b42fcb8773b77",
+        "terminal.log": "48abd74f463cc7fa08d827bbc992da79d556e43efc2c389f905f75fd3225ca2c",
+        "wizard-exit.json": "40d549e5ccb7d8dae5aa5752e5e4f2594bc793881b25aeea236823ee6c8d20c4",
+        "baseline-tests.log": "64007d7580df4ab7f6bb9c1b22ca106bba63058081e2a4bbc1b4d147ae827794",
+        "recipient-tests.log": "cffec2ae3cc42e3e6a58b840042eb6c49544d2960c185ea22d1f116a51f389aa",
+        "saved-task-terminal-final.log": "cecc9fe1ba81282e0108084254b2c464c66f35572bbb8d28322b3466df5e365e"
+      },
+      "native_version_probe_log_sha256": "a6fcc5d96eed4f7ab817b3efc0da1f6ef4e1e736e7aa83361a66f2b965ccdb1e",
+      "offline_reverification_without_native_invocation": true
+    },
+    {
+      "status": "PREPARED_NO_INFERENCE",
+      "direction": "codex-hermes",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "b4052f88e61e1b43b3fa84b70c020a5928d6717a48f411d75c1007655a753acb",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": false,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "history_decision_present_in_imported_visible_messages": true,
+      "verified_recipient_workspaces": 3,
+      "changed_files": [],
+      "migration_recipients": [
+        "gemini",
+        "opencode",
+        "hermes"
+      ],
+      "imported_native_history_sessions": 1,
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "automatic_source_selected": true,
+      "provider_call_attempted": false,
+      "task_continuation_verified": false,
+      "native_session_resumed": false,
+      "independent_delivery": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 3,
+        "visible_messages": 6,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "saved_task": {
+        "status": "SAVED_TASK_VERIFIED_NO_INFERENCE",
+        "target": "hermes",
+        "installed_payload_files_match": 112,
+        "passphrase_prompted_again": false,
+        "provider_call_attempted": false,
+        "transfer_files_unchanged": true,
+        "private_report_has_actual_workspace": true
+      },
+      "artifact_sha256": {
+        "install.log": "e1067c6e324316cc6dcfe4d1653271ede5a02803015db695eb0e4d6a045c157a",
+        "source-catalog.json": "3f9bd074c2e9948fcdae71613c3aeba2edb074a270dd5a45812b42fcb8773b77",
+        "terminal.log": "8f73671a45b7c85fc620334f0415693bbc59bfef55886805b4a310bf2d31574b",
+        "wizard-exit.json": "40d549e5ccb7d8dae5aa5752e5e4f2594bc793881b25aeea236823ee6c8d20c4",
+        "baseline-tests.log": "5855c6d598e785bb25634b004d7484e5bb4e06aae6c5f96e1cba7f2069b9b3a1",
+        "recipient-tests.log": "dc2502d1caf6cad78b0c74e27919cb4d5d7d74c1d676c63cf37acf1f2e3e1a1b",
+        "saved-task-terminal-final.log": "3ce8ceff13834f78327f99c849eb4c07b447b108cce3b6b2719a5a393119fbb5"
+      },
+      "native_version_probe_log_sha256": "b1e4f2262b48c2cc57dbc26d0b66f7cb105e33d63740578141356a563d18849d",
+      "offline_reverification_without_native_invocation": true
+    }
+  ],
+  "local_checks": {
+    "pre_fix_revision": "f8f9c53",
+    "pre_fix_new_regressions": 2,
+    "pre_fix_failures": 2,
+    "baseline_log_sha256": "e5a32a4b87dd92a587180b27008cb1daae9fa12fb2011c6039edd9456231d20d",
+    "new_regressions": 5,
+    "targeted_tests_passed": 48,
+    "pty_tests_passed": 8,
+    "full_source_tests": 914,
+    "full_source_skipped": 23,
+    "full_source_status": "OK",
+    "full_source_log_sha256": "c68104891346a179bc14a261822d61e1b516e2c12358d7b18cf266479209f5d7",
+    "targeted_log_sha256": "1512942370c2a768651272e9fc46656e203a1f548427f2e497b482e9f50ccdba",
+    "pty_log_sha256": "114161c4f20db969294cd7f2186e7ba7d7ff7f5f509121f023b9785042de047c",
+    "new_linux_suite_run": false,
+    "extracted_sdist_suite_run": false
+  }
+}

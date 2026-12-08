@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned separate clean installs and genuine PTY/client invocations",
+  "runs": [
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "918bd57f77b021108f0a9647e445eb9c587ef2e01816ae9ab5344486a836e396",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "native_client": "real gemini CLI",
+      "target": "gemini",
+      "live": true,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "installed_launcher_sha256": "2458358de9e8945e8d8432d4b23bec9271e5079d497f4958cda547c137a5e023",
+      "artifact_sha256": {
+        "install.log": "70f9f74f1d38359ba69fa7fa8d356b58d59d4b7f8206e68145cb3e65a1389fe4",
+        "terminal.log": "72b74243f8aac98a20b91335230b4d5675b37a9e13b5d9487e632f4671ea6e5f"
+      },
+      "migration_artifact_sha256": {
+        "projects/backups/Tickets.owlsealed": "15abed9cf643679b9390ca84f3625814e568549d484729a7d2c75aabdecabd86",
+        "continuation/run/evidence/receipt.json": "918bd57f77b021108f0a9647e445eb9c587ef2e01816ae9ab5344486a836e396",
+        "continuation/run/evidence/stdout.log": "ff2974cd56ed13e8046818d66973dc7ac60afd785ddd4799ce6a3089ed7a0d80",
+        "continuation/run/workspace/src/tickets.py": "8aa79cc024cc77d02d0348ccf20c11bd029c0fba8104dd09d9109fec19c0625e"
+      },
+      "created_source": "def ticket(n):\n    return f\"OWL-21082CFB:{n + 37:05d}\"\n",
+      "provider": "personal Gemini 3.8 Flash",
+      "native_profile_isolated": true,
+      "auth_home_used_only_for_key_loader": true,
+      "no_source_session_resume_claim": true
+    },
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "a51bb7711920b14c8adb0b542f42e1b38dacc3155739ea6309535188d18e6b63",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "native_client": "real hermes CLI",
+      "target": "hermes",
+      "live": true,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "installed_launcher_sha256": "2458358de9e8945e8d8432d4b23bec9271e5079d497f4958cda547c137a5e023",
+      "artifact_sha256": {
+        "install.log": "8d6d83758fbbebc210a4b35a7c2cf45a7e1db984aababa8066c445f2c0136d1f",
+        "terminal.log": "f9ae8e7aee3abd1a7c39b819a4c4a214a0adfee32935a6034035d00ea1d375f2"
+      },
+      "migration_artifact_sha256": {
+        "projects/backups/Tickets.owlsealed": "e5e4e4db0dcdea5add5a1d9d46fbba49a9829bfc830c03a78f84b552f74e9368",
+        "continuation/run/evidence/receipt.json": "a51bb7711920b14c8adb0b542f42e1b38dacc3155739ea6309535188d18e6b63",
+        "continuation/run/evidence/stdout.log": "d74bb1dff2eb67dc501c033c000d20eb6b18e87d86a9377d0d4ef848cb7b9d4d",
+        "continuation/run/workspace/src/tickets.py": "4d44ba19b54bb0ea5de3459ddfde76dd71ff95126a2e4d653909afba6412fd19"
+      },
+      "created_source": "def ticket(n: int) -> str:\n    return f\"OWL-5D370C68:{n + 37:05d}\"\n",
+      "provider": "personal Gemini 3.8 Flash",
+      "native_profile_isolated": true,
+      "auth_home_used_only_for_key_loader": true,
+      "no_source_session_resume_claim": true
+    }
+  ],
+  "billing": "Dollar costs unavailable; native invocations may include multiple provider requests."
+}

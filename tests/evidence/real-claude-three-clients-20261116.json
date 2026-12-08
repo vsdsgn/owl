@@ -1,0 +1,385 @@
+{
+  "date": "2026-11-16",
+  "evidence_kind": "local unsigned genuine Claude history and real OWL task through clean installed Gemini/OpenCode/Hermes PTY wizards",
+  "source_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+  "source_native_sha256": "32b0eef2d5197a799f74d747c9076c52036f58e5c3657e6f35839dd79efcc496",
+  "source_project_files": 376,
+  "source_regression_tests_sha256": "cb8b5b6ccf05664bc3e7154b0322b5ce96dd7210f6d65adfc2153e3ea8475042",
+  "source_invocations_this_acceptance": 0,
+  "source_reused_unchanged": true,
+  "source_and_original_native_and_copied_native_unchanged": true,
+  "successful_runs": [
+    {
+      "target": "gemini",
+      "attempt": "claude-gemini-focused",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 878,
+        "response_sha256": "588995fffc5b0f0f04e79fa72c56b19c6fbb18a8b552cf0edb8fdff37830b7c5",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "verified_history_sessions": 1,
+      "visible_messages": 2,
+      "omitted_records_or_blocks": 82,
+      "changed_files": [
+        "workledger/quickstart.py"
+      ],
+      "added_files": 0,
+      "installed_module_sha256": {
+        "native_continuation.py": "43eb085b5f465c940df2364ddf1f5aadaee24ca613b47814adc335626c5ec459",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+      },
+      "source_archive_status": "VERIFIED_UNIFIED_OWL_TRANSFER",
+      "native_tool_calls": {
+        "read_file": 6,
+        "replace": 1
+      },
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "claude-gemini",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "32b0eef2d5197a799f74d747c9076c52036f58e5c3657e6f35839dd79efcc496",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/quickstart.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 10
+      },
+      "source_tests_passed_unchanged": 14,
+      "independent_history_cases_passed": 10,
+      "effective_prompt_matches_final_checkout": true,
+      "artifact_sha256": {
+        "archive": "9e268fa1bb3fab8b09fe51f5241d514be7fab92bc08f93203094a4558bd8caca",
+        "backup": "3a596db5e2b105fa483a1c6bd94b3db0e263064c021ee20eb00f282560680828",
+        "context": "c9f31a9dcd5226ad85e375722e9d42f89f29ebf81612d8f2cc20c904d95ef6e9",
+        "readable_history": "2bb165d7bc8641a736e88d070f633ba95329567cbe1451f5c9db98fe9b970aa4",
+        "receipt": "896f91123a9326ea47d96eedf20f2f7c99d23b2463eaefdbfdcb60f02fd8de9b",
+        "stdout": "eb9fb90634c7f61b54e1f03e436ef5ed8dd252c840356c32283adc57e2e63751",
+        "stderr": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+        "terminal": "cba4e971fe069e5b1bf1af7014650f42bf239a3848e62d3c2417779f73986cbb",
+        "install": "89595a49aabf4a023bf41c1c9e0c8ec15db33e7758c64c62812cc4d6d2ddf977",
+        "baseline_tests": "026b80e821f14d8da7406779d9f5f5246e6f7ebd9219ed546d775e6b3aa37cc9",
+        "recipient-tests.log": "ac6e9da8bd627c0143d4f0935a2191f667799eff6766b01790f29565bc679b61",
+        "independent-history-decision.log": "a4874fc655f3594d92e0768b78adfe731bc628498fbecb24e05313c9fd1aa26f",
+        "implementation": "72cd8ff02d0b87b4d49026e6882f41109dd93a3112af7f53bef490c45672ee73",
+        "regression_tests": "cb8b5b6ccf05664bc3e7154b0322b5ce96dd7210f6d65adfc2153e3ea8475042"
+      }
+    },
+    {
+      "target": "opencode",
+      "attempt": "claude-opencode-first",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 220,
+        "response_sha256": "93cb663e599c3f2b37deae95628450f81cbf665b7ac5b7564c5b6d2e35432ac7",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "opencode",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "verified_history_sessions": 1,
+      "visible_messages": 2,
+      "omitted_records_or_blocks": 82,
+      "changed_files": [
+        "workledger/quickstart.py"
+      ],
+      "added_files": 0,
+      "installed_module_sha256": {
+        "native_continuation.py": "43eb085b5f465c940df2364ddf1f5aadaee24ca613b47814adc335626c5ec459",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+      },
+      "source_archive_status": "VERIFIED_UNIFIED_OWL_TRANSFER",
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "claude-opencode",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "32b0eef2d5197a799f74d747c9076c52036f58e5c3657e6f35839dd79efcc496",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/quickstart.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 10
+      },
+      "source_tests_passed_unchanged": 14,
+      "independent_history_cases_passed": 10,
+      "effective_prompt_matches_final_checkout": true,
+      "artifact_sha256": {
+        "archive": "7ca5bd90027e428d89bd0bcc2873a5cb069cdc8e25eca2b172d5b64b07b763f4",
+        "backup": "6779a0a5486c60d4111f7e1f899b94614cc6b5483562448d9a28b434a40de79a",
+        "context": "c9f31a9dcd5226ad85e375722e9d42f89f29ebf81612d8f2cc20c904d95ef6e9",
+        "readable_history": "2bb165d7bc8641a736e88d070f633ba95329567cbe1451f5c9db98fe9b970aa4",
+        "receipt": "a55c2092e529550535f4186fd51bad3ddc13fdffdfafb4b5e6adf7843051df6f",
+        "stdout": "2223cb867f05a42c793565cceb314d7684c193f658a45c526b98f53568175355",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "terminal": "e17b3318113523366c6cc1b92e7d4afd0081b1c254ff316ef60ee4b60b8ad9f9",
+        "install": "65f94f70fb908056edc8010bd07ec21f8b20b67d946ad193c0401f4dca7a63e6",
+        "baseline_tests": "7b126d2c9c388bd16768864148e5265cd4896055498af03236dca3d2f5b88623",
+        "recipient-tests.log": "ac6e9da8bd627c0143d4f0935a2191f667799eff6766b01790f29565bc679b61",
+        "independent-history-decision.log": "a4874fc655f3594d92e0768b78adfe731bc628498fbecb24e05313c9fd1aa26f",
+        "implementation": "b85c2de79dd22b3534fead4ae19bcfe852605f59abca28321994e60900156d74",
+        "regression_tests": "cb8b5b6ccf05664bc3e7154b0322b5ce96dd7210f6d65adfc2153e3ea8475042"
+      }
+    },
+    {
+      "target": "hermes",
+      "attempt": "claude-hermes-literal-patch",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 921,
+        "response_sha256": "693e758d76203b01f9a7cd95c3e67229eb3f3dcd2fef669398040c820536fb42",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "hermes",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "verified_history_sessions": 1,
+      "visible_messages": 2,
+      "omitted_records_or_blocks": 82,
+      "changed_files": [
+        "workledger/quickstart.py"
+      ],
+      "added_files": 0,
+      "installed_module_sha256": {
+        "native_continuation.py": "9e4faf00a471d8992017b419b646be17ef4122ec9e0c0fcb9fa288c22e119c4a",
+        "continuation_hermes.py": "76c5c9b2d6d8b6c025b527889283c14ea59f13678eca9bed1056d0acd20fa4da",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+      },
+      "source_archive_status": "VERIFIED_UNIFIED_OWL_TRANSFER",
+      "native_tool_calls": {
+        "read_file": 7,
+        "patch": 1
+      },
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "claude-hermes",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "32b0eef2d5197a799f74d747c9076c52036f58e5c3657e6f35839dd79efcc496",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/quickstart.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 10
+      },
+      "source_tests_passed_unchanged": 14,
+      "independent_history_cases_passed": 10,
+      "effective_prompt_matches_final_checkout": true,
+      "artifact_sha256": {
+        "archive": "a167ebabfeb76c272bca4df0c1f3cab6b364aaf8d2a7b6bd1009b91aa39693d1",
+        "backup": "cb153e0705ce3dc97e722636915c62b39cf0f272c9b9ced137f6518845cee4e3",
+        "context": "c9f31a9dcd5226ad85e375722e9d42f89f29ebf81612d8f2cc20c904d95ef6e9",
+        "readable_history": "2bb165d7bc8641a736e88d070f633ba95329567cbe1451f5c9db98fe9b970aa4",
+        "receipt": "3320e05cd3155cf621f5d63d181b6dc1aef5b8de00a288028a847024c96e4782",
+        "stdout": "dc6d2f4866876766c3e2b4120b1004990f9edcbb0a0d04f496e55212af3577ab",
+        "stderr": "36a214e866b0bc5cd94897ce61e164025e6f21cfb628e6698420de102f39caa6",
+        "terminal": "628badd2e4496befe28cc79da9d1ccf632422715b64e29d2f17d67d06820cb85",
+        "install": "98f25cbe4065fdf802d0394d772bc39da3af0e99c89d81a3666aeb3b81f3aac8",
+        "baseline_tests": "228a421a8159f240759eb07b2d32b65fa117ec8b986d4ffe70371825d1d57f55",
+        "file_events": "c7609eeacbc2317b5983a4ca46e4efbae8e11003377d69ff3daf779bbe7f802d",
+        "recipient-tests.log": "ac6e9da8bd627c0143d4f0935a2191f667799eff6766b01790f29565bc679b61",
+        "independent-history-decision.log": "a4874fc655f3594d92e0768b78adfe731bc628498fbecb24e05313c9fd1aa26f",
+        "implementation": "ae04b56518499aa16ee9cd538fd0c86eb8796d16292783aa8aa0664cca289b03",
+        "regression_tests": "cb8b5b6ccf05664bc3e7154b0322b5ce96dd7210f6d65adfc2153e3ea8475042"
+      }
+    }
+  ],
+  "failed_attempts": [
+    {
+      "target": "gemini",
+      "attempt": "claude-gemini-first",
+      "acceptance_status": "FAIL_TIMEOUT_NO_EDIT",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": null,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_TIMED_OUT",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "verified_history_sessions": 1,
+      "visible_messages": 2,
+      "omitted_records_or_blocks": 82,
+      "changed_files": [],
+      "added_files": 0,
+      "installed_module_sha256": {
+        "native_continuation.py": "dc4845805dca1fe91c7100d189503a7da382bc0cb22efd494d2f6cd0ef28dc84",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+      },
+      "source_archive_status": "VERIFIED_UNIFIED_OWL_TRANSFER",
+      "native_tool_calls": {
+        "read_file": 15
+      },
+      "task_completion_claimed": false,
+      "artifact_sha256": {
+        "archive": "fd54939a586cc148ca852cc8d5411b6b70306871f1fa31a9bd593c808d53475b",
+        "backup": "2bfa809444ca3803c82a75b80ff37a4d93862e82e1ba516e7ec79e8b4b46cea4",
+        "context": "c9f31a9dcd5226ad85e375722e9d42f89f29ebf81612d8f2cc20c904d95ef6e9",
+        "readable_history": "2bb165d7bc8641a736e88d070f633ba95329567cbe1451f5c9db98fe9b970aa4",
+        "receipt": "7215db32ca7d70144a587280e120b490eec8e497d981878587d4e13c9eef09e6",
+        "stdout": "9704fc4fff8dd31f6e3fa66910483113ab872f2f95f2a248d87f753bdff61251",
+        "stderr": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+        "terminal": "1f9e51f0f530157a24c6c1c1acac384ea4803180ea67bc0e271fefa813121173",
+        "install": "f023492a93c5a320fb167d5e9632106f129319d431a021df21cafec790e8ed4b",
+        "baseline_tests": "228a421a8159f240759eb07b2d32b65fa117ec8b986d4ffe70371825d1d57f55"
+      }
+    },
+    {
+      "target": "hermes",
+      "attempt": "claude-hermes-first",
+      "acceptance_status": "FAIL_TIMEOUT_NO_EDIT",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": null,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_TIMED_OUT",
+        "target": "hermes",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "verified_history_sessions": 1,
+      "visible_messages": 2,
+      "omitted_records_or_blocks": 82,
+      "changed_files": [],
+      "added_files": 0,
+      "installed_module_sha256": {
+        "native_continuation.py": "43eb085b5f465c940df2364ddf1f5aadaee24ca613b47814adc335626c5ec459",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+      },
+      "source_archive_status": "VERIFIED_UNIFIED_OWL_TRANSFER",
+      "native_tool_calls": {
+        "read_file": 8
+      },
+      "task_completion_claimed": false,
+      "artifact_sha256": {
+        "archive": "af945b4a2441dfb2a08ff3875b947293219907ede10c9e46ed0b3c28767af67f",
+        "backup": "487079a3ecb5f0af3f226291b9b1d73c915fbf832fde2f710f5dd302ee1e7d3f",
+        "context": "c9f31a9dcd5226ad85e375722e9d42f89f29ebf81612d8f2cc20c904d95ef6e9",
+        "readable_history": "2bb165d7bc8641a736e88d070f633ba95329567cbe1451f5c9db98fe9b970aa4",
+        "receipt": "117dbdc2d8cdf3e9350149aa1f450e5609c8aa99d5aa5f026f3550681de2f15b",
+        "stdout": "ea659b9a02386d32e68536cab823fca318fbcab748d83d7fca72ff76fd975ed0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "terminal": "8bfe34056c510232a23dc3f4bd4d9352b8b4bade115245ce5c79a06cd646a7e8",
+        "install": "0507a9d70443b3d5474a38d91f77273fc46096d0ce38415ee7d8b50bda6ed8e7",
+        "baseline_tests": "7b126d2c9c388bd16768864148e5265cd4896055498af03236dca3d2f5b88623",
+        "file_events": "969a686daee14b2eaf01e5e5c456af8e3b005004336d2823abdc23ac46b1e62e"
+      }
+    }
+  ],
+  "native_recipient_invocations": 5,
+  "independent_history_cases_total": 30,
+  "local_validation": {
+    "tests": 776,
+    "skipped": 22,
+    "status": "OK",
+    "new_regressions": 7,
+    "suite_log_sha256": "65ae6fc6d1355950341147f14d7e2db4a64adbd6c4e3cb850ee48a087887a883"
+  },
+  "final_module_sha256": {
+    "native_continuation.py": "9e4faf00a471d8992017b419b646be17ef4122ec9e0c0fcb9fa288c22e119c4a",
+    "continuation_hermes.py": "76c5c9b2d6d8b6c025b527889283c14ea59f13678eca9bed1056d0acd20fa4da",
+    "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a"
+  },
+  "billing": "Five recipient native task invocations: two Gemini, one OpenCode, two Hermes. Each can include multiple provider requests; dollar costs unavailable. Source reused without another native invocation.",
+  "limits": [
+    "Fresh target sessions using supported visible history, not native source session identity/tool/reasoning/credential/MCP/automation restoration.",
+    "First Gemini and Hermes calls timed out without edits; retained backups/evidence were reverified and are not counted as task successes.",
+    "Literal Hermes patch only permits a unique bounded replacement in an already authorized file; multi-file/V4A payloads and replace_all are rejected before native dispatch.",
+    "Gemini/OpenCode succeeded before the later Hermes-only adapter/prompt addition. Actual module hashes are recorded; all successful effective prompts match final checkout.",
+    "Only the selected isolated real OWL source task and its exact new Claude session were reused; no corporate data or Asya state selected.",
+    "Local unsigned operator evidence is not independent external-user acceptance or vendor attestation."
+  ],
+  "prior_claude_to_codex_artifacts_match_recorded_hashes": 13
+}

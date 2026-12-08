@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "verified_recipient_workspaces": 4,
+  "independent_cases_passed": 3,
+  "continuation_status": "NATIVE_AGENT_RESPONDED",
+  "new_files": [],
+  "task_receipt_sha256": "6cc47c5bc9aef2700eb8443f79fc8cbfa48daf8821f48c8607692f1b14423a7c",
+  "clean_install": true,
+  "installed_package_used": true,
+  "pty_wizard": true,
+  "target": "claude",
+  "live": true,
+  "native_client": "real claude CLI",
+  "reused_verified_transfer": true,
+  "new_backup_password_prompt": false,
+  "repeat_denied": true,
+  "sources_unchanged": true,
+  "backups_unchanged": true,
+  "archive_unchanged": true,
+  "history_content_not_echoed": true,
+  "passphrase_hidden": true,
+  "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+  "prior_blocker": "NEEDS_NATIVE_CLI_LOGIN",
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned clean installation and genuine saved-task PTY/native Claude execution",
+  "native_client_version": "2.1.323",
+  "native_auth_method": "personal claude.ai OAuth",
+  "native_source_home_isolated": true,
+  "ambient_api_gateway_variables_excluded": true,
+  "no_source_session_resume_claim": true,
+  "artifact_sha256": {
+    "install.log": "2d5f84f17e64e4ec9bf35c4d5fcf2879310476c1d384e51fc055bb18dca4d731",
+    "terminal.log": "9abb8caa266c6d8554b651c27aae1da73ad25104af80a949fb7fa75788b1d86c"
+  },
+  "installed_module_sha256": {
+    "native_continuation.py": "cb9ef2f639d1c3b5d8e78b92516b3ba0d13d44920196cb0f6f28e1a6605f4b7e",
+    "quickstart.py": "9ddd1435ad81ec998c14e2d237b7217dacd3970211af64608a26705fcb454203",
+    "connect_manager.py": "21ed2b0ad897e02583c3205f45f9e61f0935614279be40927717ac2cad583b1c"
+  },
+  "migration_artifact_sha256": {
+    "projects/backups/Tickets.owlsealed": "e2a83f516632e7980dc21a55452b7aa342a05170762eb299ce74333293c6f1c3",
+    "continuation/source.owltransfer": "b4b9340c67f1b6ed1bba80fc807bdea98038f7d8afd381fd104da963cd5deabd",
+    "continuation/run/evidence/receipt.json": "6cc47c5bc9aef2700eb8443f79fc8cbfa48daf8821f48c8607692f1b14423a7c",
+    "continuation/run/evidence/stdout.log": "31749eb5d2b6960598b4cebf09e1314ca3f8b094041b390fb4bea08b24837459",
+    "continuation/run/evidence/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "continuation/run/workspace/tickets.py": "1e3602fdcd8ad12a6e5d563ffbed97055ae1a6db75879a59bd87ef281208ddfb"
+  },
+  "receipt": {
+    "added_files": 0,
+    "changed_files": 1,
+    "exit_code": 0,
+    "mode": "workspace-write",
+    "native_session_resumed": false,
+    "original_source_modified": false,
+    "provider_call_attempted": true,
+    "response_chars": 682,
+    "response_sha256": "bbb8176c8a305750efc66ecae188fdbba8c830fa9fb7cc7d2e0ab87964ef84b9",
+    "schema": "owl-native-continuation-1",
+    "status": "NATIVE_AGENT_RESPONDED",
+    "target": "claude",
+    "task_completion_independently_verified": false
+  },
+  "implemented_source": "def ticket(n):\n    return f\"OWL-29AE6932:{n + 37:05d}\"\n",
+  "prior_blocked_evidence": {
+    "file": "tests/evidence/clean-codex-claude-wizard-20261115.json",
+    "run_index": 1,
+    "same_archive_and_encrypted_backup": true,
+    "prior_workspace_sha256": "9ac3657b6091a57075eb104a6939836a0eaebc3da4022265fccfe37dcc0b8491"
+  },
+  "billing": "One real native task invocation using personal OAuth; may include multiple model requests; dollar cost unavailable. Repeat was denied before another call.",
+  "local_validation": {
+    "status": "OK",
+    "test_count": 712,
+    "skipped": 22,
+    "full_suite_log_sha256": "933a696a18a070d4e1e97c1b63580b4b9fe4b66c58890d038246ecc85850a621"
+  }
+}

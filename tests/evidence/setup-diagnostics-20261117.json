@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "source_commit": "6ec12321349ececf12a2212868ca1227e103a096",
+  "platform": "macOS arm64",
+  "python": "3.11.16",
+  "wheel_sha256": "8012dd43738d48d31ee7cdeac39bd88d7ae1c7e883b81dec728394eb8960e283",
+  "sdist_sha256": "563f3511119528b1240afd8c9a2b66ca0b96dc3ca3be114c10d3527c9562a959",
+  "installed_payload_files_verified": 111,
+  "clean_install_and_same_version_update": true,
+  "setup_cli_status": {
+    "opencode": "SETUP_CHECKED",
+    "hermes": "SETUP_REQUIRED"
+  },
+  "setup_menu_pty": true,
+  "legacy_doctor_preserved": true,
+  "no_crypto_installed_cli_and_pty": true,
+  "missing_crypto_stops_before_passphrase_and_config_creation": true,
+  "migration_fixture_contexts": 4,
+  "fixture_task_cases": 3,
+  "fixture_is_real_llm": false,
+  "model_or_paid_api_calls": 0,
+  "hosted_ci_run": false,
+  "new_native_linux_acceptance": false,
+  "new_real_client_acceptance": false,
+  "full_source_checkout_suite": {
+    "status": "OK",
+    "tests": 874,
+    "skipped": 23,
+    "loopback_permission_required": true
+  },
+  "new_regressions": 12,
+  "full_extracted_sdist_suite_run": false,
+  "sdist_reproduces_wheel": true,
+  "dependency_wheel_origin": "retained matching macOS/Python3.11 bundle"
+}

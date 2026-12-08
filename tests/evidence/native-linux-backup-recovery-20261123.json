@@ -1,0 +1,147 @@
+{
+  "status": "PASS_NO_INFERENCE",
+  "runtime": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux",
+    "pointer_bits": 64,
+    "native_linux_x86_64_preflight": {
+      "cpu_vendor_ids": [
+        "AuthenticAMD"
+      ],
+      "cpu_long_mode": true,
+      "qemu_in_cpu_or_process_maps": false
+    }
+  },
+  "wheel_sha256": "706009f5ce27b165941ce887bf9d0c1dc2c7195e4818d2e87bb74e7307888e18",
+  "source_backup_sha256": "9c731189f6935f56ac65f95bb218004af4feb3290d7bb1cfa1e860a0529d3b35",
+  "installed_payload_files": 112,
+  "input_backup_read_only": true,
+  "encrypted_input_unchanged": true,
+  "runs": [
+    {
+      "target": "gemini",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0
+    },
+    {
+      "target": "hermes",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0
+    }
+  ],
+  "corrupted_backup_exit_code": 2,
+  "corrupted_backup_output_created": false,
+  "native_model_invocations": 0,
+  "task_completion_verified": false,
+  "date": "2026-11-23",
+  "kind": "native Linux installed backup-to-saved-task acceptance; no inference",
+  "source_commit": "f2294994c07f29c09d0110e75c1480731ca3e273",
+  "qa_revision": "3b2f03f",
+  "sdist_sha256": "bd4756ab4cf36d0c8a99ca879eae197eebca7b99073a82ef08fe580b5bc16d74",
+  "linux_manifest_sha256": "4fb3f1999ea1d99d4067652f0af8a2ed45f103c594a6467bd041626dedfbca55",
+  "suites": {
+    "full-sdist": {
+      "exit_code": 0,
+      "tests": 928,
+      "skipped": 27,
+      "status": "OK",
+      "log_sha256": "a527a223c7ea76751d46527c6e0574dff9303d2cd869494cdd92c87582e9776b"
+    },
+    "release-gates": {
+      "exit_code": 0,
+      "tests": 11,
+      "skipped": 0,
+      "status": "OK",
+      "log_sha256": "bceeb066dccdd5f49666e13e82e2c848a5764eedc36498918afb1374e4174df5"
+    },
+    "current-qa": {
+      "exit_code": 0,
+      "tests": 7,
+      "skipped": 0,
+      "status": "OK",
+      "log_sha256": "7c5354a8a8292e0588ff133da454149063e1c7a3a0c3c062295376126d2b98e5"
+    }
+  },
+  "private_log_sha256": {
+    "tampered.log": "ce046ebea66645e2664f87eaff267536a418a0b330a1af68923f8343bd2950c0",
+    "install.log": "9efb297da8abeeab49e13af320acf73f5615a798920f4709da9d5865628f8ab2",
+    "gemini/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5",
+    "gemini/saved.log": "4d21c400b0f61e135c7856854e34bbf39978cc55487df9d18b94b90592a2d572",
+    "gemini/restore.log": "f4c183c72b19c5c1217604ffbd8ab018b74d3559246e6dfe9299c4670fc236b1",
+    "hermes/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5",
+    "hermes/saved.log": "2cbfa80c71993eda06a245ef81d0743db6e47f1d6dc830296174f078fd487450",
+    "hermes/restore.log": "85771d438cf0a2349e36b83206cc1787e17e42d69e441ae5213c1b16c29d8934"
+  },
+  "qa_helper_sha256": {
+    "backup_recovery_acceptance.py": "73118ed9c4e86f186b9da234d8c95e7b0d984e3ab9062a8a09b51cd0e3e5cbfd",
+    "recovery_oracle.py": "0745617f6cc33621a5c4f15f716cb028c78e1839294421855cfddfb8cea19420",
+    "test_backup_recovery_acceptance.py": "f9360c71f392fbcb2e765a43543eb7e63ecf6dce62491104eff829beaec93053",
+    "run_inside.py": "aed2ddf4c1278578f88239aac3a3f40d85af3c6ace1bd40897e079e2fe993bdc"
+  },
+  "elf_machine_ids": {
+    "python": 62,
+    "cryptography": 62,
+    "cffi": 62
+  },
+  "old_source_locations_absent": true,
+  "source_native_profiles_copied": false,
+  "human_usability": "NOT_RUN",
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "distinct_live_task_directions": "14/20; historical evidence only",
+  "container_isolation": {
+    "network": "none",
+    "host_mounts": 0,
+    "user": "1000:1000",
+    "memory_limit_bytes": 1073741824,
+    "cpu_quota_nanocpus": 1000000000,
+    "pids_limit": 256,
+    "all_capabilities_dropped": true,
+    "no_new_privileges": true,
+    "oom_killed": false
+  },
+  "container_stopped_and_data_retained": true,
+  "current_checkout_mac": {
+    "tests": 935,
+    "skipped": 23,
+    "status": "OK",
+    "log_sha256": "1ba6f221caf84bc38e31e7e7ceca663808a0584f479bad6341d2d6c41c905fa6"
+  },
+  "linux_bundle_archive_sha256": "76a1027a15a24ecbe3111e625975b9d0ffde357f2df381c70de48a95132ec5c1",
+  "linux_bundle_archive_bytes": 6170659,
+  "archive_assembled_reproducibly_locally": true,
+  "product_changes_in_this_followup": false,
+  "qa_corrections": [
+    "Minimal oracle fixture expects three archived files including portable metadata; initial failure retained and corrected without weakening exact comparison",
+    "Launch/collection scripts staged separately with readable QA-only permissions; private logs retained and only hashes collected"
+  ]
+}

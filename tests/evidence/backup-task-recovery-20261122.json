@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-22",
+  "kind": "local unsigned backup-only saved-task acceptance; no inference",
+  "product_source": "f2294994c07f29c09d0110e75c1480731ca3e273",
+  "wheel_sha256": "706009f5ce27b165941ce887bf9d0c1dc2c7195e4818d2e87bb74e7307888e18",
+  "sdist_sha256": "bd4756ab4cf36d0c8a99ca879eae197eebca7b99073a82ef08fe580b5bc16d74",
+  "sdist_reproduces_wheel": true,
+  "source_payload_matches_wheel_files": 112,
+  "runtime": {
+    "platform": "darwin",
+    "machine": "arm64",
+    "python": "3.11.16"
+  },
+  "source_backup": "preserved genuine isolated Codex task from the earlier 2026-11-22 acceptance",
+  "only_encrypted_backup_staged": true,
+  "input_backup_read_only": true,
+  "original_source_not_regenerated": true,
+  "new_source_model_invocations": 0,
+  "new_recipient_model_invocations": 0,
+  "installed_acceptance": {
+    "source_backup_sha256": "9c731189f6935f56ac65f95bb218004af4feb3290d7bb1cfa1e860a0529d3b35",
+    "installed_payload_files_match": 112,
+    "runs": [
+      {
+        "target": "gemini",
+        "entrypoint": "installed wizard menu 9",
+        "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+        "visible_messages": 6,
+        "history_sessions": 1,
+        "portable_files_verified": 377,
+        "decrypted_archive_exact": true,
+        "exact_history_preserved": true,
+        "saved_task_declined_without_password": true,
+        "all_recovery_bytes_unchanged_after_inspection": true,
+        "encrypted_input_unchanged": true,
+        "model_calls": 0,
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0
+      },
+      {
+        "target": "hermes",
+        "entrypoint": "installed CLI from-backup",
+        "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+        "visible_messages": 6,
+        "history_sessions": 1,
+        "portable_files_verified": 377,
+        "decrypted_archive_exact": true,
+        "exact_history_preserved": true,
+        "saved_task_declined_without_password": true,
+        "all_recovery_bytes_unchanged_after_inspection": true,
+        "encrypted_input_unchanged": true,
+        "model_calls": 0,
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0
+      }
+    ],
+    "installed_tampered_backup_rejected_exit_code": 2,
+    "tampered_recovery_has_no_output": true,
+    "task_completion_verified": false
+  },
+  "independent_oracle": "AES-GCM/Scrypt + ZIP CRC/SHA-256 + exact canonical history and source bytes",
+  "new_regression_tests": 10,
+  "full_checkout": {
+    "tests": 928,
+    "skipped": 23,
+    "status": "OK",
+    "log_sha256": "7a4b70811a9ede2255507258d55efa71b1a677902fb74f45b44b951d431147bc"
+  },
+  "suites": {
+    "full-sdist": {
+      "tests": 928,
+      "skipped": 23,
+      "status": "OK",
+      "log_sha256": "49b9726ec715222cbfafd3c7f13c3b89091ff2c500b258d05b55087c787c8c59"
+    },
+    "release-gates": {
+      "tests": 11,
+      "skipped": 0,
+      "status": "OK",
+      "log_sha256": "f87039302bab4170e5dd9f44461c32617c49f1b4cdbbe0f6891de93c353548d2"
+    }
+  },
+  "artifact_log_sha256": {
+    "install.log": "86d103225199556588a7be060d1501cf899193209ee794021c18313a0f2472e6",
+    "wizard.log": "0a5720bdbcf5b8bd094eafe36c79d953519948e4487a7f92f1f7eae5316d88fa",
+    "cli.log": "4eb4aee307b271de92678f65590e561f36d73073db12d72d2b863310a628b7ad",
+    "gemini-saved.log": "cbbb44bc311429004b320538d8f64d4be2f5a4a351c2828ea42579c69d41a37d",
+    "hermes-saved.log": "6491d009d13425755508664ee4e140ad55da4d9c7caef99ceaed37b5537a9be6",
+    "tampered-cli.log": "ce046ebea66645e2664f87eaff267536a418a0b330a1af68923f8343bd2950c0"
+  },
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "new_linux_acceptance": false,
+  "human_usability": "NOT_RUN",
+  "real_route_coverage": "14/20 unchanged"
+}

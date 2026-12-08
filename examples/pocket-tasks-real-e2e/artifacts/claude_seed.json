@@ -1,0 +1,1 @@
+{"acceptance":["Each task has a persistent task ID","Marking a task complete is idempotent","The app makes no network requests"],"decision":"A single local user on one device needs no accounts, so authentication is omitted.","goal":"Build an offline-only task tracker that lets a user create tasks and mark a task complete.","project":"Pocket Tasks"}

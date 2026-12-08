@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-25",
+  "actor": "AI_AGENT_WITH_IMPLEMENTATION_KNOWLEDGE",
+  "status": "PASS_TECHNICAL_NO_INFERENCE",
+  "feedback_recorded_as_agent": true,
+  "feedback_sha256": "162ff3ec91cba493bf55f31f363876a81ef478dce6b5be352a4aa21ac1f0b435",
+  "session_record_sha256": "290dc7bd35d40ac54e4fde4ad8ae086fb998c962dbd92332b1ded9c585166813",
+  "human_usability": "NOT_RUN",
+  "runtime": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux",
+    "pointer_bits": 64,
+    "native_linux_x86_64_preflight": {
+      "cpu_vendor_ids": [
+        "AuthenticAMD"
+      ],
+      "cpu_long_mode": true,
+      "qemu_in_cpu_or_process_maps": false
+    }
+  },
+  "installed_payload_files": 113,
+  "automatic_source_discovery": true,
+  "fresh_owl_processes": 4,
+  "saved_without_second_password": true,
+  "original_preparation_unchanged": true,
+  "restored_workspace_matches_original": true,
+  "source_project_and_database_unchanged": true,
+  "migration_report_mode": "0o600",
+  "oracles": {
+    "migration": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 1,
+      "visible_messages": 2,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 0,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "recovery": {
+      "status": "PASS",
+      "exact_source_files": 421,
+      "instruction_prefixes_preserved": 0,
+      "history_sessions": 1,
+      "visible_messages": 2,
+      "authenticated_archive_exact": true,
+      "canonical_history_exact": true,
+      "owl_imports": false,
+      "loss_report": {
+        "recorded_counts": {
+          "Unsupported/private/ignored project entries": 1,
+          "Linked or special project entries": 0,
+          "History redactions": 0,
+          "Omitted history records or blocks": 10,
+          "Unexported compressed Codex sessions": 0,
+          "Other unexported sessions": 0
+        },
+        "private_report_matches_archive": true,
+        "report_mode": "0600",
+        "workspace_path_present": true,
+        "report_sha256": "3ed3bea19e630f7a38ca9895c7bb926fbc4ebeb1bcbb6dcb757f93b294f68a26"
+      }
+    }
+  },
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "live_task_completion": "NOT_TESTED_BY_DESIGN",
+  "private_log_sha256": {
+    "install.log": "1c168ffa50a923ca5771fd84853602b2b16ed62b8386c1d06899fd8a07766a79",
+    "checksums.log": "d045df18554ca9638ee97bb7254c4370048a071e84af0c7c4e61abb0c372fe48",
+    "migration.log": "39a7955b31741050cf7600b335d82066569bf662a1ba6e82888ac91831f4cfe6",
+    "recovery.log": "170e9aa1980e16e8530f038de1d28a653b6156b92dec945981af8df999df5670",
+    "saved-task.log": "434e858423dac6d5c2143f205f2ae46a7d7ab2e453fbacfd7b87fb473d3b8001",
+    "recovered-task.log": "4630a7331d489969d1bb894c2cbd563305987ba0b1b46408affbd6018d6f5977"
+  },
+  "original_owner_pristine_files_verified": true,
+  "original_owner_source_and_db_hashes_verified": true,
+  "original_owner_not_started_or_modified_by_agent": true,
+  "container_isolation": {
+    "network": "none",
+    "host_mounts": 0,
+    "user": "1000:1000",
+    "all_capabilities_dropped": true,
+    "no_new_privileges": true,
+    "stopped_and_data_retained": true
+  },
+  "product_commit": "fc8a16d4bbfded4ef6cc572892085a65e5ff21b3",
+  "bundle_sha256": "5d8f879c8a5d265d16802287bf143558e7518f8ba2c162f1f2dd287d6cc8f9c3",
+  "practice_sha256": "22f2b02753e9eea4cc4cafff8841e2477fb1da0c58facd2029cc598dc145551b",
+  "qa_notes": [
+    "Initial QA script directory was unreadable; corrected by copying to a readable directory before OWL started",
+    "Raw Docker diff ordering was unstable; original owner integrity independently rechecked against kit file hashes, source snapshot and DB hash; no task replay"
+  ],
+  "qa_script_sha256": "873cb9a8cec10da15cfa647ca8035f97ad5a4eb921c259bd72d93634c4b0a108"
+}

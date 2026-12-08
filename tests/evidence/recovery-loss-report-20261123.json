@@ -1,0 +1,175 @@
+{
+  "status": "PASS_NO_INFERENCE",
+  "runtime": {
+    "python": "3.11.16",
+    "machine": "arm64",
+    "platform": "darwin",
+    "pointer_bits": 64
+  },
+  "wheel_sha256": "c095abc9e5e6e9ae07af48d42bccfca4cf270b35d251b8e429805434957574dd",
+  "source_backup_sha256": "9c731189f6935f56ac65f95bb218004af4feb3290d7bb1cfa1e860a0529d3b35",
+  "installed_payload_files": 113,
+  "input_backup_read_only": true,
+  "encrypted_input_unchanged": true,
+  "runs": [
+    {
+      "target": "gemini",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0
+    },
+    {
+      "target": "hermes",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0
+    }
+  ],
+  "corrupted_backup_exit_code": 2,
+  "corrupted_backup_output_created": false,
+  "native_model_invocations": 0,
+  "task_completion_verified": false,
+  "date": "2026-11-23",
+  "kind": "installed recorded-loss reporting; retained genuine backup; no inference",
+  "source_commit": "d7a1f0ed0497cee668efc08276c2a4d4dc24c0fe",
+  "human_usability": "NOT_RUN",
+  "hosted_ci_started": false,
+  "new_native_linux_acceptance": false,
+  "native_session_restoration": false,
+  "distinct_live_task_directions": "14/20; historical evidence only",
+  "recorded_loss_oracle": [
+    {
+      "target": "gemini",
+      "recorded_counts": {
+        "Unsupported/private/ignored project entries": 1,
+        "Linked or special project entries": 0,
+        "History redactions": 0,
+        "Omitted history records or blocks": 65,
+        "Unexported compressed Codex sessions": 0,
+        "Other unexported sessions": 0
+      },
+      "report_mode": "0600",
+      "workspace_path_present": true,
+      "restore_and_saved_counts_match_archive": true,
+      "shown_before_model_approval": true,
+      "owl_modules_imported": false,
+      "report_sha256": "a954f67c0d828f5cbbc1843c2a43a8fda0a21402432ddb95c919469a77c3f673"
+    },
+    {
+      "target": "hermes",
+      "recorded_counts": {
+        "Unsupported/private/ignored project entries": 1,
+        "Linked or special project entries": 0,
+        "History redactions": 0,
+        "Omitted history records or blocks": 65,
+        "Unexported compressed Codex sessions": 0,
+        "Other unexported sessions": 0
+      },
+      "report_mode": "0600",
+      "workspace_path_present": true,
+      "restore_and_saved_counts_match_archive": true,
+      "shown_before_model_approval": true,
+      "owl_modules_imported": false,
+      "report_sha256": "268790567d7bc054a3fab5c041569d37a840a7889591a9a09b47ae5c2436f712"
+    }
+  ],
+  "sdist_sha256": "ca694da11c279a39db5a47e66ea8e203012eeac762d74fa34ee6914301728461",
+  "manifest_sha256": "ed63cba484e995fdefd40f568b356de02bc4ac9abecfdd626783ffc1e9407a17",
+  "sdist_reproduces_wheel": true,
+  "suites": {
+    "current-checkout": {
+      "status": "OK",
+      "tests": 941,
+      "skipped": 23,
+      "log_sha256": "9d65050b3b85a9bb53e23b309ee328f6d8a6b15f66c829a5f1d8bcd6684d027d"
+    },
+    "focused-new": {
+      "status": "OK",
+      "tests": 6,
+      "skipped": 0,
+      "log_sha256": "f8dae9e243f728ab60a5d4e9cfd4c2fbcc48ad2c7b48e77f7a199cedc05b06d5"
+    },
+    "existing-pty": {
+      "status": "OK",
+      "tests": 8,
+      "skipped": 0,
+      "log_sha256": "2570695c1f83c816554bbfa2a51558c060bcefc27842d231c581eecb83850f97"
+    },
+    "release-gates": {
+      "status": "OK",
+      "tests": 11,
+      "skipped": 0,
+      "log_sha256": "64f49a4bcfd6b12d08ec2936b3a9e6c2c95a743c01b5f839117318cfd059ce93"
+    },
+    "extracted-full-sdist": {
+      "status": "OK",
+      "tests": 941,
+      "skipped": 23,
+      "log_sha256": "2ece9beb120e9f16b56f29462de51114219608fbfd341bbd05c7251412445deb"
+    },
+    "extracted-release-gates": {
+      "status": "OK",
+      "tests": 11,
+      "skipped": 0,
+      "log_sha256": "0ef855274ea3f66731f6a22d7a5e713f60a54e9f5404356e609220134a581131"
+    }
+  },
+  "private_log_sha256": {
+    "tampered.log": "ce046ebea66645e2664f87eaff267536a418a0b330a1af68923f8343bd2950c0",
+    "install.log": "ea72119fcd23079e6d698a1f59b165ada7c6dbf3a32189756c3b43b7b845cf87",
+    "gemini/restore.log": "116029fdbb0e912851a2dab5941deb6f150168f896182710797f3e9a9c264996",
+    "gemini/saved.log": "a66a4dd6223951d785cb7644aa0abc31f9b78ecde5643f77ea86738a639082f9",
+    "gemini/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5",
+    "hermes/restore.log": "7aa8a0ce8bb88e26bfb9ef53dffac38bc0dccd9006dc0e3c311c7005d9c92e16",
+    "hermes/saved.log": "939845c9b4a56aea6d20b5dd937e743ac96d78a3305f80df9a8625694c3215b5",
+    "hermes/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5"
+  },
+  "retained_initial_checks": {
+    "checkout": {
+      "failures": 2,
+      "errors": 8,
+      "reason": "warning phrase detected by established no-repeat-password checks; sandbox loopback bind denied",
+      "log_sha256": "a6563786bcf74265cc9b23cab7748a3f1bb68dbd24810d791c122d3a98a5a8a6"
+    },
+    "interrupted_sandbox_rerun": true,
+    "extracted_sdist": {
+      "errors": 8,
+      "skipped": 28,
+      "reason": "minimal QA PATH selected system OpenSSL without ED25519 and hid existing optional tools",
+      "log_sha256": "b744a2bfc747990bedbc011e5dbb8d47d64b9edbb62c2ee2e7af1744e7102240"
+    }
+  },
+  "test_suite_uses_fresh_home_and_explicit_existing_tools": true,
+  "api_or_live_opt_ins_in_extracted_suite_environment": false,
+  "test_helper_sha256": {
+    "tests/test_recovery_loss_report.py": "351f19b88ea35c81db0eae8943e9a3c7a5fec07230290eb9d019e63e1745bf93",
+    "qa/rc_review/backup_recovery_acceptance.py": "73118ed9c4e86f186b9da234d8c95e7b0d984e3ab9062a8a09b51cd0e3e5cbfd",
+    "qa/rc_review/recovery_oracle.py": "0745617f6cc33621a5c4f15f716cb028c78e1839294421855cfddfb8cea19420"
+  }
+}

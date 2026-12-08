@@ -1,0 +1,66 @@
+# OWL — Open Work Ledger
+
+Move supported project files and visible conversation history between AI clients.
+OWL runs locally, keeps the originals, verifies the copy and reports known losses.
+Free, MIT-licensed. No OWL account, VPS or paid API key is required for transfers.
+
+## Install and open
+
+macOS/Linux, Git and Python 3.11+ with venv/pip:
+
+```sh
+git clone https://github.com/vsdsgn/owl.git && cd owl && sh install.sh --start
+```
+
+This is a source preview (0.2.0rc1), not a tagged stable release. Installation
+creates a separate venv and may download free Python dependencies from PyPI.
+It preserves an unrelated existing `owl` command and does not edit shell profiles.
+Start again with `~/.local/share/owl/venv/bin/owl`; no PATH change is required.
+Use `OWL_PYTHON=python3.12 sh install.sh --start` to select a particular Python.
+
+## Transfer for free
+
+Press **Enter** in OWL, then choose a source:
+
+- **Enter / auto**: discover projects in supported local client stores.
+- **project**: provide an exact local project folder.
+- **export**: provide an already downloaded Claude account JSON/ZIP.
+
+Choose a recipient, review losses, approve the copy and choose a backup
+passphrase. The local-project path also prepares a saved task, with an optional
+goal for later. The export-only path prepares reference folders and an encrypted
+collection; it does not recreate a native cloud account or runnable saved task.
+No model is started and no API key/sign-in is requested in this flow.
+
+Supported local recipients: Codex, Claude Code, Gemini CLI, OpenCode and Hermes.
+They need not be installed to prepare files. Use `owl continue list` to find saved
+tasks. **Advanced** contains optional native continuation, recovery and provider
+features; model usage needs separate approval and follows the client's terms.
+
+[Full quickstart](docs/FREE_TRANSFER_QUICKSTART.md) ·
+[Blocked Claude account / mixed employee situations](docs/CLAUDE_ACCOUNT_RECOVERY.md) ·
+[What is supported and missing](docs/PUBLIC_READINESS.md)
+
+## Important limits
+
+Visible history is context for a new task, not the original native session.
+The Claude export adapter retains supported chat text and basic project metadata;
+artifact contents/catalogs, uploaded files, knowledge/settings and native
+cross-account restoration are not implemented. Preserve original exports and
+separately downloaded files. Unknown formats and omissions must stay visible.
+
+Work is local and independent of any orchestrator. Prepared context folders hold
+plaintext private data; never publish personal/corporate exports in this repository.
+The optional paid OpenRouter route is not required for the free workflow.
+
+## Development
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -e '.[secure]'
+.venv/bin/python -m unittest discover -s tests
+```
+
+GitHub Actions are disabled and workflows are omitted from this source delivery.
+No customer data or model invocation is needed for the default tests. Historical
+engineering notes remain artifact-scoped; see public readiness for this delivery.

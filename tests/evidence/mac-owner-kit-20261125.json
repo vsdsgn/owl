@@ -1,0 +1,125 @@
+{
+  "status": "PASS_TECHNICAL_NO_INFERENCE",
+  "actor": "AI_AGENT",
+  "runtime": {
+    "platform": "darwin",
+    "machine": "arm64",
+    "python": "3.11.16"
+  },
+  "sandbox_checks": {
+    "outside_read": {
+      "blocked": true,
+      "errno": 1
+    },
+    "outside_data_volume_alias": {
+      "blocked": true,
+      "errno": 1
+    },
+    "protected_write": {
+      "blocked": true,
+      "errno": 1
+    },
+    "external_exec": {
+      "blocked": true,
+      "errno": 1
+    },
+    "network": {
+      "blocked": true,
+      "errno": 1
+    },
+    "source_write": {
+      "blocked": true,
+      "errno": 1
+    },
+    "database_write": {
+      "blocked": true,
+      "errno": 1
+    },
+    "app_write": {
+      "blocked": true,
+      "errno": 1
+    },
+    "work_write": true
+  },
+  "fresh_wizard_processes": 4,
+  "automatic_discovery": true,
+  "source_project_and_database_unchanged": true,
+  "installed": {
+    "schema": "owl-mac-owner-kit-1",
+    "python": "3.11.16",
+    "architecture": "arm64",
+    "product_source": "fc8a16d4bbfded4ef6cc572892085a65e5ff21b3",
+    "wheel_sha256": "d841e18ba526914ba2371d6fa450b99b7ae7a4f32725dfa6fbac65a7df85d379",
+    "installed_payload_files": 113,
+    "practice_archive_sha256": "22f2b02753e9eea4cc4cafff8841e2477fb1da0c58facd2029cc598dc145551b",
+    "source_files": 420,
+    "database_original_sha256": "e9ab07aaa1c9a8fd21107d519ec9160e25823a4788dd568d92b3d61f185e9d75",
+    "database_copy_sha256": "9a9818a617ae8ece7be282cf5007935f1c5018bd19b3bac32d6f22901b3346c7",
+    "database_change": "Only session.directory and message.data.path.cwd rebound in isolated copy",
+    "message_cwds_rebound": 2,
+    "message_text_and_part_rows_unchanged": true,
+    "human_usability": "NOT_RUN",
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "network_policy": "deny network*",
+    "external_exec_policy": "only base Python"
+  },
+  "oracles": {
+    "migration": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 1,
+      "visible_messages": 2,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 0,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "recovery": {
+      "status": "PASS",
+      "exact_source_files": 421,
+      "instruction_prefixes_preserved": 0,
+      "history_sessions": 1,
+      "visible_messages": 2,
+      "authenticated_archive_exact": true,
+      "canonical_history_exact": true,
+      "owl_imports": false,
+      "loss_report": {
+        "recorded_counts": {
+          "Unsupported/private/ignored project entries": 1,
+          "Linked or special project entries": 0,
+          "History redactions": 0,
+          "Omitted history records or blocks": 10,
+          "Unexported compressed Codex sessions": 0,
+          "Other unexported sessions": 0
+        },
+        "private_report_matches_archive": true,
+        "report_mode": "0600",
+        "workspace_path_present": true,
+        "report_sha256": "800d25c693b9ddab5859a315b4c83e7b8f20407b1d248d9d21df7a95fb97f8f6"
+      }
+    }
+  },
+  "human_usability": "NOT_RUN",
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "date": "2026-11-25",
+  "product_build_changed": false,
+  "focused_regressions_passed": 4,
+  "full_suite_rerun": false,
+  "owner_handoff": {
+    "relative_path": "dist/owl-mac-local-20261125",
+    "installed": true,
+    "config_exists": false,
+    "human_task": "NOT_STARTED",
+    "source_files_exact_against_archive": 420,
+    "version_and_discovery": "PASS",
+    "global_shell_or_command_changes": false
+  },
+  "helper_sha256": {
+    "qa/rc_review/mac_owner_setup.py": "77c523597d4be74bf3e7c62ecfa7522a6d64a46383937a0a702d276e6510c1f7",
+    "qa/rc_review/mac_owner_acceptance.py": "3f5e988938324f9f193a60198b118ce27c82f91fdd05c0da44376884260329fc",
+    "tests/test_mac_owner_kit.py": "44f8de13cd853a797d6dc217abb2b430d3fd653ea5621194a06f898cb76a9ec0"
+  }
+}

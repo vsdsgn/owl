@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned separate clean installs and genuine PTY/native client invocations",
+  "runs": [
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [],
+      "task_receipt_sha256": "563f876d7f20a3fca07e0136006c82c5a04be2f5b2c262cffe70ba6693605d10",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "native_client": "real codex CLI",
+      "target": "codex",
+      "live": true,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "native_client_version": "0.153.0",
+      "native_auth_location": "official personal vendor directory; native CLI reads credentials",
+      "native_source_home_isolated": true,
+      "no_source_session_resume_claim": true,
+      "artifact_sha256": {
+        "install.log": "391c54d67eecc883973e6ed93f33de9f50f1913f3b6a9bf84961bc275a5927dc",
+        "terminal.log": "fc3c697ca2f9cecde9d8fc8ed4cefe2ec427d56593c8985637e389f24dbd91bd"
+      },
+      "installed_native_continuation_sha256": "c2aa267397363e813aa055aca92b6625433d355888f41971d3986e25206cb262",
+      "implemented_source": "def ticket(n):\n    return f\"OWL-486FA340:{n + 37:05d}\"\n",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 180,
+        "response_sha256": "928e449d2e02e3b6f3092776e768182cc63098812d9c45908a983d690641b0a4",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "codex",
+        "task_completion_independently_verified": false
+      },
+      "launcher_revision": "Successful native model run preceded process-group launcher fix; final launcher tested offline with real subprocess descendants.",
+      "migration_artifact_sha256": {
+        "projects/backups/Tickets.owlsealed": "aa398e2813b779728d0737c14250f43fde56c806fa028faabdaee900103fa91f",
+        "continuation/source.owltransfer": "91e85b2f2c7d178ee831593cb5dd1b1c117340aad6699200ca4434e3e1cd0d82",
+        "continuation/run/workspace/tickets.py": "222215f829e12d03b700ac278550321444ef9ba2ceab7182fad71ff88ece9aeb",
+        "continuation/run/evidence/receipt.json": "563f876d7f20a3fca07e0136006c82c5a04be2f5b2c262cffe70ba6693605d10",
+        "continuation/run/evidence/stdout.log": "289d8698e5a3b8fce245d4e83fee775fa8479ca45bf86e1b1e0729271eea307d",
+        "continuation/run/evidence/stderr.log": "e1d8f5fef1ad08aaa1065de4a83623b3130f0a54fb5319cbc7f9a1ab38d00dab"
+      },
+      "installed_reverification_passed": true,
+      "reverification_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py"
+    },
+    {
+      "status": "BLOCKED",
+      "reason": "NEEDS_NATIVE_CLI_LOGIN",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 0,
+      "provider_call_attempted": false,
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "native_client": "real claude CLI",
+      "target": "claude",
+      "live": true,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "native_client_version": "2.1.323",
+      "native_auth_location": "official personal vendor directory; native CLI reads credentials",
+      "native_source_home_isolated": true,
+      "no_source_session_resume_claim": true,
+      "artifact_sha256": {
+        "install.log": "4c3fa038a2372026416db2ce8357671f9180f10da44b0d5c83c0a7d41ed46863",
+        "terminal.log": "212aaa2985e69126bfd8380833b3a3c5e28d88781f7c753bd5bc0a75e124fb02"
+      },
+      "installed_native_continuation_sha256": "f52b9333ba440479552df8af4e9ed5dd189b65ec50c7e047cdecda782739d1b8",
+      "no_agent_evidence_created": true,
+      "migration_artifact_sha256": {
+        "projects/backups/Tickets.owlsealed": "e2a83f516632e7980dc21a55452b7aa342a05170762eb299ce74333293c6f1c3",
+        "continuation/source.owltransfer": "b4b9340c67f1b6ed1bba80fc807bdea98038f7d8afd381fd104da963cd5deabd",
+        "continuation/run/workspace/tickets.py": "9ac3657b6091a57075eb104a6939836a0eaebc3da4022265fccfe37dcc0b8491"
+      },
+      "installed_reverification_passed": true,
+      "reverification_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py"
+    },
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [],
+      "task_receipt_sha256": "d220c48ad629db10bc2fde29912c8bec30579734c4acd383023f22cf717ee16c",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "native_client": "real claude CLI",
+      "target": "claude",
+      "live": true,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "native_client_version": "2.1.323",
+      "native_auth_method": "personal claude.ai OAuth",
+      "native_source_home_isolated": true,
+      "auth_home_used_only_by_native_child": true,
+      "ambient_api_gateway_variables_excluded": true,
+      "no_source_session_resume_claim": true,
+      "artifact_sha256": {
+        "install.log": "9a6ac20adf4f659cb5db8092695e6636a5ca90f3fd6df788c8195df9326a38e5",
+        "terminal.log": "7610bbe7ea082d677856c4715524235aed808d7ed5fbd5ac6b5160207eb47153"
+      },
+      "installed_module_sha256": {
+        "native_continuation.py": "f6d17c1d4984a2581201e59f7f47bb10acc928db743f58af9389c6ffad3fad8d",
+        "connect_manager.py": "21ed2b0ad897e02583c3205f45f9e61f0935614279be40927717ac2cad583b1c"
+      },
+      "migration_artifact_sha256": {
+        "projects/backups/Tickets.owlsealed": "eeef8b562463b92b18c2bcaa850eac9f9255414e52e2acabbb8f0b2a8025ea5d",
+        "continuation/source.owltransfer": "fba253ff1fcf7fdc9d67403c4b30ab0d9d01ba70c3b43928d9d69f4787f50b3d",
+        "continuation/run/evidence/receipt.json": "d220c48ad629db10bc2fde29912c8bec30579734c4acd383023f22cf717ee16c",
+        "continuation/run/evidence/stdout.log": "5df73d07b8b2a34ed705b783f884cd9bca7f3f9512db9972d190f22e28adcaa9",
+        "continuation/run/evidence/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "continuation/run/workspace/tickets.py": "385c73ccb30e027e2ad037dfa51e7fbfde40e267a749d3416f2ceb05aad32797"
+      },
+      "implemented_source": "def ticket(n):\n    return f\"OWL-28FD5230:{n + 37:05d}\"\n",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 352,
+        "response_sha256": "046edb98d16c3c373a599f63e80d14e14413b5b88768921f1a42536f2aec8edb",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "claude",
+        "task_completion_independently_verified": false
+      }
+    }
+  ],
+  "billing": "Real Codex and personal OAuth Claude native usage occurred; dollar cost unavailable. All recorded login/isolation blockers stopped before model inference.",
+  "limitations": [
+    "Synthetic history and tasks, not independent external-user acceptance.",
+    "No native source-session restoration."
+  ],
+  "authenticated_isolation_failures": [
+    {
+      "status": "NEEDS_NATIVE_CLI_LOGIN",
+      "reason": "Implicit alternate config selection and missing native HOME/USER",
+      "model_calls": 0,
+      "agent_evidence_created": false,
+      "terminal_log_sha256": "919077e3ceea3be16ef795fbe2f84e7dd496819b6acb899b35ce45e4b17e7e25",
+      "install_log_sha256": "4cec34a123d5a5b31d07f7c10eb7c5d4d36e27549dd75d4d2b74fa547bc3e413"
+    },
+    {
+      "status": "NEEDS_NATIVE_CLI_LOGIN",
+      "reason": "Native personal HOME selected but USER omitted",
+      "model_calls": 0,
+      "agent_evidence_created": false,
+      "terminal_log_sha256": "fe784b5ae5f41439f3ba34a19c1a71d5177536dabc95ae1e9434cb16face23a5",
+      "install_log_sha256": "d47799092b5b598e9e60985a2992764a5f959f6a683638f068f37cdfcedf5929"
+    }
+  ]
+}

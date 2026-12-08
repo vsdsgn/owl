@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-16",
+  "reviewed_pr": 41,
+  "reviewed_head": "a3000326c7cd6a397feb38dafcd9d0495d57ec62",
+  "review_scope": "Targeted artifact/installer and transfer/continuation integrity review with black-box acceptance; not exhaustive security certification.",
+  "resolved_findings": [
+    {
+      "priority": "P1",
+      "id": "protected-workspace-metadata",
+      "old_artifact_reproduced": true,
+      "fix": "Reject modified/missing/new protected files before model access and before successful receipt; preserve edits/evidence."
+    },
+    {
+      "priority": "P1",
+      "id": "same-version-wheel-update",
+      "old_artifact_reproduced": true,
+      "fix": "Force reinstall explicit local wheels; QA sentinel verifies byte replacement, not just successful exit."
+    }
+  ],
+  "artifact_revision": "0.2.0rc1-review1",
+  "manifest": {
+    "schema": "owl-release-candidate-1",
+    "source_commit": "617d2ad93146db5ea59a1418547116b42a704a33",
+    "version": "0.2.0rc1",
+    "source_snapshot": "git archive; untracked files excluded",
+    "sdist_reproduces_wheel": true,
+    "source_test_suite_passed": true,
+    "dependency_wheels_included": true,
+    "python": "3.11.16",
+    "platform": "darwin",
+    "artifacts": {
+      "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+      "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "6766c9026797df6f16df5a64f846a9ee952bab7c3316275322cebb1e4f18e9d4",
+      "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "d645868a7ae16558f552d7ddaeb0e4053e8134e7a97dacb47c767a3b367901d3",
+      "wheelhouse/cffi-2.1.1-cp311-cp311-macosx_11_0_arm64.whl": "398aff33cee2767e3e781d2554c54bd0dff386bb437581e0d8011fde1a942ec1",
+      "wheelhouse/cryptography-48.0.1-cp311-abi3-macosx_10_9_universal2.whl": "3e4a1a3232eef2e6c732827d5722db29a0cc8b27af2a4d865b094cf954be9ca1",
+      "wheelhouse/pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    "hosted_ci_verified": false,
+    "native_session_restoration_claimed": false
+  },
+  "bundle": {
+    "path": "dist/owl-0.2.0rc1-review1-macos-arm64-py311-bundle.tar.gz",
+    "sha256": "1f80bdd8c102acced20a323803644c4cf626e562d4fb4a0909ad612b21025c90",
+    "bytes": 9244009
+  },
+  "original_bundle_retained": true,
+  "source_suite": {
+    "tests": 826,
+    "skipped": 22,
+    "status": "OK"
+  },
+  "installed_payload_files_verified": 110,
+  "same_version_old_to_reviewed_payload_update_verified": true,
+  "live_acceptance": {
+    "status": "PASS",
+    "source": "genuine new OpenCode session on isolated OWL RC1 source",
+    "recipient": "actual Claude Code via installed PTY wizard",
+    "fresh_profile": true,
+    "source_test_fixture_initially_invalid": true,
+    "independent_fixture_only_correction_showed_failures": 4,
+    "receiver_kept_all_four_original_test_methods": true,
+    "receiver_added_preservation_and_clean_verification_checks": true,
+    "source_tests_passed": 5,
+    "independent_task_contract_cases": 12,
+    "independent_installed_contract_cases": 12,
+    "separate_crypto_zip_oracle": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 2,
+      "visible_messages": 2,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 1,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "source_project_unchanged": true,
+    "source_native_store_unchanged_during_successful_flow": true,
+    "source_native_store_sha256": "ad785ec790da294eb1370a1949680f7c0c32662ce2da8d0a76df7c1404a55f8b",
+    "source_test_sha256": "913fafcaf3602dc57a597387aef3dfbba15cbf2bd1a88e15b335a61709c82357",
+    "changed_files": [
+      "workledger/native_continuation.py",
+      "tests/test_acceptance_protected_metadata.py"
+    ],
+    "files_added": 0,
+    "history_only_agreement_used": true,
+    "one_passphrase_pair_hidden": true,
+    "receipt": {
+      "added_files": 0,
+      "changed_files": 2,
+      "exit_code": 0,
+      "mode": "workspace-write",
+      "native_session_resumed": false,
+      "original_source_modified": false,
+      "provider_call_attempted": true,
+      "response_chars": 1901,
+      "response_sha256": "10d8a631c7d743aaf09250332d9572065f8b5ccf737f436f7bc68b5d43f5e0d6",
+      "schema": "owl-native-continuation-1",
+      "status": "NATIVE_AGENT_RESPONDED",
+      "target": "claude",
+      "task_completion_independently_verified": false
+    },
+    "old_qa_harness_imported": false,
+    "external_human_trial": false
+  },
+  "failed_live_attempts": [
+    {
+      "target": "gemini",
+      "outcome": "NATIVE_AGENT_TIMED_OUT",
+      "changed_files": 0,
+      "task_success_claimed": false,
+      "same_attempt_replayed": false,
+      "verified_backup_and_recipient_data_retained": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 2,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      }
+    }
+  ],
+  "native_source_invocations": 1,
+  "native_recipient_invocations": 2,
+  "provider_usage": "One free OpenCode source task; one Gemini timeout and one Claude task. Each can involve multiple provider requests; dollar cost unavailable. No automatic repeated uncertain call.",
+  "stronger_offline_artifact_recovery_smoke": {
+    "status": "PASS",
+    "verified_recipient_workspaces": 4,
+    "independent_cases_passed": 3,
+    "continuation_status": "NATIVE_AGENT_RESPONDED",
+    "new_files": [
+      "src/tickets.py"
+    ],
+    "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+    "recovered_after": "NATIVE_CLI_MISSING",
+    "reused_verified_transfer": true,
+    "new_backup_password_prompt": false,
+    "clean_install": true,
+    "installed_package_used": true,
+    "pty_wizard": true,
+    "fixed_wheel_sha256": "6766c9026797df6f16df5a64f846a9ee952bab7c3316275322cebb1e4f18e9d4",
+    "update_tested": true,
+    "native_client": "deterministic subprocess fixture",
+    "target": "opencode",
+    "live": false,
+    "sources_unchanged": true,
+    "passphrase_hidden": true,
+    "history_content_not_echoed": true,
+    "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+    "passphrase_entry_count": 1
+  },
+  "artifact_sha256": {
+    "original_probe": "ce431462d5a1e75e552ba89262ccfd0f69b6f18ef8806146cb9b7c5666961061",
+    "original_fixture_errors": "5873fb7218bd0a0fa49550d8beec2c607b39ad747f2226b2dd9c9d11480ca5b8",
+    "independent_corrected_fixture_failures": "01fb1ee1050f9b1fa5bebc133e3bf4cb6ca5c101de5e4d2640469b3a8eebbfe6",
+    "source_native_stdout": "04546e5e00750b29a5bd76d967931ce9fef6207c7fc3cfa90148dcc4a0f6cf0e",
+    "source_native_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "claude_terminal": "30c4ec7ff21eb8c8b89ba291a4374179abbad487fb882bb39a0ef1ecda4c4ec0",
+    "claude_stdout": "f0d3b3492fe9cfe54c81f171e093f63614d7dd3419deede408615665680d6cf9",
+    "claude_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "claude_receipt": "d8bc0f16af4e7e875098e60e44e25841943a48fa5995ba5dc9482a3a08d2f90d",
+    "source_test": "913fafcaf3602dc57a597387aef3dfbba15cbf2bd1a88e15b335a61709c82357",
+    "recipient_test": "a2ab03c22f2cef34ba5bb830cc0be048b83f6867269310fe3c74e9d501c874eb",
+    "recipient_implementation": "5533ba2a417546616954200a348790da2b1053d262b6020f5a126194674cad6d",
+    "source_tests_result": "e9f6e3b14b076064128d5ae908611ea959fcec5e22488c3fab570598ed685101",
+    "recipient_contract_oracle": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+    "installed_contract_oracle": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+    "delivery_oracle": "842f1692650e11a79936170d5354cadfc57322e446cc7630c3c4fc9aec9adc4a",
+    "gemini_timeout": "e20f96ee51d856ea6380f03b73f830d7ba840d5be61d33a7ccf8a52b8a5219ae",
+    "gemini_terminal": "c5343c7241cbc3e9133a6c79520ff12fe6c18dff4b91e470cce241f386352b4c",
+    "build_source_suite": "0360a2148ab681641fd91e3ae6e0918e655c65c5745c9843a3529aee25a1af07",
+    "update_recovery": "d036b19f9a032ae55ef158b83befd025648a60157345f3c74960788f9b7344c3"
+  },
+  "oracle_code_sha256": {
+    "contract_oracle.py": "4a68a6c20a49735180ff4480ac8739d77b09bff68c456589910b2b6481473645",
+    "verify_delivery.py": "1a87cf2b89a105c278043c2857e769a5865fc87f236ab3ab256e5e9ef489a403"
+  },
+  "hosted_ci": "deferred at owner request; skip-ci commit marker; no manual run requested",
+  "main_promoted": false,
+  "release_published": false,
+  "limits": [
+    "Operator-driven independent technical acceptance from delivered artifacts; not a separate external-user trial.",
+    "Fresh recipient context session, not source-native session identity/tool/credential restoration.",
+    "Gemini did not complete this task within existing time/turn budgets; preserve that negative result.",
+    "Only macOS arm64/Python3.11 dependency bundle checked here; hosted CI remains deferred.",
+    "The reviewed bundle supersedes the original RC1 for this PR; original artifacts/hashes stay retained."
+  ]
+}

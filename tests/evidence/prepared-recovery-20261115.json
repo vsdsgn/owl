@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "verified_recipient_workspaces": 4,
+  "independent_cases_passed": 3,
+  "continuation_status": "NATIVE_AGENT_RESPONDED",
+  "new_files": [
+    "src/tickets.py"
+  ],
+  "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+  "recovered_after": "NATIVE_CLI_MISSING",
+  "reused_verified_transfer": true,
+  "new_backup_password_prompt": false,
+  "clean_install": true,
+  "installed_package_used": true,
+  "pty_wizard": true,
+  "native_client": "deterministic subprocess fixture",
+  "target": "opencode",
+  "live": false,
+  "sources_unchanged": true,
+  "passphrase_hidden": true,
+  "history_content_not_echoed": true,
+  "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+  "passphrase_entry_count": 1,
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned clean installed genuine PTY workflow with deterministic fixture",
+  "real_provider_calls": 0,
+  "no_real_claude_acceptance_claim": true,
+  "artifact_sha256": {
+    "install.log": "8acdfd4809997f1c18409e9f7f0e729a20c521d56a3aba29fac722f88e5b9173",
+    "terminal.log": "6f5db224369d786e41a064360a5462a5f33403b63558162b90285be7edf88ea2",
+    "setup-blocked-terminal.log": "95ae346868dc8b42064d70a74f7ab213c33c2dd8a01bac09ccf6150e7d5633ed",
+    "recovery-terminal.log": "089ff114faf16dd710d9a7a37a6b4828b334ee84df33b82bc749351fcd02a6eb"
+  },
+  "installed_module_sha256": {
+    "native_continuation.py": "036198eab1d298820ca172cd041a697237e2cfed7053395ee110f46274959c43",
+    "quickstart.py": "9ddd1435ad81ec998c14e2d237b7217dacd3970211af64608a26705fcb454203"
+  },
+  "migration_artifact_sha256": {
+    "projects/backups/Tickets.owlsealed": "1201ae5ca9239d2b46c92e9dc98db0b55b863aa8f993cd79a1e2407e77d23a9c",
+    "continuation/source.owltransfer": "7fef805e7aafa49cb25192349fed5cf6d93e74c5bccac3523a5c6e5bd896ea17",
+    "continuation/run/evidence/receipt.json": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+    "continuation/run/workspace/src/tickets.py": "11d613416ca590c90b6dd8f6730912d427d66c7a8d433d5f8c0769e85e28c697"
+  },
+  "receipt": {
+    "added_files": 1,
+    "approved_new_files": [
+      "src/tickets.py"
+    ],
+    "changed_files": 0,
+    "exit_code": 0,
+    "mode": "workspace-write",
+    "native_session_resumed": false,
+    "original_source_modified": false,
+    "provider_call_attempted": true,
+    "response_chars": 30,
+    "response_sha256": "6256315d235a42c3c1c3c0916ddb99c4d04d29c7ff8d1046444c13df966ad880",
+    "schema": "owl-native-continuation-1",
+    "status": "NATIVE_AGENT_RESPONDED",
+    "target": "opencode",
+    "task_completion_independently_verified": false
+  },
+  "local_validation": {
+    "test_count": 704,
+    "skipped": 22,
+    "status": "OK",
+    "full_suite_log_sha256": "b6db1b9cba41fd324f409372f6a6c00ba97339d16f5d7141c89e0081dbca4b16"
+  }
+}

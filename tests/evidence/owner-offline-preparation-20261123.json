@@ -1,0 +1,49 @@
+{
+  "status": "PREPARED_NOT_STARTED",
+  "product_commit": "fc8a16d4bbfded4ef6cc572892085a65e5ff21b3",
+  "bundle_sha256": "5d8f879c8a5d265d16802287bf143558e7518f8ba2c162f1f2dd287d6cc8f9c3",
+  "practice_sha256": "22f2b02753e9eea4cc4cafff8841e2477fb1da0c58facd2029cc598dc145551b",
+  "owner_pristine": true,
+  "operator_clone_checks": {
+    "install_payload_verified": true,
+    "catalog_verified": true,
+    "genuine_history_export_readable": true,
+    "backup_and_pending_verified": true,
+    "source_preserved": true,
+    "model_calls": 0
+  },
+  "isolation": {
+    "owl-owner-offline-20261123": {
+      "network": "none",
+      "host_mounts": 0,
+      "user": "1000:1000",
+      "all_capabilities_dropped": true,
+      "no_new_privileges": true,
+      "stopped_and_retained": true
+    },
+    "owl-owner-offline-check-20261123": {
+      "network": "none",
+      "host_mounts": 0,
+      "user": "1000:1000",
+      "all_capabilities_dropped": true,
+      "no_new_privileges": true,
+      "stopped_and_retained": true
+    }
+  },
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "human_usability": "NOT_RUN",
+  "live_task_completion": "NOT_TESTED_BY_DESIGN",
+  "entry_script_pty_verified_in_control_clone": true,
+  "owner_not_started_after_entry_check": true,
+  "date": "2026-11-23",
+  "kit_archive_sha256": "703f07e5f54620b87dd71e2544a6eaa2af0c99668e61b7cddc1c5140e8f3c7d7",
+  "preparation_only_not_human_acceptance": true,
+  "scope": "NO_INFERENCE_INSTALL_DISCOVER_TRANSFER_SAVED_TASK_BACKUP_RECOVERY",
+  "runtime": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux"
+  },
+  "kit_archive_bytes": 7033087
+}

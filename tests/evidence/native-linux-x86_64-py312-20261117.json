@@ -1,0 +1,314 @@
+{
+  "date": "2026-11-17",
+  "pr": 41,
+  "status": "NATIVE_LINUX_X86_64_PY312_INSTALL_WIZARD_AND_REAL_OPENCODE_TASK_ACCEPTED",
+  "accepted_source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+  "product_payload_files": 110,
+  "native_execution_checked": true,
+  "qemu_used": false,
+  "initial_native_attempt": {
+    "source_commit": "ec14488fe433c9fc94889e51684033599927578f",
+    "tests": 853,
+    "errors": 1,
+    "skipped": 27,
+    "status": "FAILED",
+    "elapsed_seconds": 148.976,
+    "failure": "Hermes explicit runtime path still eagerly evaluated Path.home() when HOME/passwd were absent",
+    "additional_skip_vs_node_equipped_qa": "Node-specific Gemini key-wrapper test; remaining skips are 22 legacy opt-ins and 4 optional-age cases",
+    "log_sha256": "8297b04a1606a406bfbff2fc93ed4db94721a3c98e82d39b6c00e7f1002ae9e7"
+  },
+  "hermes_fix": {
+    "source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+    "changed_product_files": [
+      "workledger/continuation_clients.py"
+    ],
+    "behavior": "Use explicit OWL_HERMES_RUNTIME before resolving a default account home. Child profile isolation remains unchanged.",
+    "new_regression": "Explicit runtime succeeds while Path.home raises; no native model is invoked.",
+    "local_sdist_suite": {
+      "platform": "macOS arm64",
+      "python": "3.11.16",
+      "tests": 854,
+      "skipped": 23,
+      "status": "OK",
+      "build_log_sha256": "1b10449b1dae04f7d38792d86ee270733f51e1257336c0240900b243ede870dd"
+    },
+    "local_targeted_tests": {
+      "tests": 40,
+      "skipped": 1,
+      "status": "OK",
+      "log_sha256": "4ec865d452de1f33b87f01838fed820c6d6ce8350c8c304cd0cd5dcb53efbe93"
+    },
+    "local_manifest": {
+      "schema": "owl-release-candidate-1",
+      "source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+      "version": "0.2.0rc1",
+      "source_snapshot": "git archive; untracked files excluded",
+      "sdist_reproduces_wheel": true,
+      "source_test_suite_passed": true,
+      "dependency_wheels_included": false,
+      "python": "3.11.16",
+      "platform": "darwin",
+      "artifacts": {
+        "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+        "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65",
+        "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "1d5f34fb6a87a9a602b90a5f6fb6977ef6666bfe584316b735c08b92410eab8e"
+      },
+      "hosted_ci_verified": false,
+      "native_session_restoration_claimed": false
+    },
+    "native_retest": "PASS; 854 tests OK, 26 skipped"
+  },
+  "native_acceptance": {
+    "source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+    "manifest": {
+      "source_commit": "e1fc3929ad7292398042b8987da6a4f3f962e128",
+      "source_origin": "Tracked source matching e1fc392 tree hash",
+      "source_archive_sha256": "664ccdabe5294454a9c68f6dc6f1d8d48d1fb4605192d113f54959211cf0b0ac",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64
+      },
+      "sdist_reproduces_wheel": true,
+      "product_payload_files": 110,
+      "product_payload_aggregate_sha256": "a6edac13403eb67cdd7945037c72b4885b389747c74aa5c87a3c178b68e46b09",
+      "artifacts": {
+        "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+        "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65",
+        "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "70a75070dec94d0c76fbd5f64271aa5efd676c0bcc90ee68d44f0b92ebde8fb2",
+        "wheelhouse/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "wheelhouse/cryptography-48.0.1-cp311-abi3-manylinux_2_34_x86_64.whl": "0ee6ea481db1ab889cba043ec1eda17bb9c1ea79db6722f779c3667f9f70322f",
+        "wheelhouse/pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+      },
+      "hosted_ci_verified": false,
+      "native_session_restoration_claimed": false,
+      "native_execution_preflight_checked": true
+    },
+    "native_source_suite": {
+      "tests": 854,
+      "skipped": 26,
+      "status": "OK"
+    },
+    "installed_wizards": {
+      "normal": {
+        "status": "PASS",
+        "verified_recipient_workspaces": 4,
+        "independent_cases_passed": 3,
+        "continuation_status": "NATIVE_AGENT_RESPONDED",
+        "new_files": [
+          "src/tickets.py"
+        ],
+        "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+        "clean_install": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "fixed_wheel_sha256": null,
+        "update_tested": true,
+        "native_client": "deterministic subprocess fixture",
+        "target": "opencode",
+        "runtime": {
+          "python": "3.12.16",
+          "machine": "x86_64",
+          "platform": "linux",
+          "pointer_bits": 64,
+          "native_execution_preflight_checked": true
+        },
+        "live": false,
+        "sources_unchanged": true,
+        "passphrase_hidden": true,
+        "history_content_not_echoed": true,
+        "installed_module": "installed/venv/lib/python3.12/site-packages/workledger/__init__.py",
+        "passphrase_entry_count": 1
+      },
+      "recovery": {
+        "status": "PASS",
+        "verified_recipient_workspaces": 4,
+        "independent_cases_passed": 3,
+        "continuation_status": "NATIVE_AGENT_RESPONDED",
+        "new_files": [
+          "src/tickets.py"
+        ],
+        "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+        "recovered_after": "NATIVE_CLIENT_SETUP_REQUIRED",
+        "reused_verified_transfer": true,
+        "new_backup_password_prompt": false,
+        "native_process_started_before_recovery": false,
+        "launch_diagnostics_retained": true,
+        "clean_install": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "fixed_wheel_sha256": null,
+        "update_tested": true,
+        "native_client": "deterministic subprocess fixture",
+        "target": "opencode",
+        "runtime": {
+          "python": "3.12.16",
+          "machine": "x86_64",
+          "platform": "linux",
+          "pointer_bits": 64,
+          "native_execution_preflight_checked": true
+        },
+        "live": false,
+        "sources_unchanged": true,
+        "passphrase_hidden": true,
+        "history_content_not_echoed": true,
+        "installed_module": "installed/venv/lib/python3.12/site-packages/workledger/__init__.py",
+        "passphrase_entry_count": 1
+      }
+    },
+    "installed_payload_proof": {
+      "normal": {
+        "product_files": 110,
+        "all_product_files_match_wheel": true,
+        "secure_elf_machines": {
+          "cryptography": 62,
+          "cffi": 62
+        },
+        "python": "3.12.16",
+        "logs_sha256": {
+          "install.log": "44ddcb4ede0e40921891a1e2b690cffa3d6e0e3ea0bb7dba1dd216d1a1173e84",
+          "terminal.log": "5a3ff94c359f94013d9fac2ee70c88ef39e0d4461eae169bf286c9882cd40bf7"
+        },
+        "autodetected_wheel_sha256": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65"
+      },
+      "recovery": {
+        "product_files": 110,
+        "all_product_files_match_wheel": true,
+        "secure_elf_machines": {
+          "cryptography": 62,
+          "cffi": 62
+        },
+        "python": "3.12.16",
+        "logs_sha256": {
+          "install.log": "17bef2d4b485c41e5401cde97ee8fc1bccb1d039d6c813a2cb1cbca2557b3e26",
+          "terminal.log": "8ab14e7a2210a789be32db0df237a2472ca45a1022192b1c7c343b5951d0178b"
+        },
+        "autodetected_wheel_sha256": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65"
+      }
+    },
+    "real_native_task": {
+      "status": "PASS",
+      "source": "real OpenCode",
+      "recipient": "real OpenCode",
+      "installed_wizard": true,
+      "installed_payload_files": 110,
+      "wheel_sha256": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65",
+      "task_tests": 4,
+      "tests_unchanged": true,
+      "source_and_native_store_unchanged": true,
+      "one_hidden_passphrase_pair": true,
+      "history_only_agreement_used": true,
+      "native_session_resumed": false,
+      "omitted_source_files": [
+        "public/.github/workflows/ci.yml"
+      ],
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 451,
+        "response_sha256": "11adcea2ecaaef6ba99595408af52291b020950aec266e5cf396f83c453cbe8c",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "opencode",
+        "task_completion_independently_verified": false
+      },
+      "recipient_invocations": 1
+    },
+    "independent_offline_verification": true,
+    "independent_delivery_oracle": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 2,
+      "visible_messages": 2,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 0,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "contract_oracles": {
+      "installed-contract": {
+        "independent_contract_cases": 12,
+        "status": "PASS"
+      },
+      "recipient-contract": {
+        "independent_contract_cases": 12,
+        "status": "PASS"
+      }
+    },
+    "restored_node_tools": {
+      "tests": 22,
+      "passed": 22,
+      "failed": 0,
+      "python_node_interchange": true,
+      "offline_cli": true
+    },
+    "native_client_invocations": {
+      "source": 1,
+      "recipient": 1
+    },
+    "logs_sha256": {
+      "native_suite": "a0c489cd8408c8f6bdf3e76db46ebbd3881f4553c9da077c7a61e508ef8ca941",
+      "task_tests": "7de716788aef921bff6df0b2fbc0560da1717b0faadc5c99d163cda86aeacf03",
+      "installed_contract": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+      "recipient_contract": "254087d0fff71b3c49316187b8ef42cd33eb2bd72c128a949a568922fce51350",
+      "delivery_oracle": "34807a9afb5fbfb0ff6feac97beda403f8f44e69ad5b45e152dd30daafcbc6dd",
+      "restored_node": "79b29df4c558ecee6a3b1feca51c73dea5d079c8082009fb4950f7491d1cd1c1",
+      "native_terminal": "773964d8bf16cdd51ebd41e4e0b4f8a32afd28c1611080a25dd75d846e24b3da"
+    },
+    "hosted_ci_verified": false,
+    "native_session_restoration_claimed": false
+  },
+  "delivery": {
+    "directory": "dist/owl-native-linux-x86_64-py312-e1fc392",
+    "bundle": "dist/owl-development-native-linux-x86_64-py312-e1fc392-bundle.tar.gz",
+    "bundle_sha256": "9c93603162b9f765c8c52d2c8da97a8cada18b85c11ca05a97f2234093444472",
+    "manifest_sha256": "179b09aa00f4dae2bed211ca4bfe813f02c3cf55a231811d7e1bf8feea15d57b",
+    "checksums_sha256": "8188b24f86e9e2204e60c7a203b5af92121289d686dcf5a2de654f79d91d4d87",
+    "wheel_sha256": "b8b4f86d18fc5b45d34e2f2bc4f0d1bdc48c7cfeaecee2857c560e687e719a65",
+    "sdist_sha256": "70a75070dec94d0c76fbd5f64271aa5efd676c0bcc90ee68d44f0b92ebde8fb2"
+  },
+  "model_route": {
+    "model": "opencode/beam-free",
+    "advertised_unit_costs": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    "catalog_sha256": "73f49c54b1f8a23acb3ad17666e2afaf63ae7758b62b956582b7b065018a6b1e",
+    "native_client_invocations": 2,
+    "provider_request_count": null,
+    "billing_receipt_verified": false,
+    "paid_api_route_used": false,
+    "personal_credentials_supplied": false
+  },
+  "isolation": {
+    "ordinary_user": true,
+    "host_mounts": false,
+    "bounded_resources": true,
+    "all_capabilities_dropped": true,
+    "no_new_privileges": true,
+    "install_source_suite_fixture_wizards_and_independent_recheck_network": "none",
+    "real_client_network": "separate uncredentialed free-model run"
+  },
+  "retention": {
+    "qa_containers_stopped": true,
+    "test_files_and_sessions_preserved": true
+  },
+  "hosted_ci": "owner-deferred; no dispatch or rerun",
+  "candidate_promotion": "none; frozen review3 retained, development e1fc392 additionally accepted for this native scenario",
+  "native_session_restoration_claimed": false,
+  "cross_client_routes": "14/20 unchanged; current native trial is OpenCode -> fresh OpenCode",
+  "merge_release_deploy": false,
+  "remaining": [
+    "Unfamiliar-user and loss acceptance",
+    "Broader native Linux client/auth combinations and six remaining real cross-client directions",
+    "Owner-deferred hosted CI and explicit merge/release/deploy decisions"
+  ]
+}

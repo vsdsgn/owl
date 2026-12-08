@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Tasks</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; padding: 1rem; display: flex; justify-content: center; }
+    main { width: min(100%, 36rem); }
+    h1 { font-size: 1.6rem; margin: 0.5rem 0 1rem; }
+    .row { display: flex; gap: 0.5rem; }
+    input[type="text"] { flex: 1; min-width: 0; padding: 0.6rem; font: inherit; border: 1px solid #888; border-radius: 6px; }
+    button { padding: 0.6rem 1rem; font: inherit; border-radius: 6px; border: 1px solid #555; cursor: pointer; }
+    button:focus-visible, input:focus-visible, label:focus-within { outline: 3px solid #2563eb; outline-offset: 2px; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { border-bottom: 1px solid #8884; }
+    li label { display: flex; align-items: center; gap: 0.6rem; padding: 0.7rem 0.2rem; cursor: pointer; }
+    li input[type="checkbox"] { width: 1.2rem; height: 1.2rem; flex: none; }
+    li.done span { text-decoration: line-through; opacity: 0.6; }
+    .error { color: #b91c1c; min-height: 1.2em; }
+    .status { min-height: 1.2em; }
+    .muted { opacity: 0.7; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pocket Tasks</h1>
+
+    <form id="add-form" novalidate>
+      <label for="title-input">New task</label>
+      <div class="row">
+        <input id="title-input" name="title" type="text" autocomplete="off" maxlength="200">
+        <button type="submit">Add task</button>
+      </div>
+    </form>
+
+    <p id="error" class="error" role="alert"></p>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <h2 id="list-heading">Tasks</h2>
+    <p id="empty" class="muted" hidden>No tasks yet. Add one above.</p>
+    <ul id="task-list" aria-labelledby="list-heading"></ul>
+  </main>
+
+  <script src="src/task_store.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const form = document.getElementById('add-form');
+      const input = document.getElementById('title-input');
+      const list = document.getElementById('task-list');
+      const empty = document.getElementById('empty');
+      const errorBox = document.getElementById('error');
+      const statusBox = document.getElementById('status');
+
+      let store = null;
+      try {
+        store = globalThis.PocketTasks.createTaskStore(window.localStorage, () => crypto.randomUUID());
+      } catch (error) {
+        errorBox.textContent = 'Could not load tasks: ' + error.message;
+        input.disabled = true;
+        form.querySelector('button').disabled = true;
+      }
+
+      function showError(message) {
+        errorBox.textContent = message;
+        statusBox.textContent = '';
+      }
+
+      function run(action, successMessage) {
+        try {
+          action();
+          errorBox.textContent = '';
+          statusBox.textContent = successMessage;
+          return true;
+        } catch (error) {
+          showError('Could not save: ' + error.message);
+          return false;
+        } finally {
+          render();
+        }
+      }
+
+      function render() {
+        const tasks = store ? store.list() : [];
+        list.replaceChildren();
+
+        for (const task of tasks) {
+          const item = document.createElement('li');
+          const label = document.createElement('label');
+          const checkbox = document.createElement('input');
+          const text = document.createElement('span');
+
+          checkbox.type = 'checkbox';
+          checkbox.checked = task.completed;
+          checkbox.dataset.id = task.id;
+          text.textContent = task.title;
+
+          label.append(checkbox, text);
+          item.append(label);
+          if (task.completed) item.classList.add('done');
+          list.append(item);
+        }
+
+        empty.hidden = tasks.length > 0;
+      }
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const title = input.value;
+        if (run(() => store.add(title), 'Task added.')) {
+          input.value = '';
+        }
+        input.focus();
+      });
+
+      list.addEventListener('change', (event) => {
+        const checkbox = event.target;
+        if (!(checkbox instanceof HTMLInputElement)) return;
+        if (!checkbox.checked) {
+          // Completion is one-way; restore the checked state.
+          render();
+          return;
+        }
+        run(() => store.complete(checkbox.dataset.id), 'Task marked complete.');
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-16",
+  "candidate_version": "0.2.0rc1",
+  "source_commit": "9a6c97d31ca3d17f9cd7c771b7281c87262a4ed8",
+  "integration_merge": "132d362344fc8e4189e4a423b5b2e9e966d3d728",
+  "main_commit": "5a35a3c7583cc7d5b31fffdeaefa9686e28fd506",
+  "pr_stack_evidence": "rc-pr-stack-20261116.json",
+  "main_promoted": false,
+  "stable_tag_or_release_created": false,
+  "artifact_manifest": {
+    "schema": "owl-release-candidate-1",
+    "source_commit": "9a6c97d31ca3d17f9cd7c771b7281c87262a4ed8",
+    "version": "0.2.0rc1",
+    "source_snapshot": "git archive; untracked files excluded",
+    "sdist_reproduces_wheel": true,
+    "source_test_suite_passed": true,
+    "dependency_wheels_included": true,
+    "python": "3.11.16",
+    "platform": "darwin",
+    "artifacts": {
+      "install.sh": "348ae6215f2d4720f8bfaf1fbe4aad9e3c170c226ba5511994c71fff4e68a844",
+      "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "4483edfdb28c5b32489f2f03d0350f6c444322df50da4baba352ef499822c1d1",
+      "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "f44fd07ba37d980ef945afbae93472fa5f58774b887ec5e0d75eb3833b254539",
+      "wheelhouse/cffi-2.1.1-cp311-cp311-macosx_11_0_arm64.whl": "398aff33cee2767e3e781d2554c54bd0dff386bb437581e0d8011fde1a942ec1",
+      "wheelhouse/cryptography-48.0.1-cp311-abi3-macosx_10_9_universal2.whl": "3e4a1a3232eef2e6c732827d5722db29a0cc8b27af2a4d865b094cf954be9ca1",
+      "wheelhouse/pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+    },
+    "hosted_ci_verified": false,
+    "native_session_restoration_claimed": false
+  },
+  "bundle": {
+    "path": "dist/owl-0.2.0rc1-macos-arm64-py311-bundle.tar.gz",
+    "sha256": "4b37b18487d84402c911cfaa8359f5207c8cff0e2c8ec1eda65d1dbca57c3b74",
+    "bytes": 9239328
+  },
+  "build_toolchain": {
+    "build": "1.6.1",
+    "setuptools": "79.0.1",
+    "wheel": "0.48.0"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python_suite": {
+    "tests": 822,
+    "skipped": 22,
+    "status": "OK",
+    "checkout_log_sha256": "e23b722d4fb60f02b3dfc47fc724f0aea1094331e6fc21f8e99bd827df9db784",
+    "sdist_suite_status": "OK",
+    "sdist_build_log_sha256": "67995f86c775ed58a96f34d044e4eb09748983235768c0e8551dc443013c5b49"
+  },
+  "node_interop": {
+    "tests": 22,
+    "status": "PASS",
+    "version": "v26.8.2",
+    "log_sha256": "054827a1c36cbad59e082aac5a5383dad6df08dd3a1b54eb6b0c72031d15d02b"
+  },
+  "hermes_ci_local": {
+    "upstream_commit": "818c13be1dc4fd28987e1e881a9408224afd4535",
+    "staging": "PASS",
+    "loopback": "PASS",
+    "external_model_calls": 0,
+    "staging_log_sha256": "04a7167c1d60ad6893559f19d491984b330783efe108da95cf6ccf722e0ac4c5",
+    "loopback_log_sha256": "e9fc264033af1ba0db257a2a0d16b32277cd1b71815a8cfe5e2ab74dbb709ed7",
+    "duplicate_yaml_fixed_and_strictly_validated": true
+  },
+  "installed_wizard_acceptance": [
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "fixed_wheel_sha256": null,
+      "update_tested": true,
+      "native_client": "deterministic subprocess fixture",
+      "target": "opencode",
+      "live": false,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "mode": "direct",
+      "installed_product_files_match_candidate": 110,
+      "wheel_sha256": "4483edfdb28c5b32489f2f03d0350f6c444322df50da4baba352ef499822c1d1",
+      "log_sha256": "59dc7c18b71a934a9ed3ede33104b5c3b9cba128011e003cd4e182d8eb233690"
+    },
+    {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+      "recovered_after": "NATIVE_CLI_MISSING",
+      "reused_verified_transfer": true,
+      "new_backup_password_prompt": false,
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "fixed_wheel_sha256": "4483edfdb28c5b32489f2f03d0350f6c444322df50da4baba352ef499822c1d1",
+      "update_tested": true,
+      "native_client": "deterministic subprocess fixture",
+      "target": "opencode",
+      "live": false,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1,
+      "mode": "recovery",
+      "installed_product_files_match_candidate": 110,
+      "wheel_sha256": "4483edfdb28c5b32489f2f03d0350f6c444322df50da4baba352ef499822c1d1",
+      "log_sha256": "660007df1e5df06285ec68821b29a322e214a519e2c0f44f2396bbff6f12721f"
+    }
+  ],
+  "unrelated_binary_preserved": true,
+  "doctor_and_installed_version_passed": true,
+  "product_payload_matches_current_tree_files": 110,
+  "hosted_ci": {
+    "status": "deferred_by_owner",
+    "passed": false,
+    "manual_rerun_requested": false
+  },
+  "new_paid_model_calls": 0,
+  "asya_or_user_data_touched": false,
+  "limits": [
+    "Local unsigned candidate; independent user/loss acceptance and hosted CI remain open.",
+    "macOS arm64/Python 3.11 dependency bundle; pure Python application wheel. Linux/Python3.12 and Node22 not newly proven here.",
+    "Artifact wizard uses deterministic subprocess fixtures; historical 14/20 real-task route evidence remains separate.",
+    "Artifacts pin the source commit above; later integration-PR evidence/docs commits do not replace frozen artifacts."
+  ]
+}

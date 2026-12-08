@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-22",
+  "kind": "local unsigned installed auto-source technical acceptance with real native clients",
+  "product_revision": "d1fbe1ed571f8f71528a90693331ef0ae17fe45d",
+  "wheel_sha256": "df290b2b1bb3510446eb57a24bb5600085024c6955011ad839c15d2874613351",
+  "source_practice_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+  "runtime": {
+    "platform": "darwin",
+    "machine": "arm64",
+    "python": "3.11.16"
+  },
+  "native_versions": {
+    "codex": "0.153.0",
+    "claude": "2.1.323"
+  },
+  "native_auth_routes": {
+    "codex": "ChatGPT",
+    "claude": "claude.ai firstParty"
+  },
+  "new_source_cli_invocations": 2,
+  "new_recipient_cli_invocations": 2,
+  "model_replays": 0,
+  "hosted_ci_started": false,
+  "paid_api_key_routes_used": false,
+  "human_usability": "NOT_RUN",
+  "native_session_restoration": false,
+  "runs": [
+    {
+      "status": "REAL_OWL_HANDOFF_PASSED",
+      "direction": "codex-claude",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "b4052f88e61e1b43b3fa84b70c020a5928d6717a48f411d75c1007655a753acb",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": true,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "history_decision_present_in_imported_visible_messages": true,
+      "verified_recipient_workspaces": 2,
+      "changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "migration_recipients": [
+        "claude",
+        "codex"
+      ],
+      "imported_native_history_sessions": 1,
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "automatic_source_selected": true,
+      "native_session_resumed": false,
+      "independent_history_decision_cases": 3,
+      "independent_delivery": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 2,
+        "visible_messages": 6,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 1,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "source_test_sha256": "1cd182bebb56600dac07ed905f25a00aab3032508d8ff009ad194e536548dfc8",
+      "source_regression_tests": 2,
+      "source_tests_byte_identical": true,
+      "recipient_tests_byte_identical": true,
+      "artifact_sha256": {
+        "source-catalog.json": "3f9bd074c2e9948fcdae71613c3aeba2edb074a270dd5a45812b42fcb8773b77",
+        "terminal.log": "e9cb9d439bfad202af1eb56dbf44478d4ccd2cb4139e82ded236cdc99aa88a3f",
+        "wizard-exit.json": "acb37afd450ccc703165cd89f9643bf292439bf6d56bdc5bccaa5715ab05c56e",
+        "baseline-tests.log": "76c351b65cf556e5818d737c49134ee01c00fac8c1c7bb2fc526cb72afc911a4",
+        "recipient-tests.log": "0fcc5ea8e9006bc32723a78a9c62e42ff1fbec46be798ae5fe7af01aeba2dc52",
+        "independent-history-decision.log": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7",
+        "install.log": "01bae959ec206f32bd799eb1de52e5d7a1e3c61543727a19d0c7bbf7e1dd5fea"
+      },
+      "source_evidence_sha256": {
+        "stdout.log": "870a3a83a49b90ab44d19920eae0ac459cd2658a3f665386f286446ae6068f58",
+        "stderr.log": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721"
+      },
+      "report_private_and_actual_workspace_recorded": true,
+      "migration_artifact_sha256": {
+        "report": "4047b1f5d6c4b15fd4ef2eba1b03213ce11d46b2e9cc1bb3e8525063741a5a30",
+        "sealed_backup": "9c731189f6935f56ac65f95bb218004af4feb3290d7bb1cfa1e860a0529d3b35",
+        "receipt": "1bb32d32acf8a05f052748f859f71509c4466fe28520312305b312a36d1ce3ac"
+      },
+      "installed_product_files_match_frozen_wheel": 112,
+      "offline_reverification_without_native_invocation": true
+    },
+    {
+      "status": "REAL_OWL_HANDOFF_PASSED",
+      "direction": "claude-codex",
+      "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+      "native_source_session_sha256": "6c84f21fb8131de7a7d3f8a09035bc274adccaf1d49390b4ac7f3a48d9aa2546",
+      "source_regression_was_failing": true,
+      "recipient_regression_passed": true,
+      "history_decision_absent_from_source_files_and_goal": true,
+      "history_decision_present_in_imported_visible_messages": true,
+      "verified_recipient_workspaces": 2,
+      "changed_files": [
+        "workledger/quickstart.py"
+      ],
+      "migration_recipients": [
+        "claude",
+        "codex"
+      ],
+      "imported_native_history_sessions": 1,
+      "new_files": [],
+      "original_copy_and_native_history_unchanged": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "passphrase_hidden": true,
+      "automatic_source_selected": true,
+      "native_session_resumed": false,
+      "independent_history_decision_cases": 10,
+      "independent_delivery": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 2,
+        "visible_messages": 3,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 1,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "source_test_sha256": "a0b38748f67b02fe6bb2b92d062c8fe2cc692915095fb9aeda1a820cbc5de4da",
+      "source_regression_tests": 13,
+      "source_tests_byte_identical": true,
+      "recipient_tests_byte_identical": true,
+      "artifact_sha256": {
+        "source-catalog.json": "7e6b03a183b39306414fc53f5a2b700d553250814a07d33a5ec2fc9cafe8b132",
+        "terminal.log": "4cbd922acde3ad71e67a989a8a50c29cee114eabe51ceb8146f8405cda70f226",
+        "wizard-exit.json": "acb37afd450ccc703165cd89f9643bf292439bf6d56bdc5bccaa5715ab05c56e",
+        "baseline-tests.log": "11c1b44030c3201fc08e67eff9e750b8a5076b7569f6d56bd9f09623dc92fb4a",
+        "recipient-tests.log": "b986091cdd4d7aeb1185de9a51d74065913d71702d10fa5dada3e4c584a2ddd7",
+        "independent-history-decision.log": "a4874fc655f3594d92e0768b78adfe731bc628498fbecb24e05313c9fd1aa26f",
+        "install.log": "d068d6a2b88c64ce9fae77f793358487a28eaebde5080c6561d3b1ea972bd343"
+      },
+      "source_evidence_sha256": {
+        "stdout.log": "3e19f107152773e28a252f78842854125721d5a730ac79f079d5f3a5c4557d76",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "report_private_and_actual_workspace_recorded": true,
+      "migration_artifact_sha256": {
+        "report": "1b8855079d24a831e626ef8d8602eab2c0fa6d6fb78ff017bc9aab8281f2f421",
+        "sealed_backup": "df40bd517c91842e66868283e6cb3151519c82a46f0ba98f51ff6edd54f0d33a",
+        "receipt": "a9a074adc148f44a53c2a0ebf9f588a5e3b73c78a7538689791de4b750f29df3"
+      },
+      "installed_product_files_match_frozen_wheel": 112,
+      "offline_reverification_without_native_invocation": true
+    }
+  ],
+  "local_checks": {
+    "new_regressions": 6,
+    "targeted_tests": 39,
+    "targeted_status": "PASS",
+    "full_source_tests": 909,
+    "full_source_skipped": 23,
+    "full_source_status": "OK",
+    "full_log_sha256": "dc0789913619b8bde0e647359dec81956d9a0a42d38b38162ed6701c6de9602e",
+    "targeted_log_sha256": "3132ce1a4cff96e27ec720c88d2802c69eb41ecaa16e631ce6b4db3954e3c84e",
+    "new_linux_suite_run": false,
+    "extracted_sdist_suite_run": false
+  }
+}

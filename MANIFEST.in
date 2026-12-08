@@ -1,0 +1,14 @@
+include install.sh GOAL.md
+recursive-include .github/workflows *.yml
+graft schemas
+graft tests
+graft qa
+graft interop
+graft examples
+graft ops
+graft docs
+graft public
+graft experiments/shunt
+prune experiments/shunt/artifacts
+prune experiments/shunt/fixtures
+global-exclude __pycache__ *.py[cod] .env .env.* *.pem *.key *.log

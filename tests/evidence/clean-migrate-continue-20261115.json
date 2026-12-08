@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "verified_recipient_workspaces": 4,
+  "independent_cases_passed": 3,
+  "continuation_status": "NATIVE_AGENT_RESPONDED",
+  "new_files": [
+    "src/tickets.py"
+  ],
+  "task_receipt_sha256": "feb73381b726594a3e1ae2807394083201b4a268427c6f894378b87eebae0001",
+  "clean_install": true,
+  "installed_package_used": true,
+  "pty_wizard": true,
+  "native_client": "real OpenCode free model",
+  "live": true,
+  "sources_unchanged": true,
+  "passphrase_hidden": true,
+  "passphrase_entry_count": 1,
+  "date": "2026-11-15",
+  "evidence_kind": "local unsigned clean installation and actual PTY/native client acceptance",
+  "installed_module": "installed/venv/lib/python3.11/site-packages/workledger/public_cli.py",
+  "artifact_sha256": {
+    "install.log": "a397fe4788b5c7759e51353e0911fba068d8aa5bd5338ce86f0c87c3d48580e5",
+    "terminal.log": "9a66922d430e9f21c795b637a2041aed6cc667fff01eb4c851627d5e0c55692b"
+  },
+  "installed_module_sha256": "d4bb8e7f1d3d56ddd105426e0d50b11fc023f6520e845c56739217cfc3e2f511",
+  "migration_artifact_sha256": {
+    "projects/backups/Tickets.owlsealed": "ed615b1dba69e2bd059a584c043992fb5d9cd8b85619dd7b4a93bb867d295d35",
+    "continuation/run/evidence/receipt.json": "feb73381b726594a3e1ae2807394083201b4a268427c6f894378b87eebae0001",
+    "continuation/run/workspace/src/tickets.py": "95f0e3b4b045285dd86a6f91e4a446e6e57ed4ff863d86673119a0a00732a4bc"
+  },
+  "history_content_not_echoed": true,
+  "validation_boundary": "Real OpenCode free model in isolated profile; synthetic source history; new session, not source native-session restoration. Costs not independently reconciled."
+}

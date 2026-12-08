@@ -1,0 +1,54 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-12-08",
+  "scope": "offline navigation improvement, not native editing acceptance",
+  "source_commit": "a8f5414",
+  "pointer_check": {
+    "status": "PASS_OFFLINE_POINTER_CHECK",
+    "date": "2026-12-08",
+    "selected_history_sessions": 49,
+    "navigation": {
+      "portable_session_id": "66500eb4c2dafc79d863",
+      "start_line": 45230,
+      "end_line": 47418,
+      "tail_offset": 47339,
+      "tail_limit": 80
+    },
+    "original_owner_message_in_window": 473,
+    "exact_canonical_message_in_window": true,
+    "index_view_context_unchanged": true,
+    "model_calls": 0,
+    "existing_native_write_failure_superseded": false,
+    "matches_prior_verified_preparation_hashes": true
+  },
+  "tests": {
+    "new_regressions": 5,
+    "targeted_pass": 50,
+    "full_checkout_pass": 994,
+    "full_checkout_skipped": 23,
+    "release_gates_pass": 11
+  },
+  "resource_governor": {
+    "used": true,
+    "priority": "background",
+    "managed_tasks": [
+      "owl-navigation-unit",
+      "owl-navigation-full",
+      "owl-navigation-gates"
+    ]
+  },
+  "log_sha256": {
+    "pointer-result.json": "5ff8d699a40ff4e4441923e8a6015fb3ce23cda7f8e1681cc266d22223ae89fd",
+    "full-tests.log": "735aee0dbf23b36cd37bf50696a9c9546125ceabdc1858383bb0b75545e79e5e",
+    "gates.log": "c0ea075cc44595d885b49f56e4159f4463299aecf6323b97c6bc9b56740b3586"
+  },
+  "model_calls": 0,
+  "paid_api_calls": 0,
+  "hosted_ci_started": false,
+  "installed_artifacts_changed": false,
+  "native_write_failure_superseded": false,
+  "new_live_route_claimed": false,
+  "openrouter_account_configured_or_tested": false,
+  "account_or_secret_changes": false,
+  "merge_release_deploy": false
+}

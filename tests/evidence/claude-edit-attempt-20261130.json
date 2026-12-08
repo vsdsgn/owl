@@ -1,0 +1,63 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-11-30",
+  "status": "LIVE_EDIT_ACCEPTANCE_FAILED_MAX_TURNS",
+  "authorization": "one personal Team Claude inference invocation with edits on isolated copied OWL",
+  "native_inference_invocations": 1,
+  "automatic_retries": 0,
+  "native_cli": "Claude Code 2.1.323",
+  "native_auth": {
+    "authMethod": "claude.ai",
+    "apiProvider": "firstParty",
+    "subscriptionType": "team",
+    "apiKeySource": "none"
+  },
+  "native_result": {
+    "status": "LIVE_EDIT_ACCEPTANCE_FAILED_MAX_TURNS",
+    "native_result": "error_max_turns",
+    "configured_max_turns": 12,
+    "native_reported_turns": 13,
+    "native_tool_write_calls": 0,
+    "native_workspace_changes": 0,
+    "successful_read_of_original_task_message": 473,
+    "original_source_fingerprint_match": true,
+    "original_native_prefix_unchanged": true,
+    "tool_errors": 0,
+    "native_model": "claude-opus-5-5",
+    "apiKeySource": "none",
+    "original_prepared_workspace_unchanged": true,
+    "original_prepared_entries": 553
+  },
+  "paid_api_invocations": 0,
+  "hosted_ci_started": false,
+  "editing_acceptance_passed": false,
+  "agent_authored_product_fix": {
+    "commit": "d383bb6",
+    "claude_authored": false,
+    "scope": "safe refusal and connection cleanup for unreadable Codex indexes",
+    "new_regressions": 4,
+    "isolated_large_history_tests": 14,
+    "current_large_history_tests": 15,
+    "release_gates": 11,
+    "full_offline_checkout_tests": 989,
+    "full_offline_checkout_skipped": 23,
+    "result": "PASS"
+  },
+  "private_evidence_sha256": {
+    "events.jsonl": "6d74a301a9e4db251ff74f9a679a7c11dc7085aad2124decda39bef92f8a1937",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prompt.txt": "1040dd16566fb69b302a80bebf4aece37db1af7d5f5344805308f6c5c4608723",
+    "receipt.json": "fa80bbb9b4aaaf734a6bf1d17722620466283a5527190fd52bb3d601bd558f92",
+    "before.json": "c7972d9ff14bb35fcbcb7855801449642ee485e5da42d41015cafedb2f8c30f9",
+    "after.json": "c7972d9ff14bb35fcbcb7855801449642ee485e5da42d41015cafedb2f8c30f9",
+    "independent-native-result.json": "c4d66897a24b17f1c9115315e51104f6665e914bb126057c7da58851d10f4cec",
+    "red-tests.log": "269bdc122c29618c3adad269dfb9441f3c29bbb08794e359385a40b958b8840e",
+    "full-tests.log": "d6dee9b85b5c5a0b6125e39e56b61a53f0fefdb5a0832df1cc5699fbb91b1a78"
+  },
+  "installed_runtime_changed": false,
+  "account_access_changed": false,
+  "new_live_route_claimed": false,
+  "native_session_restored": false,
+  "independent_human_acceptance": false,
+  "merge_release_deploy": false
+}

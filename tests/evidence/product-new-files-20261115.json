@@ -1,0 +1,175 @@
+{
+  "collected_date": "2026-11-15",
+  "evidence_kind": "local unsigned public CLI acceptance on synthetic history",
+  "runs": [
+    {
+      "agent": "opencode",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "new_file": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "opencode",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 1,
+          "approved_new_files": [
+            "src/tickets.py"
+          ],
+          "changed_files": 0,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 5,
+          "response_sha256": "ed251864987c367e9641fbdc89c1d83e9bf0fa2e3eecef8f301c79f619bfac81",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "opencode",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "observed_date": "2026-11-14",
+      "artifact_sha256": {
+        "source.owltransfer": "ddb49e6df8c3f7b70bd5303e420d96b9ce2551ee329182e7a5aa99368f1e86fb",
+        "run/evidence/stdout.log": "d19e1fc64ab24937b79b774d807cee6f522bba0dabfdb8237d3a06ebeecaab71",
+        "run/evidence/receipt.json": "6ac156bceb57a5d69ecc5bb6cd847b8316c2d29e8ffeedcd84e95302d32b3807"
+      },
+      "created_source": "def ticket(n):\n    return f\"OWL-CB542218:{n + 37:05d}\"\n"
+    },
+    {
+      "agent": "hermes",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "new_file": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "hermes",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 1,
+          "approved_new_files": [
+            "src/tickets.py"
+          ],
+          "changed_files": 0,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 245,
+          "response_sha256": "978f89432c6a29522bec19315a575b9f638558332e23a96338fa36062dcd1950",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "hermes",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "observed_date": "2026-11-14",
+      "artifact_sha256": {
+        "source.owltransfer": "b1e3042360ed20fac72479cf34931c1840f85a2b3982266dc3aa1d1807e672e5",
+        "run/evidence/stdout.log": "0b5bb49e3f2deaab6262f246de5bd3bf18cf4d8a3c98fa95e1a566916be8e69a",
+        "run/evidence/receipt.json": "04a3c7d5d8c6302ac639c073b0b240f0674bee65d43d63b222e58e92e234efbd"
+      },
+      "created_source": "def ticket(n: int) -> str:\n    return f\"OWL-D32755EF:{n + 37:05d}\"\n"
+    },
+    {
+      "agent": "gemini",
+      "public_cli_exit": 0,
+      "native_session_resumed": false,
+      "live": true,
+      "new_file": true,
+      "result": {
+        "prepare": {
+          "history_sessions": 1,
+          "model_calls": 0,
+          "native_session_resumed": false,
+          "native_skills_installed": 0,
+          "project_files": 2,
+          "running_automations_restored": 0,
+          "static_capability_counts": {
+            "agent_instructions": 2,
+            "other_project_files": 2,
+            "project_documentation": 1
+          },
+          "status": "VERIFIED_NATIVE_CONTINUATION_WORKSPACE_READY",
+          "target": "gemini",
+          "visible_messages": 1
+        },
+        "run": {
+          "added_files": 1,
+          "approved_new_files": [
+            "src/tickets.py"
+          ],
+          "changed_files": 0,
+          "exit_code": 0,
+          "mode": "workspace-write",
+          "native_session_resumed": false,
+          "original_source_modified": false,
+          "provider_call_attempted": true,
+          "response_chars": 448,
+          "response_sha256": "71b0241a31ef875f5332f1dafebe410ac53ef9e88cf52278e3f731208f753557",
+          "schema": "owl-native-continuation-1",
+          "status": "NATIVE_AGENT_RESPONDED",
+          "target": "gemini",
+          "task_completion_independently_verified": false
+        },
+        "status": "OWL_NATIVE_CONTINUATION_ATTEMPTED"
+      },
+      "independent_cases_passed": 3,
+      "source_preserved": true,
+      "observed_date": "2026-11-15",
+      "artifact_sha256": {
+        "source.owltransfer": "1b291a48131eeea4ff1d79b87033c61bff4de96dbe66e9079e6214c1c1c8f292",
+        "run/evidence/stdout.log": "6b7e0a051c05a8f90049a56f0befafb7db9cfe480edf9eead01bbc04625b0fc2",
+        "run/evidence/receipt.json": "f401360890dd45bb2667fdc941be83120aad3735803ca09c2c0919e62a914c2b"
+      },
+      "created_source": "def ticket(n):\n    return f\"OWL-074D54F8:{n + 37:05d}\"\n"
+    }
+  ],
+  "earlier_gemini_failures": [
+    {
+      "reason": "aggregate regex exceeded native safety limit",
+      "accepted": false
+    },
+    {
+      "reason": "optional noncapturing group rejected by native regex heuristic; no task completed",
+      "accepted": false
+    }
+  ]
+}

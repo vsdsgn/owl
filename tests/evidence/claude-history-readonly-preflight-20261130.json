@@ -1,0 +1,64 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-11-30",
+  "scope": "read-only preflight of existing real 49-session Codex-to-Claude preparation",
+  "product_fix_commit": "fb65033",
+  "installed_product_unchanged": "dce727ab9dffe78e4246eccc8c98f31d90ef0118",
+  "native_cli": {
+    "name": "Claude Code",
+    "version": "2.1.323"
+  },
+  "native_auth_status": {
+    "loggedIn": true,
+    "authMethod": "claude.ai",
+    "apiProvider": "firstParty",
+    "subscriptionType": "team",
+    "account_scope": "awaiting owner confirmation of personal account"
+  },
+  "preparation": {
+    "status": "VERIFIED_PENDING_CONTINUATION",
+    "target": "claude",
+    "selected_sessions": 49,
+    "archive_sha256": "dea1538a238a62775a3decc4be1d659e3d26dcbaeea6cd3b5b574313b1f0f169",
+    "changed_workspace_files": 0,
+    "added_workspace_files": 0,
+    "canonical_call_evidence_present": false
+  },
+  "independent_reference_checks": {
+    "planned_reference_messages_match_source_fingerprints": 2,
+    "selected_original_native_prefix_unchanged": true,
+    "answers_provided_to_model": false
+  },
+  "validation": {
+    "targeted_tests": {
+      "run": 41,
+      "result": "PASS"
+    },
+    "related_qa_tests": {
+      "run": 13,
+      "skipped": 3,
+      "result": "PASS"
+    },
+    "release_gates": {
+      "run": 11,
+      "result": "PASS"
+    },
+    "full_offline_checkout_suite": {
+      "run": 982,
+      "skipped": 23,
+      "result": "PASS",
+      "platform": "macOS arm64 / CPython 3.11.16",
+      "model_opt_in_environment_removed": true,
+      "log_sha256": "df061cace38301dde2625aa377473d75a6ad497fff8c9749db29a1dcfc572edf"
+    }
+  },
+  "live_history_use": "NOT_RUN_ACCOUNT_SCOPE_UNCONFIRMED",
+  "native_inference_invocations": 0,
+  "paid_api_invocations": 0,
+  "hosted_ci_started": false,
+  "account_or_access_changes": false,
+  "native_session_restoration_claimed": false,
+  "new_live_route_claimed": false,
+  "independent_human_acceptance_claimed": false,
+  "promotion_merge_release_deploy": false
+}

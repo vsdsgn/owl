@@ -1,0 +1,48 @@
+"""Acceptance task regressions for an isolated, original RC1 source copy."""
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from workledger.unified_transfer import export_transfer
+from workledger.native_continuation import prepare, verify_workspace, run
+
+
+class ProtectedMetadataTask(unittest.TestCase):
+    def check_rejection(self, field, start):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)
+            source = root / 'original'
+            source.mkdir()
+            (source / 'module.py').write_text('value = 1\n')
+            archive = root / 'work.owltransfer'
+            dest = root / 'recipient'
+            stores = {'codex': root / 'empty-codex', 'claude': root / 'empty-claude'}
+            with patch('workledger.native_session_auto._stores', return_value=stores):
+                export_transfer(source, archive, 'Finish', acknowledge_private_history=True)
+            prepare(archive, 'codex', dest, 'Finish', acknowledge_private_history=True)
+            target = dest / 'workspace' / field
+            altered = target.read_bytes() + b'\nprivate local change\n'
+            target.write_bytes(altered)
+            with patch('workledger.native_continuation._run_native') as model:
+                with self.assertRaises(ValueError):
+                    if start:
+                        run(archive, dest, approve_model_call=True)
+                    else:
+                        verify_workspace(archive, dest)
+                model.assert_not_called()
+            self.assertEqual(target.read_bytes(), altered)
+            self.assertEqual((source / 'module.py').read_text(), 'value = 1\n')
+            self.assertFalse((dest / 'evidence').exists())
+
+    def test_verify_instructions(self):
+        self.check_rejection('AGENTS.md', False)
+
+    def test_verify_task(self):
+        self.check_rejection('OWL_HANDOFF_TASK.json', False)
+
+    def test_start_instructions(self):
+        self.check_rejection('AGENTS.md', True)
+
+    def test_start_task(self):
+        self.check_rejection('OWL_HANDOFF_TASK.json', True)

@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-22",
+  "kind": "native Linux offline installed artifact acceptance; no inference",
+  "runtime_before_and_after_checks": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux",
+    "pointer_bits": 64,
+    "native_linux_x86_64_preflight": {
+      "cpu_vendor_ids": [
+        "AuthenticAMD"
+      ],
+      "cpu_long_mode": true,
+      "qemu_in_cpu_or_process_maps": false
+    }
+  },
+  "elf_machine_ids": {
+    "python": 62,
+    "cryptography": 62,
+    "cffi": 62
+  },
+  "source_commit": "8ff0660d2a71b7a19d69b6ee0aeb10a1db62e7f8",
+  "wheel_sha256": "d13c0225c9157a6cf117b969f35ca5b110d0eb0e22c3c0cc4a7dba0f7527a4f2",
+  "sdist_sha256": "eeaaac1d99e1201e624fd5b636f71c02d6119243dbeee7b632eb403acb7be921",
+  "linux_manifest_sha256": "b9f66ee2e6a6e78654ff21a6f6096bc085a431ebb1cf36f91a17778fab794d86",
+  "pristine_base_global_owl_present": false,
+  "pristine_base_global_crypto_present": false,
+  "runs": [
+    {
+      "status": "PREPARED_NO_INFERENCE",
+      "target": "gemini",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64,
+        "native_linux_x86_64_preflight": {
+          "cpu_vendor_ids": [
+            "AuthenticAMD"
+          ],
+          "cpu_long_mode": true,
+          "qemu_in_cpu_or_process_maps": false
+        }
+      },
+      "installed_wizard": true,
+      "installed_payload_files": 112,
+      "automatic_source_discovery": true,
+      "source": "preserved real OpenCode",
+      "delivery_oracle": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 2,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "saved_task_inspected": true,
+      "passphrase_prompted_again": false,
+      "modified_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "source_and_native_store_unchanged": true,
+      "transfer_bytes_unchanged": true,
+      "private_report_has_actual_workspace": true,
+      "omitted_source_files": [
+        "public/.github/workflows/ci.yml"
+      ],
+      "provider_call_attempted": false,
+      "model_calls": 0,
+      "task_completion_verified": false,
+      "native_session_resumed": false,
+      "artifact_sha256": {
+        "install.log": "a1155f4aebf74adbe2ce0f118bec1ac055d15d3b2da6c559c7370855612fd17b",
+        "source-catalog.json": "f44352e20aa357d48a2304f1192a39530e95392741b26a0f13c047cc8208f457",
+        "terminal.log": "3683bc8704c52d26da89938ecd8d737c9fd49aea715a304f6cedc00a35489d09",
+        "attempt-kind.json": "0aa9baf366094fc8034e90758e4f0aee8b8c90ebf829f2fe1f4e441c454f0b46"
+      },
+      "retained_incomplete_reviews": 1,
+      "review_log_sha256": {
+        "delivery.log": "34807a9afb5fbfb0ff6feac97beda403f8f44e69ad5b45e152dd30daafcbc6dd",
+        "saved-task.log": "a509cd64522cbd897160d25df4da5036c7619cc2c722350e33a9afaf785a5bed",
+        "tamper.log": "bf3e906c5149d2137ab548bee3e985ea2bd7d0836a88d6b50e96b5dd7168251a"
+      }
+    },
+    {
+      "status": "PREPARED_NO_INFERENCE",
+      "target": "hermes",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64,
+        "native_linux_x86_64_preflight": {
+          "cpu_vendor_ids": [
+            "AuthenticAMD"
+          ],
+          "cpu_long_mode": true,
+          "qemu_in_cpu_or_process_maps": false
+        }
+      },
+      "installed_wizard": true,
+      "installed_payload_files": 112,
+      "automatic_source_discovery": true,
+      "source": "preserved real OpenCode",
+      "delivery_oracle": {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 2,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      "saved_task_inspected": true,
+      "passphrase_prompted_again": false,
+      "modified_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "source_and_native_store_unchanged": true,
+      "transfer_bytes_unchanged": true,
+      "private_report_has_actual_workspace": true,
+      "omitted_source_files": [
+        "public/.github/workflows/ci.yml"
+      ],
+      "provider_call_attempted": false,
+      "model_calls": 0,
+      "task_completion_verified": false,
+      "native_session_resumed": false,
+      "artifact_sha256": {
+        "install.log": "24f508cceb2a29f9a26487e4f9fe082c87f73a27ed9930352f8e69c5811da211",
+        "source-catalog.json": "f44352e20aa357d48a2304f1192a39530e95392741b26a0f13c047cc8208f457",
+        "terminal.log": "35843e530c81444795ca55aba95b04b047eb4c940ff281ba5491ae2ce922b345",
+        "attempt-kind.json": "6dd55e59db96ed5d90865bf3064a5d4608b967370ddc8d85b8d364a970b2eeda"
+      },
+      "retained_incomplete_reviews": 0,
+      "review_log_sha256": {
+        "delivery.log": "34807a9afb5fbfb0ff6feac97beda403f8f44e69ad5b45e152dd30daafcbc6dd",
+        "saved-task.log": "66fc13c82c67d1185097315fe6c41640998087531691c35d852fe8c36a7182ac",
+        "tamper.log": "bf3e906c5149d2137ab548bee3e985ea2bd7d0836a88d6b50e96b5dd7168251a"
+      }
+    }
+  ],
+  "suites": {
+    "full-source": {
+      "exit_code": 0,
+      "tests": 914,
+      "skipped": 27,
+      "status": "OK",
+      "log_sha256": "4c376c553c94053ae936f35f441e29106fd7240e97f0d7e4c6b6691168968864",
+      "skip_reasons": {
+        "opt-in pinned Moirai and bubblewrap required": 3,
+        "pinned Moirai/bubblewrap required": 5,
+        "explicit Codex offline loopback opt-in + pinned Moirai required": 1,
+        "opt-in Codex v0.153.0 + pinned Moirai + sandbox only": 1,
+        "explicit sandbox-only Codex resume test not enabled": 1,
+        "requires pinned Moirai test-only binary and bwrap": 3,
+        "pinned binary + bubblewrap test gate unavailable": 5,
+        "Node required by Gemini CLI": 1,
+        "age CLI required": 4,
+        "requires explicit pinned SessionPort test package": 3
+      }
+    },
+    "release-gates": {
+      "exit_code": 0,
+      "tests": 11,
+      "skipped": 0,
+      "status": "OK",
+      "log_sha256": "cd79fc96f721a905f35326fd4b0bc17e96a1be2bedcf85cadbf30b6b95a07184"
+    },
+    "current-qa-guards": {
+      "exit_code": 0,
+      "tests": 28,
+      "skipped": 0,
+      "status": "OK",
+      "log_sha256": "89c8255a7a94e65382a5d0b9d9e1fc8e33491d358c7d5d6e1d92993134b6721a"
+    }
+  },
+  "model_invocations": 0,
+  "paid_api_invocations": 0,
+  "hosted_ci_started": false,
+  "human_usability": "NOT_RUN",
+  "native_session_restoration": false,
+  "native_client_task_completion_verified": false,
+  "qa_helper_sha256": "027aab7d46a5afada6bdc7d31d844243c18ebd326281f9be4665a2f4c10a8985",
+  "qa_tests_sha256": "c988cbce87ea78c350127e00155d8064f1c43ef47213c9a3b2d7d167e79d8604",
+  "container_isolation": {
+    "network": "none",
+    "host_mounts": 0,
+    "user": "1000:1000",
+    "memory_limit_bytes": 1073741824,
+    "cpu_quota_nanocpus": 1000000000,
+    "all_capabilities_dropped": true,
+    "no_new_privileges": true,
+    "oom_killed": false
+  },
+  "qa_revision": "ac08075",
+  "setup_corrections": [
+    "Readable permissions applied only to new QA transport copies",
+    "Co-located independent verifier staged; saved Gemini result reverified without repeating migration",
+    "Collector keeps incomplete review directories and selects the complete review without deleting earlier evidence"
+  ],
+  "linux_bundle_archive_sha256": "0c36c616000077652774887755b8b1a11826589e71d9e3b30e41ba75bf415cff",
+  "archive_assembled_reproducibly_locally": true,
+  "qa_full_source_mac": {
+    "tests": 918,
+    "skipped": 23,
+    "status": "OK"
+  },
+  "container_stopped_and_data_retained": true
+}

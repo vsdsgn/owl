@@ -1,0 +1,31 @@
+{
+  "status": "LIVE_TASK_PASS",
+  "recipient_workspaces": 2,
+  "native_session_resumed": false,
+  "model_invocations": 2,
+  "invocation_unit": "native_cli_process_not_provider_requests",
+  "recipient": "hermes-cli",
+  "cli_session_count": 1,
+  "native_cli_entrypoint": true,
+  "recipient_cli_resume_verified": true,
+  "sources_unchanged": true,
+  "history_read_observed": true,
+  "independent_cases_passed": 3,
+  "only_changed_file": "tickets.py",
+  "metadata_recovered_offline": true,
+  "native_version": "Hermes v0.21.3; commit 14efb46089250e8b9e56e59b74291cf8dce8b207",
+  "date": "2026-11-14",
+  "evidence_kind": "local unsigned genuine CLI with QA file instrumentation",
+  "validation_boundary": "New recipient Hermes CLI session resumed; original vendor session not restored.",
+  "artifact_sha256": {
+    "native.jsonl": "3d09b8270891c14e48d70bd8d053a94db54bbf3147b81caa37b0c6d67e6c05e8",
+    "native.stderr": "10f1af92c8a984808f5f9df41f2dd1b84cd0afc86b795bba6cb773631b3e29c8",
+    "cli-events.jsonl": "6b566c65dd8d399e3a0a9faed679f6b8f9f68680e271b482a4774f60877ad853",
+    "resume.stdout": "6adddeaba4a450e76f471e6442bec7e592b313b8487ce52a9f6c1c738b71c178",
+    "resume.stderr": "c21ef8cf1a8912fa4dcb6812a578bf428362944fdd5cbd28e685d0411f6c00ff",
+    "cli-resume-events.jsonl": "89720edcddb0250322d325e75f259eaa83f6b34ada3b12aa20a94b12fb7e2dd9",
+    "hermes-profile/state.db": "795d6c8db9ca0b0d04ac6cf150757cad0c83de8fc4b6810c31217afa9ddd907c",
+    "attempt.json": "5fead63e937637b69840b657e749574f2d339add74495ff0d49bc2c8ab70d346"
+  },
+  "implemented_source": "def format_ticket(index):\n    return f\"OWL-CB3309D7:{index + 37:05d}\"\n"
+}

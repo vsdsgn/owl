@@ -1,0 +1,32 @@
+{
+  "status": "LIVE_TASK_PASS",
+  "recipient_workspaces": 2,
+  "native_session_resumed": false,
+  "model_invocations": 1,
+  "history_read_observed": true,
+  "independent_cases_passed": 3,
+  "only_changed_file": "tickets.py",
+  "reported_cost_usd": null,
+  "native_version": "codex-cli 0.153.0",
+  "sources_unchanged": true,
+  "date": "2026-11-13",
+  "evidence_kind": "local native runtime observation; unsigned",
+  "validation_boundary": "Explicitly requested local instruction read; no native session restoration or automatic instruction-loading claim.",
+  "artifact_sha256": {
+    "native.jsonl": "48828f4ec8001540137110b2df5ed72112b74c80e424992845d57f364d64b1b7",
+    "attempt.json": "367f4bbab791de925d25a2cb9ca77aa84426856f3b3e798a2829555c0f1ec435",
+    "migration/backups/Tickets.owlsealed": "f3129549c74fe2f5b4ad85e22fe3f0b20683919f32f557e0c277b0837c3e2f46"
+  },
+  "implemented_source": "def format_ticket(index):\n    return f\"OWL-595FEEB6:{index + 37:05d}\"\n",
+  "prior_attempts": [
+    {
+      "client": "Claude Code 2.1.323",
+      "result": "401 Invalid bearer token",
+      "reported_cost_usd": 0
+    },
+    {
+      "client": "Codex 0.153.0",
+      "result": "Read prohibited by test prompt; no edit; corrected prompt before fresh run"
+    }
+  ]
+}

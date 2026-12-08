@@ -1,0 +1,285 @@
+{
+  "schema": "owl-platform-acceptance-1",
+  "date": "2026-11-16",
+  "source_commit": "028b4e36967b300d7b10bae43fb6e2e3668eb92e",
+  "runtime": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux",
+    "sysconfig": "linux-x86_64",
+    "elf_machine": 62,
+    "pointer_bits": 64,
+    "uid": 1000,
+    "core_limit": [
+      0,
+      0
+    ],
+    "kernel": "6.8.0-90-generic",
+    "execution": "QEMU x86_64 user-space emulation on dedicated Linux ARM64 VM",
+    "build_tools": {
+      "build": "1.6.1",
+      "wheel": "0.48.0",
+      "setuptools": "84.2.1"
+    }
+  },
+  "full_extracted_sdist_suite": {
+    "tests": 850,
+    "skipped": 26,
+    "status": "OK",
+    "log_sha256": "8cbfba9e1c54bdcc5e64b6145b686791a0c551e7a1907f98d73d1421a88ddd88"
+  },
+  "installed_wizard": {
+    "normal": {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "fixed_wheel_sha256": "704544dcb48c06af25f751abe6fde641ba55a041fcd0705f75faa364299fb1b6",
+      "update_tested": true,
+      "native_client": "deterministic subprocess fixture",
+      "target": "opencode",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64
+      },
+      "live": false,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.12/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1
+    },
+    "recovery": {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+      "recovered_after": "NATIVE_CLIENT_SETUP_REQUIRED",
+      "reused_verified_transfer": true,
+      "new_backup_password_prompt": false,
+      "native_process_started_before_recovery": false,
+      "launch_diagnostics_retained": true,
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "fixed_wheel_sha256": "704544dcb48c06af25f751abe6fde641ba55a041fcd0705f75faa364299fb1b6",
+      "update_tested": true,
+      "native_client": "deterministic subprocess fixture",
+      "target": "opencode",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64
+      },
+      "live": false,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.12/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1
+    }
+  },
+  "installed_payload": {
+    "normal": {
+      "installed_product_files": 110,
+      "exact_wheel_payload": true,
+      "secure_binary_elf_machines": {
+        "cryptography": 62,
+        "cffi": 62
+      },
+      "venv_setuptools_present": false,
+      "venv_python": "3.12.16",
+      "log_sha256": {
+        "install.log": "07d2bedf5b9d3e067d16c2ee55e4ce833dd3341933796fd9a7bda237e4fb07eb",
+        "terminal.log": "4e721afe4e4f05f7fff787b8a156180580befad2aef95518f34a877b10838ee8"
+      }
+    },
+    "recovery": {
+      "installed_product_files": 110,
+      "exact_wheel_payload": true,
+      "secure_binary_elf_machines": {
+        "cryptography": 62,
+        "cffi": 62
+      },
+      "venv_setuptools_present": false,
+      "venv_python": "3.12.16",
+      "log_sha256": {
+        "install.log": "b5644fe9f718f923ea14e6639e5190889a41f5b4f7e2d6fcf033be2d3cc15814",
+        "terminal.log": "ae66207827d2b7c6263d08f8a00389e7d122d900f625ba4a559123b1665c0629",
+        "recovery-terminal.log": "d21a9c166f2debad051361ce498f2017d381608a989921b62b0ca4d3be523dbd",
+        "setup-blocked-terminal.log": "04ab182927e2b4691ea0fb528e50b631da84e11d12f3037629c3c052463fdeca"
+      }
+    }
+  },
+  "real_model_task_acceptance_added": false,
+  "model_inference_invocations": 0,
+  "hosted_ci_verified": false,
+  "native_preflight": "Unstable under QEMU: --version exits 139 then 0; models opencode --verbose exits 139. No inference attempted.",
+  "physical_x86_64_host_verified": false,
+  "native_session_restoration_claimed": false,
+  "status": "EMULATED_LINUX_X86_64_PY312_OFFLINE_ACCEPTED_NATIVE_MODEL_NOT_ACCEPTED",
+  "pr": 41,
+  "previous_live_candidate": "0.2.0rc1-review3",
+  "previous_product_payload_unchanged": true,
+  "last_development_product_source": "b003f6797f6b349914c1556dade82f111202fa74",
+  "image": {
+    "id": "sha256:cb702c02585f7493bc816fa5270d77a900391d5c2e13ff625987f5a9353aa316",
+    "architecture": "amd64",
+    "python_base": "python@sha256:0f086103b026048cc50cb5da25ec435c023c5241a83fc44daea593377abc61c4",
+    "node_base": "node@sha256:47725aca53d3295ec2d3be8f62726599b3033cc262edc2c7e429909b3ac599fc",
+    "isolation": "\"none\" [] \"tester\" [\"ALL\"] [\"no-new-privileges\"] [{\"Name\":\"core\",\"Hard\":0,\"Soft\":0}]"
+  },
+  "initial_full_suite": {
+    "tests": 849,
+    "skipped": 26,
+    "failures": 2,
+    "source": "54e7ee94dd3ede345d9eb5006cf8a496bf21d733",
+    "failures_were_child_readiness_assertions": true,
+    "log_sha256": "a4766cbf8d53047a4ec06c0a969eda9fb6638ea3e44dfaf9488099ba8a9ed0a7"
+  },
+  "qa_fixes": [
+    "Explicit setuptools>=68 for no-isolation builds on Python 3.12",
+    "Configurable Python/base image arguments and disabled build core dumps",
+    "Reject mismatched Python/machine before installation or providers",
+    "Real child readiness handshake and FIFO EOF, plus a parent-only-kill negative control"
+  ],
+  "native_preflight_results": {
+    "opencode": "1.19.5",
+    "bun": "1.4.4",
+    "first_version_exit": 139,
+    "second_version": {
+      "client": "opencode-ai@1.19.5",
+      "command": "opencode --version",
+      "exit_code": 0,
+      "model_calls": 0,
+      "network": "none",
+      "status": "PASS_VERSION_ONLY",
+      "log_sha256": "841f2d85d1f778cce0cf76d32368c88845e6847016e1397568e46f5b0745608e"
+    },
+    "catalog_exit": 139,
+    "catalog_log_sha256": "2f7d7a3f57b959b72b71e9193400bb6f1c744d4006fa0c7d4d926b638bb5a8b4",
+    "not_a_claim_about_native_x86_64_hosts": true
+  },
+  "macos_targeted_suite": {
+    "python": "3.11.16",
+    "tests": 24,
+    "status": "OK",
+    "log_sha256": "ce98071ef55c92969e4476d43e3c712bb1dddc7563efbf288019e86dc29c743c"
+  },
+  "delivery": {
+    "directory": "dist/owl-amd64-py312-verified",
+    "bundle": "dist/owl-development-linux-x86_64-py312-emulated-bundle.tar.gz",
+    "bundle_sha256": "581620b6751b6228d6a9fa81bb8b0a76a751264761514eee732b856e00ccb813",
+    "checksums_sha256": "1fe425c1318eca4ad34ae89265e72cf44405554212ad6c070eb94f2539e9e771",
+    "manifest": {
+      "schema": "owl-release-candidate-1",
+      "source_commit": "028b4e36967b300d7b10bae43fb6e2e3668eb92e",
+      "version": "0.2.0rc1",
+      "source_snapshot": "git archive; untracked files excluded",
+      "sdist_reproduces_wheel": true,
+      "source_test_suite_passed": null,
+      "dependency_wheels_included": true,
+      "python": "3.11.16",
+      "platform": "darwin",
+      "artifacts": {
+        "install.sh": "27fd74932ccd691f6b67e5d71c65e0cfdf0681bc1b0c62aeb6159d52b822ac43",
+        "open_work_ledger_bootstrap-0.2.0rc1-py3-none-any.whl": "704544dcb48c06af25f751abe6fde641ba55a041fcd0705f75faa364299fb1b6",
+        "open_work_ledger_bootstrap-0.2.0rc1.tar.gz": "58904a8db6d121908a38bbfa4a878f09bb09efbea8b98790cd3c5359c33602b7",
+        "platform-acceptance.json": "01d556c0e05d8c2f41333764a6c6ad74ffb0bb29c4f24b68ffc44f95d4f3af46",
+        "source-build-manifest.json": "0f8223b3c4a24005bee810fe11bab58e7be0048366d6f18a696fe672c8dd06c8",
+        "wheelhouse/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+        "wheelhouse/cryptography-48.0.1-cp311-abi3-manylinux_2_34_x86_64.whl": "0ee6ea481db1ab889cba043ec1eda17bb9c1ea79db6722f779c3667f9f70322f",
+        "wheelhouse/pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+      },
+      "hosted_ci_verified": false,
+      "native_session_restoration_claimed": false,
+      "dependency_wheel_platform": "linux_x86_64",
+      "dependency_wheel_python": "3.12",
+      "acceptance_record": "platform-acceptance.json"
+    }
+  },
+  "paid_api_requests": 0,
+  "cross_client_routes": "14/20 unchanged",
+  "main_merge_release_deploy": false,
+  "remaining": [
+    "Physical/native Linux x86_64 and actual LLM task acceptance on that platform",
+    "Other client/auth/libc/Python combinations and six unverified real cross-client directions",
+    "Unfamiliar-user/loss acceptance",
+    "Hosted CI deferred by owner; explicit authorization before merge/release/deploy; agreed budget before paid inference"
+  ],
+  "retention": "Dedicated QA VM, failed build containers, initial/final logs and generated fixtures preserved. No Asya, personal profiles or existing user datasets selected.",
+  "pristine_bundle_acceptance": {
+    "result": {
+      "status": "PASS",
+      "verified_recipient_workspaces": 4,
+      "independent_cases_passed": 3,
+      "continuation_status": "NATIVE_AGENT_RESPONDED",
+      "new_files": [
+        "src/tickets.py"
+      ],
+      "task_receipt_sha256": "7bacae1fa9a510ce5a6a888fe7d04656281bb075d45ba288b48fd5d0af1de4f4",
+      "clean_install": true,
+      "installed_package_used": true,
+      "pty_wizard": true,
+      "fixed_wheel_sha256": null,
+      "update_tested": true,
+      "native_client": "deterministic subprocess fixture",
+      "target": "opencode",
+      "runtime": {
+        "python": "3.12.16",
+        "machine": "x86_64",
+        "platform": "linux",
+        "pointer_bits": 64
+      },
+      "live": false,
+      "sources_unchanged": true,
+      "passphrase_hidden": true,
+      "history_content_not_echoed": true,
+      "installed_module": "installed/venv/lib/python3.12/site-packages/workledger/__init__.py",
+      "passphrase_entry_count": 1
+    },
+    "payload_proof": {
+      "exact_wheel_product_files": 110,
+      "secure_binary_elf_machines": {
+        "cryptography": 62,
+        "cffi": 62
+      },
+      "wheel_sha256": "704544dcb48c06af25f751abe6fde641ba55a041fcd0705f75faa364299fb1b6",
+      "uid": 1000,
+      "automatic_adjacent_artifact_detection": true,
+      "network": "none",
+      "global_packages_absent": {
+        "workledger": true,
+        "cryptography": true,
+        "setuptools": true
+      },
+      "native_clients_absent": true,
+      "logs_sha256": {
+        "install.log": "23e335aba3a3587b282c80150579e4b16110e13c7a6812df2a06fa3a94314d71",
+        "terminal.log": "541f55f4e2a6d7aae06ce4d3918c49f63d15f86ddfd07ecc351024b0e63d1753"
+      }
+    },
+    "isolation": "\"none\" [] \"1000:1000\" [\"ALL\"] [\"no-new-privileges\"]",
+    "base_image": "python@sha256:0f086103b026048cc50cb5da25ec435c023c5241a83fc44daea593377abc61c4",
+    "global_packages_absent_before_installer": true,
+    "logs_sha256": {
+      "wizard-bundle.json": "552ad0c9c122f8637e4cf9bbf4bb891e0bf904d2415961ce116370da25fa647f",
+      "wizard-bundle.log": "67ba0b3a484e249e8d381a1bf8c48c62d556585cf68c8b766b6b3927087c4695",
+      "bundle-checksums.log": "d22043168e19a97ab078f2090ce8a3eb0b61b00de5cd08c94b0d251c887088bf"
+    }
+  }
+}

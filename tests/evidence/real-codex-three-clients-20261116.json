@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-16",
+  "evidence_kind": "local unsigned real Codex history and real OWL task through clean installed recipient wizards",
+  "source_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+  "source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+  "source_checkout_files": 376,
+  "source_reused_without_new_model_call": true,
+  "source_history_and_project_still_unchanged": true,
+  "versions": {
+    "gemini": "0.67.0",
+    "opencode": "1.19.5",
+    "hermes_runtime_entry_sha256": "6e1adae1e73ce67121d4ec380a5b66b8fb84f02dd8004b3a9988c39660139417"
+  },
+  "successful_runs": [
+    {
+      "target": "opencode",
+      "attempt": "opencode-readable-history",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 181,
+        "response_sha256": "9bca557662848a41bd6d181c428b578f8af07a5ea6d27053ce7985bf87b2ea60",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "opencode",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 141605,
+      "stdout_sha256": "4025a21d69fd955d1875011152b995bcb4ce625770409c9a439e3123d3eb1ceb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_sha256": "6b91a2b20e1aab5ed9ffa932840a279f45ddde40609ef6b2609167f58da9a293",
+      "backup_sha256": "2ba510c2a44fba7da20f2c592f254efc9de904298aa71da9149d1d8696351de4",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "f8644b09f58bf526d8ab569711af20a0fe64a63cab0af1839d9b7eaf80621f5a",
+      "terminal_sha256": "0645836fb74eee2b05660dc02a786e04cc5bd141f402ab7e7074e41a65fb357a",
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "codex-opencode",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/native_continuation.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 3
+      },
+      "source_regression_tests_passed": 2,
+      "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+      "imported_visible_messages": 5,
+      "readable_history_sha256": "db3f250e33582aadf3e84826288d995d39b2e676332f4cb32af12c781ff250a0",
+      "readable_history_max_line_bytes": 205,
+      "readable_history_exact_reconstruction": true,
+      "installed_module_sha256": {
+        "native_continuation.py": "0fd0855635b522e411b7c8b92422e66e9aed483bc21cea6d00535a3ce1fec2aa",
+        "continuation_clients.py": "6c456891f66bd3eeb6e0aed3d3c44f215aa2fd125b6aa59b4783c9082b92277c",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "capability_inventory.py": "ac0f695204c58cb6549fc0ab883ca87c73721b4300bbd000fabcb4e8eff57d10"
+      },
+      "artifact_sha256": {
+        "install.log": "0c2a4fce49c48ca146c342881c3aee63dc29201ac28075f784774252f93b4bbf",
+        "baseline-tests.log": "d76dd6e35476fcc09e75b94feecea15ec3cde2c1cc2d810cd94c12d9efb47c27",
+        "recipient-tests.log": "a67b5b4a8dce00edd60af8385d1d1634ff62391fee92380c1cdf1975e2e7fae7",
+        "independent-history-decision.log": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "implementation_sha256": "11de04a371e42d1bc3f80a28bafc3f104d3c6ca8c54c89b1ef7490852f21ca62",
+      "readable_view_matches_final_formatter": true
+    },
+    {
+      "target": "hermes",
+      "attempt": "hermes-readable-history",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 883,
+        "response_sha256": "efcb331a695ca9ccedd0a7a5cf37e4d7ffe0427a28db5248e62d32ca26dcffc1",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "hermes",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 891,
+      "stdout_sha256": "12db50872ede9f7314c297cd0ec41f62c6ac67e9e3f84400b610db8cebb3cdab",
+      "stderr_sha256": "c51ecdfeea9880bc1aa31fe73bf5fa5b063086df202f54b661d2fd75f0508d0c",
+      "archive_sha256": "169630077af29311cfd05b54eee65c1c4c7e6bdae03c6f41df8ae3e4e0c926dc",
+      "backup_sha256": "23f5dcfa08f0a6eb44d9ee731cfc7bb348206f6fc8a3aa66bd2faabe821c3877",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "585d71a2900977cb56216f9fd000efee9d15013ea57c4ee1da5b8e2cfb500786",
+      "terminal_sha256": "ca44ce16295b1391f8c95a5728a6e1b28dafc75497c641d6c62728f10517f02f",
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "codex-hermes",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/native_continuation.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 3
+      },
+      "source_regression_tests_passed": 2,
+      "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+      "imported_visible_messages": 5,
+      "readable_history_sha256": "db3f250e33582aadf3e84826288d995d39b2e676332f4cb32af12c781ff250a0",
+      "readable_history_max_line_bytes": 205,
+      "readable_history_exact_reconstruction": true,
+      "installed_module_sha256": {
+        "native_continuation.py": "0fd0855635b522e411b7c8b92422e66e9aed483bc21cea6d00535a3ce1fec2aa",
+        "continuation_clients.py": "6c456891f66bd3eeb6e0aed3d3c44f215aa2fd125b6aa59b4783c9082b92277c",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "capability_inventory.py": "ac0f695204c58cb6549fc0ab883ca87c73721b4300bbd000fabcb4e8eff57d10"
+      },
+      "artifact_sha256": {
+        "install.log": "df415f2352a8530e5b4a0ccf8ba1d7c4a225a53c3454d735e057ae0abc20c020",
+        "baseline-tests.log": "68d736231a5ef1b58f23319126c0d58171fae2519be48603098fcba9e37ae277",
+        "recipient-tests.log": "c91222a03dbf971c8d7041b082528d19c0748be83c0deef527abc90b34a87535",
+        "independent-history-decision.log": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "implementation_sha256": "08b4c418519418ff230be3c5e51ed031fd6cf16358fe9a815f6a6bdbf37349ee",
+      "native_file_events_sha256": "c62d04a2a25a30e33ade48144b4a61a30a19e93656dbdf758990c720120aee46",
+      "readable_view_matches_final_formatter": true
+    },
+    {
+      "target": "gemini",
+      "attempt": "gemini-focused-history-16",
+      "acceptance_status": "PASS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 1464,
+        "response_sha256": "1da325e1962625a3c73468a92a78fa54ad5a5afff6b77bd3d1234b253633a5f1",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 10211,
+      "stdout_sha256": "442df2e9b217a2bffc19e7c776336257d9044497131a46f1e0911a6d5dc4d8ea",
+      "stderr_sha256": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+      "archive_sha256": "08faff6845a76ff361d03cd83315bd05c22a6c86385598273ff29dc0e2c2d9ce",
+      "backup_sha256": "93a4794c17c62a55d8742d8dadaf63573039414b900524eba02471b25b69b104",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "2fc3057a8ae5658a77bbab94e2f069a3f8d09edcf43f522d8c7a500e329a8ba8",
+      "terminal_sha256": "27045a56802b99c91551e44f302f94e21e11bfcd45dab1114314365237424d25",
+      "native_result": {
+        "status": "success"
+      },
+      "native_usage": {
+        "total_tokens": 238129,
+        "input_tokens": 225365,
+        "output_tokens": 880,
+        "cached": 180419,
+        "input": 44946,
+        "tool_calls": 10
+      },
+      "result": {
+        "status": "REAL_OWL_HANDOFF_PASSED",
+        "direction": "codex-gemini",
+        "revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+        "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+        "source_regression_was_failing": true,
+        "recipient_regression_passed": true,
+        "history_decision_absent_from_source_files_and_goal": true,
+        "history_decision_present_in_imported_visible_messages": true,
+        "verified_recipient_workspaces": 3,
+        "changed_files": [
+          "workledger/native_continuation.py"
+        ],
+        "migration_recipients": [
+          "gemini",
+          "opencode",
+          "hermes"
+        ],
+        "imported_native_history_sessions": 1,
+        "new_files": [],
+        "original_copy_and_native_history_unchanged": true,
+        "installed_package_used": true,
+        "pty_wizard": true,
+        "passphrase_hidden": true,
+        "native_session_resumed": false,
+        "independent_history_decision_cases": 3
+      },
+      "source_regression_tests_passed": 2,
+      "native_source_session_sha256": "08fd0036278c6cf19fa61be32df8ab0399385523fe4e27d4bec5f94f78a14262",
+      "imported_visible_messages": 5,
+      "readable_history_sha256": "db3f250e33582aadf3e84826288d995d39b2e676332f4cb32af12c781ff250a0",
+      "readable_history_max_line_bytes": 205,
+      "readable_history_exact_reconstruction": true,
+      "installed_module_sha256": {
+        "native_continuation.py": "1364a5c0df70e1267adde58f49c5594cac8d8fe9e7cee4f986b2fce80aca21a5",
+        "continuation_clients.py": "1a8a2786ca5fbd69607312101ce574fc6dd58e06b2d658053018116b6135216a",
+        "continuation_hermes.py": "7a8310ce60c0734b52ec8380a81863e687aa748e18305c3b6a68a1bf99906c9b",
+        "capability_inventory.py": "ac0f695204c58cb6549fc0ab883ca87c73721b4300bbd000fabcb4e8eff57d10"
+      },
+      "artifact_sha256": {
+        "install.log": "f51d833e497f37736e8d9d9e4d4d08fe05ce0ea2f51f371274403adc32e4b37b",
+        "baseline-tests.log": "282312d97b2f73c8ec7e1b39598f1e4b1ee5b36ce1324c51302c5a6cc10c1970",
+        "recipient-tests.log": "bf4fef9abdca735edc6ac9561cc37dda8248da12fd88939ad0e724b51232c4fd",
+        "independent-history-decision.log": "ceeea5b958a5064832fa5a7db4b7b51d9d3768615bbb5a5ef997f51146e654f7"
+      },
+      "implementation_sha256": "ac1dcd28b8686a537953e0ed0cca264464fbb9eb65e77e996157b9950c16b249",
+      "readable_view_matches_final_formatter": true
+    }
+  ],
+  "failed_or_partial_attempts": [
+    {
+      "target": "gemini",
+      "attempt": "gemini-real-owl-20261116",
+      "acceptance_status": "FAIL_TURN_LIMIT_CROPPED_HISTORY",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 53,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [],
+      "workspace_added_files": [],
+      "stdout_bytes": 4883,
+      "stdout_sha256": "866eb1c7716867a98fc5cf4e2e9e7d5e3e392f0c7bbe094f507e64c77461d1c0",
+      "stderr_sha256": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+      "archive_sha256": "d8677b25966eaea26aec51a699a609bccd75ff50b55be554896895e1b85df62c",
+      "backup_sha256": "0267e856756a5c902603752d350ab56039885579f935f70c10f4259fd62454ab",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "0417a1d027884a7e5242ad876365305db360c95d5c1d4c3a55eccef338c6c45d",
+      "terminal_sha256": "2d2ccc23ddf0c5df14366a91b42c0288f1ea22c65abfdced7613609ce062f375",
+      "native_result": {
+        "status": "error",
+        "error": {
+          "type": "FatalTurnLimitedError",
+          "message": "Reached max session turns for this session. Increase the number of turns by specifying maxSessionTurns in settings.json."
+        }
+      },
+      "native_usage": {
+        "total_tokens": 122702,
+        "input_tokens": 121279,
+        "output_tokens": 293,
+        "cached": 89347,
+        "input": 31932,
+        "tool_calls": 8
+      }
+    },
+    {
+      "target": "opencode",
+      "attempt": "opencode-real-owl-20261116",
+      "acceptance_status": "FAIL_PROTOCOL_LOG_LIMIT_NO_RECEIPT",
+      "receipt": null,
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 485541,
+      "stdout_sha256": "e04737c0b6fb17f3a67946443819eff3045a4b832cdd375f7c36fff5b7ea65e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_sha256": "c6c76820f4e59a316828493edb51d9a471ba88d0f5ae6bcd55e33b3f8cfc615d",
+      "backup_sha256": "b0b78f33c446709cdbbe1b03fefd06faf092d24deef2a82ef3c032bb69051978",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5"
+    },
+    {
+      "target": "hermes",
+      "attempt": "hermes-real-owl-20261116",
+      "acceptance_status": "FAIL_NO_EDITS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 1716,
+        "response_sha256": "01bf5bd88463b44794510016f75f2263a92249e7e8eeb950349ae4f5bb123e3a",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "hermes",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [],
+      "workspace_added_files": [],
+      "stdout_bytes": 1724,
+      "stdout_sha256": "3b612e52270a29e69a0d9f2e28cd147e8f70aafe8f4a5d57e108bb7a20821205",
+      "stderr_sha256": "5c03b212481b69aeeda716f1fc5e749b20dd404a2ce842604b050d541ba5890d",
+      "archive_sha256": "d37511556747c7746e69b1678bdc9b1d1c61ba33e353dfd0a974a64aaeb72fce",
+      "backup_sha256": "d094f79ba8fc36b792fcbf69555c9fff3946a42182d1541d6c84ece28ef55f94",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "91fa7be7b16902dec753e23822537fd988c09d744913cb3e3c8832327adb1365",
+      "terminal_sha256": "055ac157c312a9390c90307d672d9d38e645ad19aa23b55ef11ebdd2c097e9ce"
+    },
+    {
+      "target": "gemini",
+      "attempt": "gemini-focused-write-12",
+      "acceptance_status": "FAIL_TURN_LIMIT_CROPPED_HISTORY",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 53,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [],
+      "workspace_added_files": [],
+      "stdout_bytes": 8003,
+      "stdout_sha256": "83c73a1efa6adfde87d0d5fe835d6179e6fc2e8efc61693df2bc0cf31124dab1",
+      "stderr_sha256": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+      "archive_sha256": "859898b3e3375843c081e08a4b55fe265520184356c2c4655778819055c88d36",
+      "backup_sha256": "67e549eb418895dcedc39b858343c74b7858c0400210b6839c8b48526aef6a7c",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "0417a1d027884a7e5242ad876365305db360c95d5c1d4c3a55eccef338c6c45d",
+      "terminal_sha256": "3dd771858b6cdd04237c4a2f8a41e2181baa2a9b2a39d7b2bf8e8337324d0549",
+      "native_result": {
+        "status": "error",
+        "error": {
+          "type": "FatalTurnLimitedError",
+          "message": "Reached max session turns for this session. Increase the number of turns by specifying maxSessionTurns in settings.json."
+        }
+      },
+      "native_usage": {
+        "total_tokens": 275602,
+        "input_tokens": 272727,
+        "output_tokens": 535,
+        "cached": 224696,
+        "input": 48031,
+        "tool_calls": 14
+      }
+    },
+    {
+      "target": "opencode",
+      "attempt": "opencode-focused-write",
+      "acceptance_status": "PARTIAL_FIX_MISSING_HISTORY_REQUIREMENT",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 233,
+        "response_sha256": "7bae422534a3dd7ca0b6978a201b34a0392209021c48b813446e17fb6782e0e4",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "opencode",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 446959,
+      "stdout_sha256": "d0109987b137d5efb382b3f417eaafc9c564cf310adc81767fb7c0da4be5d909",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_sha256": "3079a93673270134db8ea14c35b4b0c566f917737a92f99c46061a6a0a8895fc",
+      "backup_sha256": "22bbc13066bcb526bba5c85e31461588eee09e4a0dcb434c202f904c7ff2893d",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "42dc3063aedc47b554a488af8bad5d8a35e7fb3948739aafb0868a3bd4a9a1d6",
+      "terminal_sha256": "ed787a4e03d9ff9936f33f30e4d5b39ba96536c87160d24422f2f0ff7b2b1c7d"
+    },
+    {
+      "target": "hermes",
+      "attempt": "hermes-focused-write-12",
+      "acceptance_status": "FAIL_NO_EDITS",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 0,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 1813,
+        "response_sha256": "b496338534018929c0161c31465d28ae7e5194b16eac031f7ff6634fe5377cbd",
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_RESPONDED",
+        "target": "hermes",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [],
+      "workspace_added_files": [],
+      "stdout_bytes": 1821,
+      "stdout_sha256": "1c830676c3e2290136864bfcf83bae5c2c3d2be048c46f437827251bd2079a77",
+      "stderr_sha256": "78d5d2dfaf35eae0032fb326a01fd9397ea6d26a6db4a73753a147dbf4f0ec55",
+      "archive_sha256": "9ce338cf93789647979e9c20eac8290d16d0c0370b0c1f21f91116d639f041d1",
+      "backup_sha256": "0e608768e50c76b05e2e912ead9c934893dcc3eac623a4bd004f31138e718a28",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "e1ae12ecc4ce9e8f0876631abc49899317abf3890e14733b7fcd66670cc59016",
+      "terminal_sha256": "10290e8ed0e677754661106822973f88da114258bcb91e727dcf36bc012dd1cc"
+    },
+    {
+      "target": "gemini",
+      "attempt": "gemini-readable-history",
+      "acceptance_status": "PARTIAL_VERIFIED_EDIT_TURN_LIMIT",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 1,
+        "exit_code": 53,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [
+        "workledger/native_continuation.py"
+      ],
+      "workspace_added_files": [],
+      "stdout_bytes": 9173,
+      "stdout_sha256": "0ada85f5ea3466236b81c1c4372c50074e73afbccbae07940af078470207506c",
+      "stderr_sha256": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+      "archive_sha256": "49357ab56b09c703776813f48c3090f79e6a909ae170926ea52e61c78effb048",
+      "backup_sha256": "5f0e3e068977c01d322366b40b1c7cb8719bf130a0e297682f2e909032f8e728",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "1dae4c066c1c70e053b9a81f529ba2937d547b153881cc9f599cd7db7c557186",
+      "terminal_sha256": "42fd76bebf53408e90d4ad6f49eef306047aa6ba0de9deb34f1fb1c6f2c89aea",
+      "native_result": {
+        "status": "error",
+        "error": {
+          "type": "FatalTurnLimitedError",
+          "message": "Reached max session turns for this session. Increase the number of turns by specifying maxSessionTurns in settings.json."
+        }
+      },
+      "native_usage": {
+        "total_tokens": 304692,
+        "input_tokens": 288353,
+        "output_tokens": 799,
+        "cached": 237957,
+        "input": 50396,
+        "tool_calls": 14
+      },
+      "independent_history_decision_cases": 3,
+      "partial_source_regressions_passed": 2,
+      "partial_tests_sha256": "bf4fef9abdca735edc6ac9561cc37dda8248da12fd88939ad0e724b51232c4fd"
+    },
+    {
+      "target": "gemini",
+      "attempt": "gemini-readable-history-16",
+      "acceptance_status": "FAIL_TURN_LIMIT_EXPLORATION",
+      "receipt": {
+        "added_files": 0,
+        "changed_files": 0,
+        "exit_code": 53,
+        "mode": "workspace-write",
+        "native_session_resumed": false,
+        "original_source_modified": false,
+        "provider_call_attempted": true,
+        "response_chars": 0,
+        "response_sha256": null,
+        "schema": "owl-native-continuation-1",
+        "status": "NATIVE_AGENT_EXITED_WITH_ERROR",
+        "target": "gemini",
+        "task_completion_independently_verified": false
+      },
+      "verified_recipient_contexts": 3,
+      "source_archive_verified": true,
+      "workspace_changed_files": [],
+      "workspace_added_files": [],
+      "stdout_bytes": 9718,
+      "stdout_sha256": "02d05fc19e716bfe9ba006e2c014f61dafe717791f1f72557116826cfeb8b0fa",
+      "stderr_sha256": "0309ffcd9f9558b019117eab516a089bfe80be8c1a596be48e3794ecf695a953",
+      "archive_sha256": "fa25ca7dd889f6cfd6d0970932f5bb46e9f30e51ea456b514f2029787d0171d7",
+      "backup_sha256": "54d59b485b14f123b3bc16f5a88b014ba7a8e85c0e4d83385772809a8d16a271",
+      "canonical_context_sha256": "31b19de155161e593184705bb6cce1fe62540f80bf55779a98ed84de8c7a1cf5",
+      "receipt_sha256": "0417a1d027884a7e5242ad876365305db360c95d5c1d4c3a55eccef338c6c45d",
+      "terminal_sha256": "13ccd086ccad67028f6afa611356bd38d2b173fcad6b31060c09cf24c36e7715",
+      "native_result": {
+        "status": "error",
+        "error": {
+          "type": "FatalTurnLimitedError",
+          "message": "Reached max session turns for this session. Increase the number of turns by specifying maxSessionTurns in settings.json."
+        }
+      },
+      "native_usage": {
+        "total_tokens": 466366,
+        "input_tokens": 458793,
+        "output_tokens": 693,
+        "cached": 401940,
+        "input": 56853,
+        "tool_calls": 18
+      }
+    }
+  ],
+  "native_recipient_invocations": 11,
+  "source_invocations_this_acceptance": 0,
+  "local_validation": {
+    "tests": 745,
+    "skipped": 22,
+    "status": "OK",
+    "suite_log_sha256": "0370eeb312f8f181452bb8a081f67617b28edd3ef13994a30a7359d3a0c49892",
+    "final_unicode_separator_regression_included": true
+  },
+  "billing": "Five Gemini, three OpenCode and three Hermes native recipient invocations; each can include multiple model requests. OpenCode selected beam-free without provider credentials; dollar costs unavailable.",
+  "limits": [
+    "New recipient sessions from supported visible source history, not source native-session identity restoration.",
+    "Only the preserved isolated real OWL source task was selected; existing user/corporate histories and credentials were not copied or inspected.",
+    "Canonical JSON retained; readable fragments were verified against immutable imported context.",
+    "OpenCode/Hermes succeeded before the later Gemini focus/ceiling adjustment; actual installed hashes are recorded per attempt, and integrated code passed the final local suite."
+  ]
+}

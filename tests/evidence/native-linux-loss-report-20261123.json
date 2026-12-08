@@ -1,0 +1,197 @@
+{
+  "status": "PASS_NO_INFERENCE",
+  "runtime": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "platform": "linux",
+    "pointer_bits": 64,
+    "native_linux_x86_64_preflight": {
+      "cpu_vendor_ids": [
+        "AuthenticAMD"
+      ],
+      "cpu_long_mode": true,
+      "qemu_in_cpu_or_process_maps": false
+    }
+  },
+  "wheel_sha256": "c095abc9e5e6e9ae07af48d42bccfca4cf270b35d251b8e429805434957574dd",
+  "source_backup_sha256": "9c731189f6935f56ac65f95bb218004af4feb3290d7bb1cfa1e860a0529d3b35",
+  "installed_payload_files": 113,
+  "input_backup_read_only": true,
+  "encrypted_input_unchanged": true,
+  "runs": [
+    {
+      "target": "gemini",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false,
+        "loss_report": {
+          "recorded_counts": {
+            "Unsupported/private/ignored project entries": 1,
+            "Linked or special project entries": 0,
+            "History redactions": 0,
+            "Omitted history records or blocks": 65,
+            "Unexported compressed Codex sessions": 0,
+            "Other unexported sessions": 0
+          },
+          "private_report_matches_archive": true,
+          "report_mode": "0600",
+          "workspace_path_present": true,
+          "report_sha256": "8fd06a3e10cd4b5f6c4fdee2c13f7e485a57144ccc8481327d14438f372e36ac"
+        }
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0,
+      "loss_views_match_archive_before_approval": true,
+      "edited_report_ignored_without_writes": true
+    },
+    {
+      "target": "hermes",
+      "status": "RECOVERED_PENDING_TASK_NO_INFERENCE",
+      "oracle": {
+        "status": "PASS",
+        "exact_source_files": 377,
+        "instruction_prefixes_preserved": 0,
+        "history_sessions": 1,
+        "visible_messages": 6,
+        "authenticated_archive_exact": true,
+        "canonical_history_exact": true,
+        "owl_imports": false,
+        "loss_report": {
+          "recorded_counts": {
+            "Unsupported/private/ignored project entries": 1,
+            "Linked or special project entries": 0,
+            "History redactions": 0,
+            "Omitted history records or blocks": 65,
+            "Unexported compressed Codex sessions": 0,
+            "Other unexported sessions": 0
+          },
+          "private_report_matches_archive": true,
+          "report_mode": "0600",
+          "workspace_path_present": true,
+          "report_sha256": "c10025d67acfd1ddfd3bda51e671368a1ebc9844457ef4f7ec51a886f35771d6"
+        }
+      },
+      "saved_without_second_password": true,
+      "recovery_bytes_unchanged": true,
+      "edited_copy_refused_exit_code": 2,
+      "user_edit_preserved": true,
+      "model_calls": 0,
+      "loss_views_match_archive_before_approval": true,
+      "edited_report_ignored_without_writes": true
+    }
+  ],
+  "corrupted_backup_exit_code": 2,
+  "corrupted_backup_output_created": false,
+  "native_model_invocations": 0,
+  "task_completion_verified": false,
+  "date": "2026-11-23",
+  "kind": "native Linux recorded loss report acceptance; no inference",
+  "source_commit": "d7a1f0ed0497cee668efc08276c2a4d4dc24c0fe",
+  "qa_revision": "7dca551",
+  "sdist_sha256": "ca694da11c279a39db5a47e66ea8e203012eeac762d74fa34ee6914301728461",
+  "linux_manifest_sha256": "e6a4be2c499b459b0f1b825f5b34c5df00fe44c20f2e646a59e6e13daf6b1eb2",
+  "suites": {
+    "full-sdist": {
+      "status": "OK",
+      "exit_code": 0,
+      "tests": 941,
+      "skipped": 27,
+      "log_sha256": "6400687c27322e7f7f60feea6ccd01f199d9aaafb420082598bd8de499e88deb"
+    },
+    "release-gates": {
+      "status": "OK",
+      "exit_code": 0,
+      "tests": 11,
+      "skipped": 0,
+      "log_sha256": "e5a03af62254a9b311ab6810f28423d4be45e7cd603df95c604253609cc4e114"
+    },
+    "current-qa": {
+      "status": "OK",
+      "exit_code": 0,
+      "tests": 12,
+      "skipped": 0,
+      "log_sha256": "fc8c9b94a8ed32055f742f6ce8c9a46b622b13d7263dbe22925223d881c81253"
+    }
+  },
+  "initial_source_suite": {
+    "errors": 31,
+    "skipped": 27,
+    "status": "FAILED_QA_SOURCE_OWNERSHIP",
+    "log_sha256": "47ba3922c79576abe1e337d32518af5fa4476d07118bcd94b4999e17b7423a07"
+  },
+  "source_suite_extracted_by_uid": 1000,
+  "private_log_sha256": {
+    "tampered.log": "ce046ebea66645e2664f87eaff267536a418a0b330a1af68923f8343bd2950c0",
+    "install.log": "9efb297da8abeeab49e13af320acf73f5615a798920f4709da9d5865628f8ab2",
+    "gemini/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5",
+    "gemini/saved.log": "d8ac8720c55b17735f012b9210a54a8e8216985d2be6349f2a3eb4452dfd8a3e",
+    "gemini/report-review.log": "80ae56fb86638ff4428153e69343c71ee60f56f6a301676de1701bdee867b05a",
+    "gemini/restore.log": "ce0205fbeec46646c80dd574f9ab36770ea48dc0601c817e4f8d97667ef9087b",
+    "hermes/edited-refusal.log": "e652fcc0cb5258b496fe296c0592c5f9f1cb67819b002ca62ed47ff7f8959cb5",
+    "hermes/saved.log": "13b42f4b1f70861479e538bf24d94b87f01d84574d3be88361114324b7274c48",
+    "hermes/report-review.log": "0a63e4ef962a11497194510077745321ebbf26dfcca52cef1619f7e5c8c502c9",
+    "hermes/restore.log": "38f98f759c5f90926c2cdb8aacbf586a741de2ada8a431d7352c59ebc78fbc5b"
+  },
+  "qa_helper_sha256": {
+    "backup_recovery_acceptance.py": "d190ee7232778310974f7acca8f24e5de7d44138264e00f76e9234ecea8194a8",
+    "recovery_oracle.py": "b129aced2fa628ca2587a1b9400c3fdddc4758898fd6af4c8ab201a7df72b0e9",
+    "test_backup_recovery_acceptance.py": "e0d73434783b7740c79e90bda178240965a80b05c0eb23b91ecf2018a589eecc",
+    "run_inside.py": "aed2ddf4c1278578f88239aac3a3f40d85af3c6ace1bd40897e079e2fe993bdc"
+  },
+  "elf_machine_ids": {
+    "python": 62,
+    "cryptography": 62,
+    "cffi": 62
+  },
+  "old_source_locations_absent": true,
+  "human_usability": "NOT_RUN",
+  "source_native_profiles_copied": false,
+  "hosted_ci_started": false,
+  "native_session_restoration": false,
+  "distinct_live_task_directions": "14/20; historical evidence only",
+  "container_isolation": {
+    "network": "none",
+    "host_mounts": 0,
+    "user": "1000:1000",
+    "memory_limit_bytes": 1073741824,
+    "cpu_quota_nanocpus": 1000000000,
+    "pids_limit": 256,
+    "all_capabilities_dropped": true,
+    "no_new_privileges": true,
+    "oom_killed": false
+  },
+  "base_preflight": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "global_owl": false,
+    "global_crypto": false
+  },
+  "retained_source_backup_unchanged": true,
+  "container_stopped_and_data_retained": true,
+  "current_checkout_mac": {
+    "tests": 946,
+    "skipped": 23,
+    "status": "OK",
+    "log_sha256": "c733e7af8d71e190bfc5157c9e3ed16dc140111f78d3dfacdc2a6cb6ebca7e7f"
+  },
+  "linux_bundle_archive_sha256": "161c8fb56e055ccb9197f397ea2452dee8ef3ce43fdd7fab1a7245fbccef58f7",
+  "linux_bundle_archive_bytes": 6190055,
+  "archive_assembled_reproducibly_locally": true,
+  "product_changed_in_followup": false,
+  "new_qa_regressions": 5,
+  "qa_corrections": [
+    "Defer crypto import until decryption; system text checks require only stdlib",
+    "Preserve UID when copying new read-only QA input; do not relax container capabilities",
+    "Extract a separate fresh sdist as UID 1000 for writable test fixtures; preserve first 31-error run"
+  ]
+}

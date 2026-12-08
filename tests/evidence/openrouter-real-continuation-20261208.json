@@ -1,0 +1,99 @@
+{
+  "schema": "owl-scoped-acceptance-1",
+  "date": "2026-12-08",
+  "status": "PASS_REVIEWED_OPENROUTER_REAL_CODE_CONTINUATION",
+  "source_commit": "2cbc359",
+  "budget_guard_commit": "e7a3271",
+  "authorization": {
+    "existing_saved_key_explicitly_allowed": true,
+    "max_total_usd": 5,
+    "max_inference_posts": 3
+  },
+  "model": "anthropic/claude-haiku-5.5",
+  "inference_posts": 2,
+  "unused_attempts": 1,
+  "provider_reported_total_usd": "0.0021799",
+  "requests": [
+    {
+      "request_sha256": "12b36c0aa0e81622887874a6395190b98df4d294198d80c67d3c9fb7c85eaa99",
+      "response_sha256": "1c302338f84c17784864ffa6fbd20e1abcf05c5952868b57beb662413dc0038d",
+      "provider_reported_cost_usd": 0.001123,
+      "prompt_tokens": 970,
+      "completion_tokens": 2052,
+      "state": "ACCOUNTED"
+    },
+    {
+      "request_sha256": "089a4c06e7b8165f10996d8f1cd031b78bb4c3028973e74e906e4177053c7c7c",
+      "response_sha256": "23e93543d2f06073ac793be312243e3048235fba52a2f1493a22f0b2425144ff",
+      "provider_reported_cost_usd": 0.0010569,
+      "prompt_tokens": 1119,
+      "completion_tokens": 1890,
+      "state": "ACCOUNTED"
+    }
+  ],
+  "source_scope": {
+    "transferred_sessions_in_copy": 49,
+    "original_messages_sent_per_request": 1,
+    "original_message": 473,
+    "original_session": "66500eb4c2dafc79d863",
+    "source_fingerprint_matches": true,
+    "full_history_sent": false
+  },
+  "review": {
+    "function_exactly_provider_authored": true,
+    "first_test_import_placeholder": true,
+    "initial_regex_suspicion_not_confirmed": true,
+    "one_second_test_fallback_expectation_corrected_by_supervisor": true,
+    "provider_claimed_tests_ran": false
+  },
+  "verification": {
+    "original_native_prefix_unchanged": true,
+    "status": "PASS_REVIEWED_PROVIDER_PATCH_RED_GREEN",
+    "inference_posts": 2,
+    "provider_reported_total_usd": 0.0021799000000000002,
+    "native_session_resumed": false,
+    "model": "anthropic/claude-haiku-5.5",
+    "model_function_applied_exactly": true,
+    "changed_isolated_files": [
+      "tests/test_readable_handoff_history.py",
+      "workledger/native_continuation.py"
+    ],
+    "added_isolated_files": [
+      "tests/test_focus_goal_priority.py"
+    ],
+    "protected_history_and_task_unchanged": true,
+    "original_preparation_unchanged_entries": 553,
+    "new_model_tests_pass": 6,
+    "baseline_new_tests_fail": 1,
+    "independent_goal_fallback_exclusion_oracle": "PASS",
+    "human_test_expectation_corrected": true
+  },
+  "tests": {
+    "model_regressions": 6,
+    "isolated_combined_contracts": 12,
+    "related_key_budget_guards": 12,
+    "full_checkout_pass": 1012,
+    "full_checkout_skipped": 23,
+    "release_gates_pass": 11
+  },
+  "private_evidence_sha256": {
+    "request-attempt-1.json": "030f08f274a15bffe35e2e04a2c858473a6c667fdb79f4be582bee5a16285fad",
+    "request-attempt-2.json": "49a0c166a0f1217be914416009dc130238ecd3ec9c6108827d86fbc4c75a01da",
+    "response-attempt-1.json": "e7326a17ecdcf8d17479381c19a2050875f7f8e1677c1e0d765f8c8a89e56aaf",
+    "response.json": "3b5601a5a62c9f7bbcb7b2f589f5960a7cf01871d7163ff88410c9f63b2afab4",
+    "red-focus-tests.log": "1e61466fbc97d26503adbb0d1e1c126e3509c6d6a7cb295cfc2b2af46e60970a",
+    "green-focus-tests.log": "d1a3bdcaa925bbf92cc120237c5ab1078f911832e5f3bbdd16fd82aab85d59fa",
+    "independent-focus.log": "ca4e9bbfdb4d3afda3939c287b8fc6be10ab7aec231296865a56658ab77b2f35",
+    "full-tests.log": "4aaf18f525be457eb9373cbd5f19474ae95777354c7bce205811d7d45d24d978",
+    "gates.log": "9885cd605b9531c6b0e4916825f9409e58d460160d1a7bd8b29e8ad786246f35",
+    "acceptance-proof.json": "766a5a786b18b65483ba1e02a337036dc80da105101034860a1490e9dbf815d2"
+  },
+  "resourcectl_background_used": true,
+  "hosted_ci_started": false,
+  "new_native_route_claimed": false,
+  "native_session_restored": false,
+  "installed_artifacts_changed": false,
+  "provider_account_key_settings_changed": false,
+  "human_acceptance_claimed": false,
+  "merge_release_deploy": false
+}
