@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "43662a039c62f1c5e786530a31e7edbc565e705a7a26848d7d7c03e07324119f"
+      "sha256": "061fb92386d2f6aa94968b7afc20194871c3453b2e796a4813ffebb1b7e28ec6"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -357,11 +357,11 @@
     },
     {
       "path": "docs/PUBLIC_ACCEPTANCE.md",
-      "sha256": "b31f6ba7d3e5fc546a3ed20bd2545de602e7bba986a3dbd20ee4b50252c91229"
+      "sha256": "6778fb458fce8dceb8fb4c5085e5d4a84c145089fdd70c7493288b7ccd80365c"
     },
     {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "f4cd17e1a636eb950e51728e39c51b3f26b9ada0d13b7b33883e1ddbf2b70249"
+      "sha256": "6dffb059f60a9927f207e686c3a705b6e429cdd15fbc07399bbcb7d2f857413f"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -414,6 +414,10 @@
     {
       "path": "docs/RESOURCE_INVENTORY.md",
       "sha256": "bac9a2b308fe023456f79d946c3f3a1181a8d5a2a24b947590616ee75634bacc"
+    },
+    {
+      "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
+      "sha256": "870336dd9cb2b9d88d38eb489eb2cf57103c008ab282eadc2e2a3b9472344fbd"
     },
     {
       "path": "docs/REVIEWED_CLOUD_ROUTING.md",
@@ -1050,6 +1054,10 @@
     {
       "path": "tests/evidence/release-candidate-0.2.0rc1.json",
       "sha256": "b5b908b2f66a54b3cdfe2fecf51c429879abb71b5a4d7cf45291203e01d92cce"
+    },
+    {
+      "path": "tests/evidence/resource-inventory-20261208.json",
+      "sha256": "b689c9af93ed5e08bd21ef6df1391ec489fb106d7d28013425048c8bb17a2f7a"
     },
     {
       "path": "tests/evidence/saved-task-selection-20261125.json",

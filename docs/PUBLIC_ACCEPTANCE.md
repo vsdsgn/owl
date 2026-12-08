@@ -91,8 +91,10 @@ python qa/rc_review/free_transfer_acceptance.py \
 The wheelhouse argument is retained for backward-compatible offline QA and is
 ignored with `--online-install`. End users only need the public README command.
 
-The nearest product gap is broader Claude recovery: inventory/preserve available
-artifact files and project resources with an explicit missing-data report.
+Later update: available resource inventory/preservation and explicit missing-data
+reporting are now implemented and separately accepted at public 1432f26. See
+[resource acceptance](RESOURCE_INVENTORY_ACCEPTANCE_20261208.md). Broader Claude
+recovery remains incomplete.
 Neither standard export nor OWL currently provides full restoration into a new
 Claude web account. See [the employee guide](CLAUDE_ACCOUNT_RECOVERY.md).
 

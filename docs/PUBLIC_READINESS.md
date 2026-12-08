@@ -19,7 +19,17 @@ workflow secrets are included. GitHub Actions are disabled; no workflows ship he
   ambiguous reporting. A separate plaintext kit; no accounts or URLs accessed.
   [Scope and limits](RESOURCE_INVENTORY.md).
 
-## Acceptance status
+## Latest resource acceptance
+
+Published runtime **1432f26**: 1080 tests OK (23 skipped), 11 gates in both
+checkouts. Fresh offline install from anonymously fetched public source: all
+115 modules match; installed multi-source resource CLI and actual terminal wizard
+pass with OS network/external-exec/outside-file denial. Independent oracle checks
+8 original file rows and 2 historical/derived snapshots. **Synthetic data only**,
+no genuine corporate/provider-export schema acceptance or new native continuation.
+[Evidence, reproduction and limits](RESOURCE_INVENTORY_ACCEPTANCE_20261208.md).
+
+## Earlier transfer acceptance
 
 Anonymous clone and clean online/no-cache source installation pass on macOS
 arm64 / CPython 3.11.16. Three actual installed PTY flows pass without keys/models:
@@ -35,8 +45,8 @@ installed Python modules match tested public source d09790d.
 two CI-profile test errors were fixed by asserting workflow omission; no tests
 were newly skipped. No models or hosted CI ran, and Actions remain disabled.
 Independent human usability and broader current-platform/client coverage remain
-open. This is not a tagged stable release. Later documentation commits do not
-change the runtime/installer accepted at d09790d.
+open. This is not a tagged stable release. The earlier checks remain scoped to d09790d; the new resource acceptance is
+separately recorded above.
 
 ## Immediate recovery priority
 
