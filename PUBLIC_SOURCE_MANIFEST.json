@@ -17,7 +17,7 @@
     },
     {
       "path": "MANIFEST.in",
-      "sha256": "23146e601311f7700f8ee51c34eb93fd13c9030ab7ff191738c7e18ae0209bf7"
+      "sha256": "e5d47cedb94f1f8fbf5c807c0f98d27cfa45b57fd55b22207d58bc8e01b251d5"
     },
     {
       "path": "PROTOCOL.md",
@@ -1409,7 +1409,7 @@
     },
     {
       "path": "tests/test_openrouter_cli.py",
-      "sha256": "09706802ea1d806a89ca4d8608947a55a1c979aa79735d2c24f7c3d9ed542be3"
+      "sha256": "f8a5194e71938ce670c34429ba4b3b42e35e7cc72419b95d033e4a9463225ff5"
     },
     {
       "path": "tests/test_openrouter_continuation.py",

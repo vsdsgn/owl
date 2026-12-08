@@ -9,6 +9,15 @@ from pathlib import Path
 
 
 class OpenRouterCliTests(unittest.TestCase):
+    def public_delivery_manifest(self):
+        path = Path(__file__).resolve().parents[1] / 'PUBLIC_SOURCE_MANIFEST.json'
+        if not path.exists():
+            return None
+        data = json.loads(path.read_text())
+        self.assertEqual(data['schema'], 'owl-public-source-preview-1')
+        self.assertIs(data['workflows_included'], False)
+        return data
+
     def cli(self, *args, env=None):
         clean = os.environ.copy()
         clean.pop("OWL_OPENROUTER_TEST_KEY", None)
@@ -28,6 +37,10 @@ class OpenRouterCliTests(unittest.TestCase):
         self.assertNotIn("sk-or-", result.stdout.lower())
 
     def test_paid_workflow_has_only_explicit_dispatch_trigger(self):
+        if self.public_delivery_manifest() is not None:
+            root = Path(__file__).resolve().parents[1]
+            self.assertEqual(list(root.glob('.github/workflows/*')), [])
+            return
         workflow = (Path(__file__).resolve().parents[1] /
                     ".github/workflows/openrouter-one-shot.yml").read_text()
         self.assertIn("workflow_dispatch:", workflow)
@@ -43,6 +56,12 @@ class OpenRouterCliTests(unittest.TestCase):
         self.assertNotIn("sk-or-", result.stderr)
 
     def test_manual_workflow_requires_key_readiness_even_for_paid(self):
+        manifest = self.public_delivery_manifest()
+        if manifest is not None:
+            self.assertTrue(manifest['files'])
+            self.assertTrue(all(not item['path'].startswith(('.github/workflows/', 'public/.github/workflows/'))
+                                for item in manifest['files']))
+            return
         workflow = (Path(__file__).resolve().parents[1] /
                     ".github/workflows/openrouter-one-shot.yml").read_text()
         self.assertIn("key-readiness:", workflow)

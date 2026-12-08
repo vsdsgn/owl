@@ -12,3 +12,5 @@ graft experiments/shunt
 prune experiments/shunt/artifacts
 prune experiments/shunt/fixtures
 global-exclude __pycache__ *.py[cod] .env .env.* *.pem *.key *.log
+
+include PUBLIC_SOURCE_MANIFEST.json
