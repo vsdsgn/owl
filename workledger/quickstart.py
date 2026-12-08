@@ -848,12 +848,40 @@ def migrate_prompt(read=input, secret_read=getpass.getpass, out=sys.stdout,
                    *, base=None):
     return run_unified_migration(read, secret_read, out, base=base)
 
+def resources_prompt(read=input, out=sys.stdout, *, base=None):
+    from . import resource_inventory as resources
+    provider=read('Resource provider (claude/gpt/codex/cursor/gemini/generic; Enter=generic): ').strip().lower() or 'generic'
+    source=read('Resource export ZIP/JSON/JSONL or local folder: ').strip()
+    if not source:
+        raise ValueError('explicit resource source required')
+    extra=read('Additional downloaded files folder/file (Enter=none): ').strip()
+    copies=[extra] if extra else []
+    preview=resources.preview([(provider,source)],copies)
+    print(resources.report(preview['inventory']),file=out)
+    print('This creates private PLAINTEXT resource copies; links are never downloaded and tools are never executed.',file=out)
+    parent=resources._path(config_dir(base),exists=False)
+    if any(s['is_directory'] and parent.is_relative_to(Path(s['path'])) for s in preview['inventory']['sources']):
+        raise ValueError('OWL resource output must be outside supplied input folders')
+    _confirm(read,'Save ALL available resource bytes and the missing-resource report?',out)
+    parent=config_dir(base,create=True)/'resources'
+    if parent.is_symlink() or parent.exists() and not parent.is_dir():
+        raise ValueError('OWL resources directory must be an ordinary directory')
+    parent.mkdir(mode=0o700,exist_ok=True);parent.chmod(0o700)
+    destination=parent/('kit-'+secrets.token_hex(6))
+    result=resources.save([(provider,source)],destination,copies=copies,
+                          approve_private_resources=True,review_sha256=preview['review_sha256'])
+    print('Verified resource files: '+str(destination/'files'),file=out)
+    print('Available/missing resource report: '+str(destination/'RESOURCE_REPORT.txt'),file=out)
+    print('No model, network request or native account/session restoration occurred.',file=out)
+    return result
+
+
 def wizard(read=input, secret_read=getpass.getpass, out=sys.stdout, *, base=None):
     print("\nOWL | AI context migration, local-first", file=out)
     print("Free local transfers. No OWL account, API key, VPS or Paperclip required.", file=out)
     advanced = False
     for _ in range(20):
-        print('\nEnter. Transfer a project for free (no model call)  a. Advanced  0. Exit', file=out)
+        print('\nEnter. Transfer a project for free (no model call)  r. Save resources/files  a. Advanced  0. Exit', file=out)
         if advanced:
             print("1. Connections  2. Register cloud export  3. Migrate all  4. Continue task  5. Native CLI sign-in  6. Migrate and continue  7. Run prepared task  8. Check setup  9. Restore backup  10. OpenRouter reviewed patch (optional paid API)", file=out)
         selected = read("Choose: ").strip()
@@ -862,6 +890,8 @@ def wizard(read=input, secret_read=getpass.getpass, out=sys.stdout, *, base=None
         try:
             if not selected:
                 return run_unified_migration(read, secret_read, out, base=base, offline_only=True)
+            if selected.lower() in ('r', 'resources'):
+                return resources_prompt(read,out,base=base)
             if selected.lower() == 'a':
                 advanced = True
                 continue

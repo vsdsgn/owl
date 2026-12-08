@@ -39,15 +39,29 @@ features; model usage needs separate approval and follows the client's terms.
 
 [Full quickstart](docs/FREE_TRANSFER_QUICKSTART.md) ·
 [Blocked Claude account / mixed employee situations](docs/CLAUDE_ACCOUNT_RECOVERY.md) ·
+[Save artifacts and files](docs/RESOURCE_INVENTORY.md) ·
 [What is supported and missing](docs/PUBLIC_READINESS.md)
+
+## Preserve available artifacts and files
+
+Choose **r. Save resources/files** on the first screen. Supply a downloaded
+export or copied local folder, optionally add downloaded files, review the
+report and save all available resources. The separate plaintext kit records
+original file bytes, historical snapshots and missing/link-only/ambiguous
+references. It supports common JSON/JSONL/ZIP and local-file inputs, with
+`owl resources preview/save/verify` for several inputs together. No keys or
+model calls. [Resource inventory guide](docs/RESOURCE_INVENTORY.md).
 
 ## Important limits
 
 Visible history is context for a new task, not the original native session.
 The Claude export adapter retains supported chat text and basic project metadata;
-artifact contents/catalogs, uploaded files, knowledge/settings and native
-cross-account restoration are not implemented. Preserve original exports and
-separately downloaded files. Unknown formats and omissions must stay visible.
+the separate resource inventory preserves available file bytes and historical
+content from supplied exports/local copies. It cannot recreate unavailable
+uploads, final artifact state/runtime, knowledge/settings or native cross-account
+restoration. Provider labels are provenance, not universal export compatibility.
+Preserve original exports and separately downloaded files. Unknown formats and
+omissions must stay visible.
 
 Work is local and independent of any orchestrator. Prepared context folders hold
 plaintext private data; never publish personal/corporate exports in this repository.

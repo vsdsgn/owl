@@ -82,3 +82,10 @@ Zero recorded losses is not proof of universal lossless migration. See
 and [public readiness](PUBLIC_READINESS.md). Current public-source verification
 is recorded in the public repository; older engineering records refer to earlier
 snapshots and do not establish this snapshot's live-model/platform coverage.
+
+## Available resource files
+
+For export artifact/file references and downloaded resources, use **r** on the
+first screen. This separate plaintext kit includes a missing-data report and
+byte-preserved files; it does not recreate native accounts or saved tasks.
+See [resource inventory](RESOURCE_INVENTORY.md).

@@ -132,6 +132,13 @@ def main(argv=None):
         except (ValueError, OSError, RuntimeError) as exc:
             print("owl: " + str(exc), file=sys.stderr)
             return 2
+    if requested[0] == 'resources':
+        from .resource_inventory import main as resources_main
+        try:
+            return resources_main(requested[1:])
+        except (ValueError, OSError, RuntimeError) as exc:
+            print('owl: ' + str(exc), file=sys.stderr)
+            return 2
     if requested[0] == "continue":
         from .native_continuation import main as continuation_main
         try:
@@ -268,6 +275,7 @@ def main(argv=None):
     subs.add_parser("formats", help="List explicitly supported input/output formats")
     subs.add_parser('projects', help='Find projects referenced by supported local client stores')
     subs.add_parser('migrate', help='Free guided project transfer: owl migrate --offline')
+    subs.add_parser('resources', help='Inventory/save available export and local resource files offline')
     health = subs.add_parser("doctor", help="Test the install or inspect native continuation setup")
     health.add_argument('--setup', action='store_true', help='Check local setup without running clients or reading credentials')
     health.add_argument('--to', choices=('claude', 'codex', 'gemini', 'opencode', 'hermes'),

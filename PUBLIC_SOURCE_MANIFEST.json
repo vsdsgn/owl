@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "6f30771137a731236e3f5e1dcb77b354f7d46e58af367a9b09f087f58500f40a"
+      "sha256": "43662a039c62f1c5e786530a31e7edbc565e705a7a26848d7d7c03e07324119f"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -77,7 +77,7 @@
     },
     {
       "path": "docs/CLAUDE_ACCOUNT_RECOVERY.md",
-      "sha256": "6f194fbc82dc9dce9f61b203aae8dc376aec8f2abe185b76c42adcbb061628b3"
+      "sha256": "2dacee72101bdffea0e9cc50cd273cee32554d3514e553829ff3cd39553a1bba"
     },
     {
       "path": "docs/CLAUDE_EDIT_ATTEMPT_20261130.md",
@@ -145,7 +145,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "452e415e527a384e1e53e422399a50ae4536cb378f785cf0c96f654b9e59c7e3"
+      "sha256": "8dd7aa12341f9cee3d740c86c8558c1b1b058269d1dc24255751b56f0cbf4e43"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -361,7 +361,7 @@
     },
     {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "72d4962eac154411284a9ee3c38e67eb72cea89de050ca3324a4a9b5244dbb4b"
+      "sha256": "f4cd17e1a636eb950e51728e39c51b3f26b9ada0d13b7b33883e1ddbf2b70249"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -410,6 +410,10 @@
     {
       "path": "docs/RELEASE_SECURITY_GATE.md",
       "sha256": "ccfc91a6f92e69d4f5f0956dbc8404b1bb22333eeb8aeb15456ab176262d5e8c"
+    },
+    {
+      "path": "docs/RESOURCE_INVENTORY.md",
+      "sha256": "bac9a2b308fe023456f79d946c3f3a1181a8d5a2a24b947590616ee75634bacc"
     },
     {
       "path": "docs/REVIEWED_CLOUD_ROUTING.md",
@@ -814,6 +818,10 @@
     {
       "path": "qa/rc_review/recovery_oracle.py",
       "sha256": "b129aced2fa628ca2587a1b9400c3fdddc4758898fd6af4c8ab201a7df72b0e9"
+    },
+    {
+      "path": "qa/rc_review/resource_inventory_acceptance.py",
+      "sha256": "ed2beb1f9178b8b0121847aa9afee0937b4305481a7689b08dddb8804bcca54e"
     },
     {
       "path": "qa/rc_review/saved_task_selection_acceptance.py",
@@ -1580,6 +1588,10 @@
       "sha256": "e028dc0d41a8869dc8db02a7c301a88c550e81920bc0512b0fbd954cd0c4725a"
     },
     {
+      "path": "tests/test_resource_inventory.py",
+      "sha256": "42d93db88030e387b5573ec08c4bd02f566b17ca0c2bb0514ce8bcf7cf6d5d8c"
+    },
+    {
       "path": "tests/test_retask.py",
       "sha256": "d0cec226cecfb75e8b8b1fd345780e946b39acbf440458aa0ae1127d08101a36"
     },
@@ -2049,7 +2061,7 @@
     },
     {
       "path": "workledger/public_cli.py",
-      "sha256": "9f8bc546d17f3fb586a542cc4b293dedf321a0e98c4e55ea5f10fa8f5ccd69d4"
+      "sha256": "1de6f3de9db1bb2b2229f9c8ac22c40880a7199fc0e09a3995c8eda3ee2af225"
     },
     {
       "path": "workledger/public_live.py",
@@ -2061,7 +2073,7 @@
     },
     {
       "path": "workledger/quickstart.py",
-      "sha256": "cd29761de92f89217d4776f37ff62d4579e3a26fecda57e6d5b756a3cf31db2f"
+      "sha256": "31f3776deb3a76d5dda4d4978e4dd9738a25120123f1bdc0259c3aa64ab75387"
     },
     {
       "path": "workledger/recovery.py",
@@ -2070,6 +2082,10 @@
     {
       "path": "workledger/recovery_cli.py",
       "sha256": "641b49dd24c2563d1de054bce4b526445d0cbd1080005709bbf319d6c51ae9cf"
+    },
+    {
+      "path": "workledger/resource_inventory.py",
+      "sha256": "9846b98a6add11cc65ab3abc0b20c2c7fe1895511aee97b7d7b0651e5ac031f1"
     },
     {
       "path": "workledger/retask.py",

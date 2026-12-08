@@ -14,6 +14,11 @@ workflow secrets are included. GitHub Actions are disabled; no workflows ship he
 - Native receiving clients and optional provider calls require separate setup
   and consent. A new Claude web account is not a Claude Code CLI workspace.
 
+- Explicit resource inventory/preservation from supplied exports and local copies,
+  including binary documents and historical snapshots, with missing/link-only/
+  ambiguous reporting. A separate plaintext kit; no accounts or URLs accessed.
+  [Scope and limits](RESOURCE_INVENTORY.md).
+
 ## Acceptance status
 
 Anonymous clone and clean online/no-cache source installation pass on macOS
@@ -36,7 +41,8 @@ change the runtime/installer accepted at d09790d.
 ## Immediate recovery priority
 
 For employees with different data availability, use the
-[Claude account guide](CLAUDE_ACCOUNT_RECOVERY.md). Recovery of inaccessible data,
-artifact catalogs/contents, project knowledge/uploads/settings and native import
-into another web account remain incomplete. Preserve originals and show omissions;
+[Claude account guide](CLAUDE_ACCOUNT_RECOVERY.md). Inventory/preservation of supplied resource bytes is now available separately.
+Recovery of inaccessible data, complete artifact version state/runtime, project
+knowledge/uploads/settings recreation and native import into another web account
+remain incomplete. Preserve originals and show omissions;
 file delivery alone must not be called full account restoration.

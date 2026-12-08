@@ -11,7 +11,7 @@ them in public issues, logs or test fixtures.
 | --- | --- | --- |
 | Downloaded supported Claude JSON/ZIP export | `owl` → Enter → `export` | Supported chat text, project names/descriptions and relationships in a local reference folder; encrypted collection and loss report |
 | Local project files or Claude Code history | `owl` → Enter → `auto` or `project` | Supported files/static assets and scoped visible local history; working copy, encrypted backup, report and saved task |
-| Only downloaded artifacts/files | Put copies in a local project folder, select `project` | Supported file types can be packaged; unsupported types are excluded/reported. Preserve all originals separately |
+| Export resource declarations and/or downloaded artifacts/files | `owl` → `r` (resources), or `owl resources preview/save/verify` | Inventory available bytes, historical snapshots, missing/link-only/ambiguous references; save supplied regular files, including PDF/Office, separately from conversation transfer |
 | No export or local copies | Obtain data through the official account/organization route first | OWL cannot manufacture missing content or remove an access restriction |
 
 No API key or model call is needed for these transfers. Starting another model
@@ -50,18 +50,31 @@ recreate permitted project resources. OWL does not create the original chat list
 native project IDs, permissions or artifact runtime there. Claude **Code**, the
 CLI recipient in OWL, is distinct from a Claude web account.
 
+## Preserve resources and see what is missing
+
+The separate [resource inventory](RESOURCE_INVENTORY.md) reads common file/artifact
+declarations in supplied exports and local copies. It preserves available bytes,
+inline historical content and extracted text with their source/origin, and reports
+missing resources, remote-only links, ambiguous/name-only candidates and blocked
+files. Name-only candidates and historical snapshots do not prove that an
+original/latest file was recovered. Unlisted resources remain unknown.
+
+The resource kit is plaintext and separate from the encrypted conversation
+collection. Keep both and the complete original export privately. The wizard
+requires explicit review/consent; it does not download links or inspect accounts.
+
 ## What still needs work
 
 The current export adapter retains supported visible conversation text and
-basic project metadata only. It does not import artifact catalogs/contents,
-project knowledge, uploads, custom skills or web-account settings. A local source
-folder can carry supported text/code/images/fonts already saved separately;
-PDF, Office and other unlisted formats are not silently treated as transferred.
-Review the exclusions and retain the complete originals.
+basic project metadata only. Resource inventory is an additional local path;
+it does not recreate web project knowledge, original uploads, custom skills,
+settings, permissions, artifact version history/runtime or inaccessible content.
+Its generic field readers are not acceptance of every organization export layout.
+The ordinary project/archive route still has its own file-type limits; preserving
+a resource kit does not extend that archive format or a recipient's capabilities.
 
-The next product priority is an inventory of available versus missing resources,
-safe preservation of supplied artifact files and readable per-project handoffs,
-with independent checks. Complete blocked-account recovery and native new-account
+Readable per-project resource handoffs and broader genuine export-schema
+acceptance remain open. Complete blocked-account recovery and native new-account
 restoration are **not accepted**. No real corporate data or blocked account was
 accessed during the public-source tests; export tests use a synthetic schema fixture.
 
