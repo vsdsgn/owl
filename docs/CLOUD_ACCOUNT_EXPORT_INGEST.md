@@ -2,6 +2,11 @@
 
 **Status: offline local export importer, NOT native cloud-account restore.** Paperclip is not required or accessed. No network calls, provider logins, OAuth or model inference.
 
+For one supported downloaded Claude export, the short free wizard now accepts
+`export` at its source prompt, without registering an account/export first.
+It produces local reference contexts, not a native cloud account or runnable
+saved CLI task. See [blocked/mixed Claude account situations](CLAUDE_ACCOUNT_RECOVERY.md).
+
 ## Export data using official UI
 
 - **ChatGPT**: Settings → Data controls → Export data (eligible consumer accounts). Download official ZIP containing `conversations.json`. Official documentation: https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data . Business/Enterprise self-service export can be unavailable.

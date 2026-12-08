@@ -16,12 +16,22 @@ workflow secrets are included. GitHub Actions are disabled; no workflows ship he
 
 ## Acceptance status
 
-Anonymous source installation and real terminal wizard acceptance are being run
-against this delivery and will be recorded in `PUBLIC_ACCEPTANCE.md`. No new
-live-model task or blocked corporate-account test is claimed. Prior engineering
-checks are historical evidence for their exact sources, not a universal native
-session guarantee. Independent human usability and broader current-platform/client
-coverage remain open. This is not a tagged stable release.
+Anonymous clone and clean online/no-cache source installation pass on macOS
+arm64 / CPython 3.11.16. Three actual installed PTY flows pass without keys/models:
+auto → Claude saved task, auto → Gemini saved task and a direct Claude-export
+reference transfer. Both project runs preserve two genuine retained OpenCode
+messages; the cloud case is a synthetic schema fixture, not corporate acceptance.
+Independent crypto/archive/history checks and OS denial probes pass. All 114
+installed Python modules match tested public source d09790d.
+
+**1048 public-checkout tests OK, 23 skipped; 11 gates PASS.** See
+[acceptance and limitations](PUBLIC_ACCEPTANCE.md) and
+[sanitized evidence](../tests/evidence/public-delivery-20261208.json). The initial
+two CI-profile test errors were fixed by asserting workflow omission; no tests
+were newly skipped. No models or hosted CI ran, and Actions remain disabled.
+Independent human usability and broader current-platform/client coverage remain
+open. This is not a tagged stable release. Later documentation commits do not
+change the runtime/installer accepted at d09790d.
 
 ## Immediate recovery priority
 

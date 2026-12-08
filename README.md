@@ -64,3 +64,8 @@ python3 -m venv .venv
 GitHub Actions are disabled and workflows are omitted from this source delivery.
 No customer data or model invocation is needed for the default tests. Historical
 engineering notes remain artifact-scoped; see public readiness for this delivery.
+
+Verified on macOS arm64 / Python 3.11.16: anonymous clean install and three
+installed terminal flows, 1048 tests (23 skipped), 11 gates. Details and scope:
+[public acceptance](docs/PUBLIC_ACCEPTANCE.md). No real corporate account or
+receiving-model call was used for this delivery.

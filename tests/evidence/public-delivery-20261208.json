@@ -1,0 +1,130 @@
+{
+  "schema": "owl-public-delivery-acceptance-1",
+  "date": "2026-12-08",
+  "status": "PASS_PUBLIC_ANONYMOUS_INSTALL_FREE_WIZARD",
+  "public_repository": "https://github.com/vsdsgn/owl",
+  "tested_public_commit": "d09790d74510c5dd020b7ca661c6a8481f286582",
+  "original_repository_kept_private": true,
+  "private_history_uploaded": false,
+  "public_actions_disabled": true,
+  "public_workflows_included": false,
+  "anonymous_clone": {
+    "empty_home": true,
+    "git_system_global_config_disabled": true,
+    "authentication_prompt_disabled": true,
+    "credentials_inherited": false
+  },
+  "anonymous_privacy_verification": {
+    "status": "PASS_ANONYMOUS_PUBLIC_DELIVERY_PRIVACY",
+    "public_repository_http": 200,
+    "public_is_fork": false,
+    "private_original_anonymous_http": 404,
+    "original_private_commit_on_public_repo_http": 422,
+    "public_history_commits_at_delivery": 2,
+    "only_noreply_authorship": true,
+    "public_actions_runs": 0,
+    "authorization_header_sent": false,
+    "github_credentials_inherited": false
+  },
+  "installed_terminal_acceptance": {
+    "status": "PASS_CLEAN_SOURCE_INSTALL_FREE_TRANSFER_AND_CLAUDE_EXPORT",
+    "source_commit": "d09790d74510c5dd020b7ca661c6a8481f286582",
+    "python": "3.11.16",
+    "machine": "arm64",
+    "source_provenance": "anonymous-github",
+    "platform": "darwin",
+    "installer_sha256": "9d1312c32e127fe19404e28c9bc5e2ed01374e08275a14fba53bccf022ea4098",
+    "matching_python_modules": 114,
+    "default_install_location": true,
+    "actual_installer_start_pty": true,
+    "second_pty_os_sandbox": {
+      "network": true,
+      "external_exec": true
+    },
+    "genuine_preserved_history_messages": 2,
+    "completed_project_transfers": 2,
+    "claude_export_fixture": "synthetic schema-shaped ZIP; not a real corporate account",
+    "cloud_context_transfers": 1,
+    "cloud_independent_aes_zip_history_check": true,
+    "saved_tasks": 2,
+    "independent_oracles": [
+      {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 1,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 1,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      },
+      {
+        "status": "PASS",
+        "projects": 1,
+        "recipient_copies": 1,
+        "visible_messages": 2,
+        "exact_visible_history_in_recipients_and_continuation": true,
+        "appended_history_instruction_prefixes_preserved": 0,
+        "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+        "owl_modules_imported": false
+      }
+    ],
+    "source_and_relocated_native_db_unchanged": true,
+    "fixture_sha256": "22f2b02753e9eea4cc4cafff8841e2477fb1da0c58facd2029cc598dc145551b",
+    "original_fixture_db_sha256": "e9ab07aaa1c9a8fd21107d519ec9160e25823a4788dd568d92b3d61f185e9d75",
+    "fixture_scope_rebound_only": true,
+    "credentials_inherited": false,
+    "dependency_installation": "online PyPI, no cache, empty HOME, isolated source build",
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "native_session_restored": false,
+    "independent_human_usability": "NOT_RUN",
+    "new_linux_acceptance": false
+  },
+  "installed_packages": {
+    "open-work-ledger-bootstrap": "0.2.0rc1",
+    "cryptography": "48.0.1",
+    "cffi": "2.1.1",
+    "pycparser": "3.12",
+    "pip": "24.0"
+  },
+  "regressions": {
+    "private_checkout_tests_ok": 1048,
+    "private_skipped": 23,
+    "public_checkout_tests_ok": 1048,
+    "public_skipped": 23,
+    "private_gates_pass": 11,
+    "public_gates_pass": 11,
+    "new_claude_export_flow_tests": 3,
+    "initial_public_errors": 2,
+    "initial_public_failure_reason": "CI-file existence checks incompatible with intentionally absent workflows",
+    "resolution": "public profile asserts absent workflows and matching manifest; legacy profile retains original checks; no extra tests skipped"
+  },
+  "source_scanning": {
+    "gitleaks_version": "8.30.1",
+    "initial_public_tree_findings": 0,
+    "known_personal_markers_absent": true,
+    "author_identity": "GitHub noreply only"
+  },
+  "private_evidence_sha256": {
+    "public-full-tests.log": "6946aba8e3f30e6f3f0db64a22ac6f113970904ecd073c0f4661caf3ef988934",
+    "public-full-tests-initial-ci-profile.log": "0582193af613d97ba8c2d643c6a45ee8b1d8ac85ec012ad3d87cb9197a6e2915",
+    "public-gates.log": "f1aacd64981006fa815aedd77cd497eb748f7c28ca77eb6bf11e57ffcc5e496c",
+    "private-full-tests.log": "04fb5c92b4029cf7ef5b6d46e5c59bbd5d869382a60e2842e0f426d4d335fb62",
+    "private-gates.log": "8b6ef8650ba165c6547d26599d25ec026087f2c53a9c70ef369c269158c6a041",
+    "anonymous-run-final/result.json": "80f93f63abccac757a85ca0a86b0b3b162fc7adbca91ec57fe2dae23cfa1be4e",
+    "anonymous-run-final/install-start-pty.log": "048ba34532cdc5c7d5e62cbefff0a4be97803b445e2d02179f16491b00183062",
+    "anonymous-run-final/sandbox-free-pty.log": "c7ccfdc111ea303372ef132cff2d6c4b10546f6a7c15539177096eea5e3cb133",
+    "anonymous-run-final/sandbox-claude-export-pty.log": "e03ee37ee2fc711508efd661b9117f183f33887ec626cd8d0d671a5b89190bb8",
+    "anonymous-privacy-proof.json": "f297310bae977c066fa1394bc9c0bd49d4295be756495122db1ef4754d462774",
+    "gitleaks-public-tree.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "resourcectl_used": true,
+  "model_calls": 0,
+  "hosted_ci_started": false,
+  "new_corporate_export_acceptance": false,
+  "native_web_account_restoration": false,
+  "new_linux_or_windows_acceptance": false,
+  "independent_human_usability": "NOT_RUN",
+  "tagged_release_or_original_main_promotion": false
+}

@@ -45,11 +45,15 @@ Linux distributions may need their Python venv package installed first.
 4. Review sources and known losses, approve the transfer and choose a local
    backup passphrase. This is an encryption passphrase, not an API key. Keep it
    to restore the backup later.
-5. Enter an optional task for later, or press Enter to use the default. For a
-   batch, select which transferred project should get a saved task now.
+5. For local projects, enter an optional task for later, or press Enter to use
+   the default. For a batch, select which project should get a saved task now.
+   Export-only transfer finishes with reference contexts rather than a runnable
+   native task.
 
-OWL ends after verification. It displays the separate working copy, saved task
-and `MIGRATION_REPORT.txt`, including recorded losses. This flow has no model,
+OWL ends after verification. For local projects it displays the separate working
+copy and saved task. For Claude exports it displays recipient reference folders
+and keeps an encrypted collection. Both write `MIGRATION_REPORT.txt`, including
+recorded losses. This flow has no model,
 API-key or sign-in prompt, even if credentials/clients exist on the computer.
 The original project and source history remain in place. Copies/backups use
 private directories under the OWL configuration's `transfers` folder; prepared

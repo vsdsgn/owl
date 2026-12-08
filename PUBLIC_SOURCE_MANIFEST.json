@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "611737c70165b5f2db833ebe575ee8e4b7d08a5311ed33cf65924831e7cf2001"
+      "sha256": "6f30771137a731236e3f5e1dcb77b354f7d46e58af367a9b09f087f58500f40a"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -109,7 +109,7 @@
     },
     {
       "path": "docs/CLOUD_ACCOUNT_EXPORT_INGEST.md",
-      "sha256": "5c11510050a03ed6a705313871483318fe12ca36d748e4239dad292aa41a4b19"
+      "sha256": "1a3ec3166e83aefe112d0281381403a7358ce37a91ecedc73d74a4eda611b5e6"
     },
     {
       "path": "docs/CODEX_AGENT_LOOPBACK.md",
@@ -145,7 +145,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "e26bc114bf4dafdc493eb374cc14fcc9e75e762295645a42a1738bf0ad1cba6a"
+      "sha256": "452e415e527a384e1e53e422399a50ae4536cb378f785cf0c96f654b9e59c7e3"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -356,8 +356,12 @@
       "sha256": "9290da0ad21aa6c527151e93a00a519fd9dc02dbac7674609af551f1df84da9f"
     },
     {
+      "path": "docs/PUBLIC_ACCEPTANCE.md",
+      "sha256": "b31f6ba7d3e5fc546a3ed20bd2545de602e7bba986a3dbd20ee4b50252c91229"
+    },
+    {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "c04a901d979b7d23850a3f5ab4100392235f390ca7c41a65f1acfb2b65dbe024"
+      "sha256": "72d4962eac154411284a9ee3c38e67eb72cea89de050ca3324a4a9b5244dbb4b"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -994,6 +998,10 @@
     {
       "path": "tests/evidence/project-discovery-20261117.json",
       "sha256": "4be8727a0c67e439028a4206592acb458ea4a9bd0d097fdcc095cc86b0e63288"
+    },
+    {
+      "path": "tests/evidence/public-delivery-20261208.json",
+      "sha256": "d37d13c1d4d2829b12c2aa2af49e0d4fa960e14bb730eade8cc9775c7a62a02c"
     },
     {
       "path": "tests/evidence/rc-pr-stack-20261116.json",
