@@ -29,9 +29,17 @@ and [artifact export guide](https://support.claude.com/en/articles/17153992-what
   the installed `resources verify` accepted the kit.
 - The runtime sandbox refused network access, external execution and a read
   outside the test scope. Credentials were excluded from the environment.
+- A separate single-file run from anonymous public source `6e2a969` copied
+  synthetic HTML byte for byte. With only the HTML selected, the report showed
+  two missing references, including the SVG next to the source file. Original
+  bytes and file metadata stayed unchanged. The sandbox also denied source
+  writes during this run.
 
 Installed Claude Desktop was identified by application metadata. Its profile
 contained multiple Cowork namespaces. No user profile contents were inspected.
+Download provenance metadata identified files attributed to the Claude app, but
+provided no account attribution. No candidate file contents were opened during
+discovery.
 The wizard rejects both the Claude Desktop application profile and directories
 that contain it before opening resource files. Acceptance with a real,
 explicitly identified personal saved artifact is pending. Live artifact state,

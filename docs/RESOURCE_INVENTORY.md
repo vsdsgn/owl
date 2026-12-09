@@ -19,6 +19,12 @@ cloud chat cache, live artifact state and native tasks are outside this workflow
 See the [Cowork desktop guide](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude)
 and [artifact export guide](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them#view-and-export).
 
+On a Mac, start with **Downloads** in Finder or the output folder you chose in
+Cowork. Sort by date and locate the saved file by the name you recognize. A
+download attributed to Claude can come from any account used in the app. On a
+shared Mac or a Mac with personal and work profiles, select an individual file
+whose account you know, or a dedicated folder with only the intended files.
+
 ## Standalone resource kit
 
 Resource recovery is local and free. Start `owl` and choose **r. Save
