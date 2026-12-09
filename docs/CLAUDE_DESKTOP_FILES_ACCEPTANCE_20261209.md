@@ -20,9 +20,10 @@ and [artifact export guide](https://support.claude.com/en/articles/17153992-what
 
 ### Personal saved file
 
-The owner selected one personal JSON artifact in Finder. The selected file's
-macOS download metadata points to a Claude domain. The owner confirmed the
-account scope, and the metadata does not identify the downloading client.
+The owner selected one personal JSON file in Finder. Follow-up identified it as
+a multipart export manifest. The selected file's macOS download metadata points
+to a Claude domain. The owner confirmed the account scope, and the metadata does
+not identify the downloading client.
 
 The installed wizard from anonymous public source `ccfb098` matched all 116
 installed Python modules to source. It previewed six unresolved references
@@ -31,6 +32,27 @@ before confirmation, then saved one byte-identical file in the private kit.
 unchanged. The sandbox denied network, outside reads, external execution and
 writes to the source. File names, paths, hashes, URLs and contents of the
 personal artifact are omitted from this record.
+
+### Follow-up on the six references
+
+The six entries declare ZIP names and HTTPS `export_url` links. The manifest
+contains none of the ZIP payloads. A metadata-only search of Downloads, Desktop
+and Documents to three directory levels found no matching regular files or
+common partial-download and duplicate names. A Spotlight name query also covered
+Projects and returned no matching regular files. The search opened no unmatched
+downloads or Claude profile data and fetched no links.
+
+The resource parser now recognizes `export_url` on file records. Clean
+engineering (`397c475`) and anonymous public (`f85c4c8`) installations
+reprocessed the same personal manifest in isolation. Both saved one
+byte-identical JSON file and reported six `link_only` entries before approval.
+Both kits passed integrity verification. No companion ZIP could be tested on
+personal data because none was found within the search scope. The synthetic
+regression saves a supplied ZIP and reports it as a filename-only candidate
+while an absent part stays `link_only`.
+
+All 35 focused tests and 11 release-gate tests passed. The full suite ran 1,102
+tests with 23 skips and no failures.
 
 ### Synthetic regression checks
 

@@ -155,5 +155,81 @@
     },
     "model_calls": 0,
     "hosted_ci_started": false
+  },
+  "personal_export_manifest_followup": {
+    "input_kind": "owner_selected_claude_multipart_export_manifest",
+    "contains_zip_payloads": false,
+    "declared_zip_parts": 6,
+    "manifest_entries_with_export_url": 6,
+    "local_metadata_search": {
+      "bounded_directory_search": [
+        "Downloads",
+        "Desktop",
+        "Documents"
+      ],
+      "maximum_directory_depth": 3,
+      "spotlight_name_search": [
+        "Downloads",
+        "Desktop",
+        "Documents",
+        "Projects"
+      ],
+      "exact_partial_or_duplicate_matches": 0,
+      "opened_unmatched_files": false
+    },
+    "personal_companion_zips_transferred": 0,
+    "export_urls_fetched": false,
+    "runtime_checks": {
+      "engineering": {
+        "status": "PASS_INSTALLED_SELECTED_SAVED_FILE",
+        "source_commit": "397c4750cb45c75569f6f883f589d565d56cf59c",
+        "matching_python_modules": 116,
+        "exact_files": 1,
+        "report_before_confirmation": true,
+        "reference_status_counts": {
+          "link_only": 6
+        },
+        "original_bytes_and_file_metadata_unchanged": true,
+        "verifier_exit": 0,
+        "sandbox_denials": {
+          "network": true,
+          "external_exec": true,
+          "outside_read": true,
+          "source_write": true
+        },
+        "model_calls": 0,
+        "hosted_ci_started": false,
+        "original_matches_previous_verified_copy": true,
+        "link_only_reported_before_confirmation": true
+      },
+      "public": {
+        "status": "PASS_INSTALLED_SELECTED_SAVED_FILE",
+        "source_commit": "f85c4c84a6b920807a54b97a56a6a08a5b12417b",
+        "matching_python_modules": 116,
+        "exact_files": 1,
+        "report_before_confirmation": true,
+        "reference_status_counts": {
+          "link_only": 6
+        },
+        "original_bytes_and_file_metadata_unchanged": true,
+        "verifier_exit": 0,
+        "sandbox_denials": {
+          "network": true,
+          "external_exec": true,
+          "outside_read": true,
+          "source_write": true
+        },
+        "model_calls": 0,
+        "hosted_ci_started": false,
+        "original_matches_previous_verified_copy": true,
+        "link_only_reported_before_confirmation": true
+      }
+    },
+    "tests": {
+      "focused_passed": 35,
+      "full_total": 1102,
+      "full_skipped": 23,
+      "release_gates_passed": 11
+    }
   }
 }

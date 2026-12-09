@@ -2,9 +2,9 @@
 
 The `desktop-files` wizard path saves files already written by Claude Desktop
 or Cowork into a verified private kit. A clean installed run on Mac copied an
-owner-selected personal JSON downloaded from Claude byte for byte and disclosed
-six unresolved references. Synthetic folder and standalone-file checks also
-passed. See [Desktop files acceptance](CLAUDE_DESKTOP_FILES_ACCEPTANCE_20261209.md).
+owner-selected multipart export manifest byte for byte. The corrected report
+shows six ZIP download links. No matching local ZIPs were found in the search
+scope. See [Desktop files acceptance](CLAUDE_DESKTOP_FILES_ACCEPTANCE_20261209.md).
 
 The `claude-log` wizard path passed a local recovery run on a previously recorded
 personal Claude Code session and restored project base. Three messages and 374
