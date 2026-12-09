@@ -1,5 +1,11 @@
 # Public OWL source preview
 
+The `desktop-files` wizard path saves files already written by Claude Desktop
+or Cowork into a verified private kit. Clean installed runs on Mac passed on
+synthetic local files, including an asset link and a missing dependency.
+Acceptance with a personal saved artifact remains pending. See
+[Desktop files acceptance](CLAUDE_DESKTOP_FILES_ACCEPTANCE_20261209.md).
+
 The `claude-log` wizard path passed a local recovery run on a previously recorded
 personal Claude Code session and restored project base. Three messages and 374
 project files were independently checked. No cloud ZIP or model call was needed.
