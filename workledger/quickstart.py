@@ -519,6 +519,9 @@ def _recipient_lines(destination, targets, local_summary, outcomes):
         if 'cloud' in outcomes:
             lines.append('  ' + recipient + ' cloud-history context: ' +
                          str(destination / 'cloud/recipients' / recipient))
+            if 'resource_kit' in outcomes['cloud']:
+                lines.append('    Project/history/resource index: '+str(destination/'cloud/recipients'/recipient/'OWL_RESOURCE_INDEX.md'))
+                lines.append('    Saved files and losses: '+str(destination/'cloud/recipients'/recipient/'OWL_RESOURCES/RESOURCE_REPORT.txt'))
         if 'local_projects' in outcomes:
             for project in local_summary['projects']:
                 lines.append('  ' + recipient + ' project ' + project['name'] + ': ' +
@@ -591,6 +594,7 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     root = None
     project_paths = None
     source_agent = None
+    resource_copies = []
     if exported in chosen:
         if len(chosen) != 1:
             raise ValueError('choose a Claude export or local project sources in the short workflow')
@@ -598,6 +602,9 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
         if not entry:
             raise ValueError('local Claude export file required')
         cloud = [('claude', Path(entry).expanduser().absolute())]
+        extra = read('Additional downloaded resources folder/file (Enter=none): ').strip()
+        if extra:
+            resource_copies.append(Path(extra).expanduser().absolute())
     if single in chosen:
         if automatic in chosen or 'local project directory' in chosen:
             raise ValueError('choose one exact project, a parent folder or automatic discovery')
@@ -651,7 +658,12 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     print("\nDestination support: local agent context folders only.", file=out)
     print("ChatGPT/Claude/Gemini web account imports are NOT available here.", file=out)
     targets = _select_targets(read, out, single=offline_only)
-    cloud_check = cloud_preview(cloud) if cloud else None
+    resource_plan = None
+    cloud_check = None
+    if cloud:
+        from .resource_handoff import preview as preview_resources
+        resource_plan = preview_resources(cloud,resource_copies)
+        cloud_check = resource_plan['cloud']
     from .setup_diagnostics import check_setup
     setup = check_setup(targets)
     if setup['common_issues']:
@@ -680,13 +692,23 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
                 print('    ' + project['name'] + ': ' + project['source_path'], file=out)
     loss_lines = _loss_lines(local_summary, cloud_check,
                              claude_export=any(provider == 'claude' for provider, _ in cloud))
+    if resource_plan is not None:
+        from .resource_inventory import report as resource_report
+        detail=(resource_report(resource_plan['resources']['inventory'])+'\n'+resource_plan['scope_report']).splitlines()
+        loss_lines.extend(['', 'Available resource copies and known omissions:', *detail,
+                           'Resource copies are private PLAINTEXT, separate from the encrypted conversation backup.',
+                           'Resource files and project/chat associations will be included in each listed recipient folder.'])
     print('\n' + '\n'.join(loss_lines), file=out)
     print("  Recipients: " + ", ".join(targets), file=out)
     print("  This creates verified local copies; no accounts, tasks or running agents "
           "will be recreated.", file=out)
 
-    roots = project_paths if project_paths is not None else [root] if root is not None else []
+    roots = list(project_paths) if project_paths is not None else [root] if root is not None else []
     config = config_dir(base).resolve()
+    if resource_plan is not None:
+        from .resource_inventory import _path
+        _path(config_dir(base),exists=False)
+        roots += [Path(s['path']) for s in resource_plan['resources']['inventory']['sources'] if s['is_directory']]
     if any(config == source.resolve() or config.is_relative_to(source.resolve()) for source in roots):
         raise ValueError("output root must be outside selected source directory")
     _confirm(read, "Transfer ALL supported private source data to ALL listed recipients?",
@@ -702,9 +724,13 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
             cloud_dir.mkdir(mode=0o700)
             sealed = cloud_dir / "all.owlcloudsealed"
             collect(cloud, sealed, password, acknowledge_private_history=True)
+            kit = cloud_dir/'resource-kit'
+            from .resource_inventory import save as save_resources
+            saved_resources=save_resources(cloud,kit,copies=resource_copies,approve_private_resources=True,
+                                           review_sha256=resource_plan['resources']['review_sha256'])
             prepared = cloud_dir / "recipients"
             prepare_local(sealed, targets, prepared, password,
-                          acknowledge_multi_recipient_disclosure=True)
+                          acknowledge_multi_recipient_disclosure=True,resource_kit=kit)
             checked = verify_prepared(sealed, prepared, password)
             outcomes["cloud"] = {
                 "status": checked["status"],
@@ -712,6 +738,10 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
                 "conversations": cloud_check["conversations"],
                 "local_contexts": checked["local_workspaces"],
                 "output": str(prepared),
+                "resource_kit":str(kit),
+                "resource_counts":resource_plan['resources']['inventory']['counts'],
+                "resource_unique_files":saved_resources['saved_unique_files'],
+                "unassigned_files":len(resource_plan['index']['unassigned_file_ids']),
             }
         if local_summary is not None:
             prepared = destination / "projects"
@@ -736,6 +766,11 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
         print("Recipient folders:", file=out)
         recipient_lines = _recipient_lines(destination, targets, local_summary, outcomes)
         print('\n'.join(recipient_lines), file=out)
+        if cloud:
+            print('Each cloud recipient includes OWL_RESOURCE_INDEX.md, project-scoped history and OWL_RESOURCES.',file=out)
+            print('Verified unique resource files per recipient: '+str(outcomes['cloud']['resource_unique_files']),file=out)
+            loss_lines=[line.replace('[not saved]','[saved; see recipient OWL_RESOURCES/inventory.json]')
+                        if line.startswith('  available | ') else line for line in loss_lines]
         try:
             report = _write_migration_report(destination, total, loss_lines, recipient_lines)
         except OSError as exc:

@@ -6,9 +6,60 @@ optionally, separately downloaded files. Review the inventory before approving.
 OWL saves all available resources in that selection without per-file selection.
 It never signs into an account, fetches a URL, starts a model or replays a tool.
 
-Use this alongside the normal conversation/project transfer. A resource kit is
-a separate plaintext reference bundle, not an encrypted chat archive or a runnable
-saved task. Keep the original exports and any backups separately.
+The normal unified **export** transfer also inventories resources automatically.
+Its short wizard accepts an optional downloaded file/folder, previews resource
+and association losses, and copies all available resources to the selected
+recipient with the supported conversation history. One transfer confirmation
+covers the listed private data; the backup passphrase encrypts the conversation
+collection, **not the resource files**. Keep original exports and backups privately.
+
+Local project/auto transfer retains its existing file/archive limits; this change
+adds resource integration to the unified cloud-export path. Standalone resource
+kits remain a separate plaintext reference bundle, not a runnable saved task.
+
+## Projects, conversations and resources together
+
+Each resource-enabled cloud recipient has:
+
+- `OWL_CLOUD_CONTEXT.json`: all supported normalized history/project metadata.
+- `OWL_RESOURCE_INDEX.md` / `.json`: project/chat associations and unassigned items.
+- `projects/p-<digest>/OWL_PROJECT_CONTEXT.json`: a known project's metadata and
+  associated conversation history, with references to the shared resource index.
+- `OWL_RESOURCES/`: the verified kit, available file bytes and missing-data report.
+
+The agent instruction file points to the index. Project grouping is a reference
+view, **not an access boundary**: the recipient receives all selected history and
+resource files, including unassigned ones. A cloud-only transfer still does not
+prepare or launch a native saved task.
+
+Only explicit project/conversation identifiers establish scope. Nested conflicting
+IDs are reported as `conflicting_scope`; absent IDs stay `unassigned`, unknown IDs
+stay `unknown_scope`. No grouping by title or filename. A known conversation can
+retain its resource association when project metadata is missing, explicitly
+marked `linked_conversation_unknown_project`; no project is fabricated. Gemini's
+existing supported conversation-URL parser can supply an explicit conversation
+ID. This does not extend the Takeout text codec's supported schemas.
+
+File identity remains a separate question: known chat/project scope cannot
+promote a name-only candidate to an original file. Missing files keep their
+declared scope and unresolved status. Historical/derived snapshots are marked
+as such. Unknown or contradictory scope and unreferenced files remain visible.
+The source-export byte hashes must match those in the encrypted conversation
+collection; a resource kit from another export is refused before recipient output.
+
+For an existing verified kit and encrypted collection, the main CLI also supports:
+
+```sh
+owl cloud prepare-local /path/history.owlcloudsealed --to claude \
+  --destination /path/new-recipient-folders --resource-kit /path/private-kit \
+  --acknowledge-multi-recipient-disclosure
+owl cloud verify-local /path/history.owlcloudsealed \
+  --destination /path/new-recipient-folders
+```
+
+Both commands ask for the local backup passphrase. Verification re-derives the
+index/project contexts and checks resource bytes, membership, private permissions
+and agent instructions. Legacy history-only handoffs retain their old format.
 
 ## CLI
 

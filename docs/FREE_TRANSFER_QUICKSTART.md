@@ -21,6 +21,8 @@ script is piped into a shell. The local installer creates a venv at
 `~/.local/share/owl/venv`; packages/build dependencies may be downloaded. It does
 not modify shell profiles or replace an unrelated existing `owl` command.
 
+The public source preview is available from GitHub without an OWL account or
+API key. The original engineering repository/history remains private.
 
 Start again with `~/.local/share/owl/venv/bin/owl`. If `~/.local/bin` is on PATH
 and its command is not owned by another installation, `owl` also works.
@@ -39,6 +41,9 @@ Linux distributions may need their Python venv package installed first.
    depends on supported local client stores; it does not log into accounts.
    To use an already downloaded Claude account JSON/ZIP, enter `export` instead.
    All supported conversations/project metadata in that file are included.
+   Then optionally supply a downloaded resource file/folder. Available resources
+   and explicit project/chat links are previewed and copied together with history;
+   unknown/conflicting links remain in the report. Resources are plaintext.
 3. Choose one recipient. The client need not be installed or signed in to
    prepare its files. Supported visible project histories are included together;
    no individual chat selection is required.
@@ -79,13 +84,9 @@ Visible history is context for a new task. Native session identity, tool state,
 provider login, active automations and every source format are not restored.
 Zero recorded losses is not proof of universal lossless migration. See
 [supported discovery](PROJECT_DISCOVERY.md), [losses](INITIAL_CONTINUATION_LOSSES.md)
-and [public readiness](PUBLIC_READINESS.md). Current public-source verification
-is recorded in the public repository; older engineering records refer to earlier
-snapshots and do not establish this snapshot's live-model/platform coverage.
+and [resource inventory](RESOURCE_INVENTORY.md). Earlier engineering acceptance
+records remain scoped to their own snapshots and do not establish current
+live-model, native-platform or independent-human acceptance.
 
-## Available resource files
-
-For export artifact/file references and downloaded resources, use **r** on the
-first screen. This separate plaintext kit includes a missing-data report and
-byte-preserved files; it does not recreate native accounts or saved tasks.
-See [resource inventory](RESOURCE_INVENTORY.md).
+For standalone resource preservation, use **r** on the first screen. Integrated
+cloud-export transfer and standalone kits have the same explicit resource limits.

@@ -9,7 +9,7 @@ them in public issues, logs or test fixtures.
 
 | Available data | Free OWL path | Current result |
 | --- | --- | --- |
-| Downloaded supported Claude JSON/ZIP export | `owl` → Enter → `export` | Supported chat text, project names/descriptions and relationships in a local reference folder; encrypted collection and loss report |
+| Downloaded supported Claude JSON/ZIP export | `owl` → Enter → `export` | Supported history/project metadata, supplied resource copies and explicit project/chat index; encrypted conversation collection and loss report (resources are plaintext) |
 | Local project files or Claude Code history | `owl` → Enter → `auto` or `project` | Supported files/static assets and scoped visible local history; working copy, encrypted backup, report and saved task |
 | Export resource declarations and/or downloaded artifacts/files | `owl` → `r` (resources), or `owl resources preview/save/verify` | Inventory available bytes, historical snapshots, missing/link-only/ambiguous references; save supplied regular files, including PDF/Office, separately from conversation transfer |
 | No export or local copies | Obtain data through the official account/organization route first | OWL cannot manufacture missing content or remove an access restriction |
@@ -59,6 +59,11 @@ missing resources, remote-only links, ambiguous/name-only candidates and blocked
 files. Name-only candidates and historical snapshots do not prove that an
 original/latest file was recovered. Unlisted resources remain unknown.
 
+The unified export wizard can include this resource kit with history and a
+project/chat index in each recipient folder. Optional downloaded copies are
+reviewed in the same batch. Unknown/conflicting scope remains visible; project
+names alone do not establish links. Standalone `r` remains available.
+
 The resource kit is plaintext and separate from the encrypted conversation
 collection. Keep both and the complete original export privately. The wizard
 requires explicit review/consent; it does not download links or inspect accounts.
@@ -73,8 +78,8 @@ Its generic field readers are not acceptance of every organization export layout
 The ordinary project/archive route still has its own file-type limits; preserving
 a resource kit does not extend that archive format or a recipient's capabilities.
 
-Readable per-project resource handoffs and broader genuine export-schema
-acceptance remain open. Complete blocked-account recovery and native new-account
+Reference views for known projects are available; broader genuine export-schema
+acceptance and final artifact-state reconstruction remain open. Complete blocked-account recovery and native new-account
 restoration are **not accepted**. No real corporate data or blocked account was
 accessed during the public-source tests; export tests use a synthetic schema fixture.
 

@@ -99,7 +99,10 @@ def check(checkout, root, practice, wheelhouse, expected_commit, *,
     assert all(p.read_bytes()==(lib/'workledger'/p.name).read_bytes() for p in modules)
     # Permit only the base Python runtime under the same established Mac policy.
     policy=root/'sandbox.sb'
-    policy.write_text(profile(root,Path(sys._base_executable).resolve(),Path(sys.base_prefix).resolve()))
+    # Resource copies use anchored directory handles; literal parents grant no
+    # descendant file contents. Network and unrelated execution stay denied.
+    parents='(allow file-read* '+ ' '.join('(literal '+json.dumps(str(p))+')' for p in root.parents)+')\n'
+    policy.write_text(profile(root,Path(sys._base_executable).resolve(),Path(sys.base_prefix).resolve())+parents)
     sandbox=root/'sandbox-owl'
     sandbox.write_text('#!/bin/sh\nexec /usr/bin/sandbox-exec -f '+shlex.quote(str(policy))+
                        ' '+shlex.quote(str(python))+' -I -B -m workledger.public_cli "$@"\n')
@@ -130,7 +133,8 @@ print(json.dumps(result))'''
                                             'name':'Synthetic project','description':'Fixture only'}]))
         export_before=sha(exported)
         cloud_steps=[('Choose:',''),('Source (Enter=auto','export'),
-                     ('Claude export JSON/ZIP file',str(exported)),('Recipient number:','1'),
+                     ('Claude export JSON/ZIP file',str(exported)),
+                     ('Additional downloaded resources',''),('Recipient number:','1'),
                      ('Type YES:','YES'),('New local OWL backup passphrase',password),
                      ('Repeat local backup passphrase',password)]
         code,text=terminal(sandbox,env,root/'work',cloud_steps,timeout=120,

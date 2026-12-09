@@ -24,7 +24,9 @@ Press **Enter** in OWL, then choose a source:
 
 - **Enter / auto**: discover projects in supported local client stores.
 - **project**: provide an exact local project folder.
-- **export**: provide an already downloaded Claude account JSON/ZIP.
+- **export**: provide an already downloaded Claude account JSON/ZIP and optionally
+  a file/folder of separately downloaded resources. All available resources and
+  supported history transfer together, with explicit project/chat associations.
 
 Choose a recipient, review losses, approve the copy and choose a backup
 passphrase. The local-project path also prepares a saved task, with an optional
@@ -51,6 +53,12 @@ original file bytes, historical snapshots and missing/link-only/ambiguous
 references. It supports common JSON/JSONL/ZIP and local-file inputs, with
 `owl resources preview/save/verify` for several inputs together. No keys or
 model calls. [Resource inventory guide](docs/RESOURCE_INVENTORY.md).
+
+Export recipients also include `OWL_RESOURCE_INDEX.md`, project-scoped history
+under `projects/`, and `OWL_RESOURCES/`. Unknown/conflicting scope and name-only
+file candidates remain visible; project titles never establish a link. The main
+CLI supports `owl cloud prepare-local --resource-kit` and `verify-local`.
+Resource copies are plaintext, separate from encrypted conversation backup.
 
 ## Important limits
 

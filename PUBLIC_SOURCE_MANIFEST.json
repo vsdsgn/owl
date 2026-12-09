@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "061fb92386d2f6aa94968b7afc20194871c3453b2e796a4813ffebb1b7e28ec6"
+      "sha256": "1c80a9e0a1a264d5eb68576a6e2724ca98580c6ffa2c3f8fb0e348ef857756f7"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -77,7 +77,7 @@
     },
     {
       "path": "docs/CLAUDE_ACCOUNT_RECOVERY.md",
-      "sha256": "2dacee72101bdffea0e9cc50cd273cee32554d3514e553829ff3cd39553a1bba"
+      "sha256": "122f38e7858176a85cdf48f3dafdfd5b8584fe67b17addc86c047cde447f9ab1"
     },
     {
       "path": "docs/CLAUDE_EDIT_ATTEMPT_20261130.md",
@@ -145,7 +145,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "8dd7aa12341f9cee3d740c86c8558c1b1b058269d1dc24255751b56f0cbf4e43"
+      "sha256": "b9162d55257237d40d1a3007d06f9815db232d031c356ed43a3357c3e11908e1"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -413,7 +413,7 @@
     },
     {
       "path": "docs/RESOURCE_INVENTORY.md",
-      "sha256": "bac9a2b308fe023456f79d946c3f3a1181a8d5a2a24b947590616ee75634bacc"
+      "sha256": "6f7951b57661a0215b2232c29a6e9016b8a10d15a9a81f698378775149e678a7"
     },
     {
       "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
@@ -781,7 +781,7 @@
     },
     {
       "path": "qa/rc_review/free_transfer_acceptance.py",
-      "sha256": "769ba3905e6652426f6fdab35ba04dcdb6ba0a5c0c301a67d6be2b75672c9bcf"
+      "sha256": "ecd0213f6bff18e273e3eb95207f7583ac51730271209fe7aed227806d8cb2b7"
     },
     {
       "path": "qa/rc_review/initial_loss_acceptance.py",
@@ -818,6 +818,10 @@
     {
       "path": "qa/rc_review/owner_offline_walkthrough.py",
       "sha256": "873cb9a8cec10da15cfa647ca8035f97ad5a4eb921c259bd72d93634c4b0a108"
+    },
+    {
+      "path": "qa/rc_review/project_resource_acceptance.py",
+      "sha256": "819fcb105f4ca1065d9da223f771779e64ed776cb70c752a3102134e33aab983"
     },
     {
       "path": "qa/rc_review/recovery_oracle.py",
@@ -1269,7 +1273,7 @@
     },
     {
       "path": "tests/test_free_transfer.py",
-      "sha256": "8905b278050d2fdd4442c02731529264dc6e5e2bcd91628e4741080f825e464c"
+      "sha256": "db686b78eea0f7aa12c144615b09335867b5dd637a9be84d4a8cbb65921a905a"
     },
     {
       "path": "tests/test_handoff_cli.py",
@@ -1596,6 +1600,10 @@
       "sha256": "e028dc0d41a8869dc8db02a7c301a88c550e81920bc0512b0fbd954cd0c4725a"
     },
     {
+      "path": "tests/test_resource_handoff.py",
+      "sha256": "deebe2ccd494b0d47e67476837985f79bc40ceda9c84363bafc968941a69c1e8"
+    },
+    {
       "path": "tests/test_resource_inventory.py",
       "sha256": "42d93db88030e387b5573ec08c4bd02f566b17ca0c2bb0514ce8bcf7cf6d5d8c"
     },
@@ -1797,7 +1805,7 @@
     },
     {
       "path": "workledger/cloud_exports.py",
-      "sha256": "107b2ccc0f557f2dae2684244ecdb8c9cfeb29708e0b256447e6fa7f8e845e53"
+      "sha256": "c2f5feeb94ff551bd5a17148a27587b58e12b9f6a42460874782d8b8a4eeab6e"
     },
     {
       "path": "workledger/cloud_review.py",
@@ -2081,7 +2089,7 @@
     },
     {
       "path": "workledger/quickstart.py",
-      "sha256": "31f3776deb3a76d5dda4d4978e4dd9738a25120123f1bdc0259c3aa64ab75387"
+      "sha256": "15a980abc7624ac70176b81ab18eb092b126652a9df32ea2f5b9252c3b953a89"
     },
     {
       "path": "workledger/recovery.py",
@@ -2092,8 +2100,12 @@
       "sha256": "641b49dd24c2563d1de054bce4b526445d0cbd1080005709bbf319d6c51ae9cf"
     },
     {
+      "path": "workledger/resource_handoff.py",
+      "sha256": "853588187ef065acef67adbcdd2b97eea7346071e0f7c2d90bd66decb6b93ca0"
+    },
+    {
       "path": "workledger/resource_inventory.py",
-      "sha256": "9846b98a6add11cc65ab3abc0b20c2c7fe1895511aee97b7d7b0651e5ac031f1"
+      "sha256": "b57bf2fb1088f8134c6d57bca289b9890f410e84fd8faf6018955b209e611fbf"
     },
     {
       "path": "workledger/retask.py",

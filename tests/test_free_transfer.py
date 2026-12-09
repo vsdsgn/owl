@@ -135,7 +135,7 @@ class FreeClaudeExportTests(unittest.TestCase):
 
     def test_direct_export_in_short_wizard_preserves_supported_data_and_discloses_limits(self):
         from workledger.cloud_exports import verify_prepared
-        out=io.StringIO();answers=iter(['','export',str(self.export),'1','YES']);prompts=[]
+        out=io.StringIO();answers=iter(['','export',str(self.export),'','1','YES']);prompts=[]
         def read(prompt):
             prompts.append(prompt)
             if 'Type YES:' in prompt:

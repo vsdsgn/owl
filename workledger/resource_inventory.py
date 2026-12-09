@@ -80,6 +80,25 @@ def _key(value):
     return re.sub(r'[_-]', '', value).lower()
 
 
+def _scope(fields, group, inherited):
+    """Explicit identifiers only; conflicting nested declarations stay visible."""
+    result={k:list(v) for k,v in (inherited or {}).items()}
+    for category,keys in (('project_ids',('projectid','projectuuid')),
+                          ('conversation_ids',('conversationid','conversationuuid','chatid','chatuuid'))):
+        values=[fields[k] for k in keys if isinstance(fields.get(k),str)]
+        identity_record=(category=='conversation_ids' and any(k in fields for k in ('mapping','chatmessages')) or
+                         category=='project_ids' and group=='projects')
+        if identity_record and not values:
+            identity=next((fields[k] for k in ('uuid','id') if isinstance(fields.get(k),str)),None)
+            if identity:values=[identity]
+        for value in values:
+            if 0<len(value)<=180:
+                target=result.setdefault(category,[])
+                if value not in target:target.append(value)
+        if len(result.get(category,[]))>12:raise ValueError('too many conflicting resource scope identifiers')
+    return result
+
+
 def _blocked(name):
     parts = name.replace('\\', '/').split('/')
     return any(p.lower() in DENIED_DIRS or p.lower() in DENIED_NAMES or
@@ -203,7 +222,7 @@ class _Collector:
         self.files.append(row)
         return row
 
-    def ref(self, source, pointer, *, name=None, identity=None, location=None, sha=None, kind='declared_resource'):
+    def ref(self, source, pointer, *, name=None, identity=None, location=None, sha=None, kind='declared_resource', scope=None):
         def small(v): return v if isinstance(v,str) and 0 < len(v) <= 2000 else None
         name,identity,location=small(name),small(identity),small(location)
         if not any((name,identity,location)): return
@@ -230,6 +249,7 @@ class _Collector:
                           'location_redacted':bool(raw_location and raw_location!=safe_location),
                           'expected_sha256':sha.lower() if isinstance(sha,str) and re.fullmatch('[0-9a-fA-F]{64}',sha) else None,
                           'invalid_expected_hash':sha is not None and not (isinstance(sha,str) and re.fullmatch('[0-9a-fA-F]{64}',sha))})
+        if scope:self.refs[-1]['scope']=scope
 
     def metadata(self, source, name, raw):
         """Read common explicit fields; never interpret free text as shell/actions."""
@@ -252,7 +272,7 @@ class _Collector:
         for obj in objects:
             if isinstance(obj,dict) and any(k in obj for k in ('messages','chat_messages','mapping','history')): known=True
             group=Path(name).name.lower().removesuffix('.json')
-            self.visit(source,obj,name,group if group in GROUPS else '',0)
+            self.visit(source,obj,name,group if group in GROUPS or group=='projects' else '',0)
         if known and len(self.refs)==references_before:
             self.warnings.append({'source':source['id'],'name':name,'kind':'no_recognized_resource_declarations'})
         return known
@@ -275,19 +295,26 @@ class _Collector:
             for match in re.finditer(r'(?:sandbox:/mnt/data/|file-service://)[^\s<>"\]\)]+',text):
                 add(match.group(),'text_resource_uri')
 
-    def visit(self, source, obj, pointer, group, depth):
+    def visit(self, source, obj, pointer, group, depth, scope=None):
         self.nodes+=1
         if self.nodes>MAX_NODES or depth>40: raise ValueError('resource metadata nesting/node limit exceeded')
         if isinstance(obj,list):
-            for i,v in enumerate(obj): self.visit(source,v,pointer+'/'+str(i),group,depth+1)
+            for i,v in enumerate(obj): self.visit(source,v,pointer+'/'+str(i),group,depth+1,scope)
         elif isinstance(obj,dict):
             fields={_key(k):v for k,v in obj.items() if isinstance(k,str)}
+            scope=_scope(fields,group,scope)
+            if source['provider']=='gemini':
+                # Reuse the existing explicit Takeout conversation-URL reader;
+                # a title or an arbitrary URL never establishes an identity.
+                from .cloud_exports import _gemini_id
+                identity=_gemini_id(obj)
+                if identity:scope=_scope({'conversationid':identity},'',scope)
             def first(keys): return next((fields[k] for k in keys if isinstance(fields.get(k),str)),None)
             resource=(group in GROUPS or fields.get('type') in ('artifact','file','image','attachment','resource') or
                       any(k in fields for k in ('assetpointer','filepath','localpath','filename','fileuri','artifacturl','downloadurl')))
             if resource:
                 self.ref(source,pointer,name=first(NAME_KEYS),identity=first(ID_KEYS),
-                         location=first(PATH_KEYS) or first(URI_KEYS),sha=fields.get('sha256'))
+                         location=first(PATH_KEYS) or first(URI_KEYS),sha=fields.get('sha256'),scope=scope)
             # Explicit artifact content snapshots, not arbitrary message text.
             inline=first(('content','code','text')) if group=='artifacts' or fields.get('type')=='artifact' else None
             if inline is not None:
@@ -320,29 +347,29 @@ class _Collector:
                 command=data.get('command') if short=='artifacts' else short
                 if command in ('create','rewrite','create_textdoc','create_artifact','write_file','create_file'):
                     content=data.get('content')
-                    if isinstance(content,str):self.snapshot(source,pointer,data,content.encode(),False)
+                    if isinstance(content,str):self.snapshot(source,pointer,data,content.encode(),False,scope)
                 elif command in ('update','patch','update_textdoc','update_artifact'):
-                    self.snapshot(source,pointer,data,canonical(data),True)
+                    self.snapshot(source,pointer,data,canonical(data),True,scope)
             for k,v in obj.items():
                 token=str(k).replace('~','~0').replace('/','~1')
                 key=_key(k) if isinstance(k,str) else ''
                 if key in GROUPS and isinstance(v,str):
-                    self.ref(source,pointer+'/'+token,location=v,kind='listed_resource')
+                    self.ref(source,pointer+'/'+token,location=v,kind='listed_resource',scope=scope)
                 if key in GROUPS and isinstance(v,list):
                     for i,item in enumerate(v):
-                        if isinstance(item,str): self.ref(source,pointer+'/'+token+'/'+str(i),location=item,kind='listed_resource')
+                        if isinstance(item,str): self.ref(source,pointer+'/'+token+'/'+str(i),location=item,kind='listed_resource',scope=scope)
                 # Stringified function arguments are data, never executed.
                 if key=='arguments' and isinstance(v,str) and len(v)<200000:
                     try: nested=_decode(v.encode())
                     except (ValueError, UnicodeError, RecursionError): pass
-                    else: self.visit(source,nested,pointer+'/'+token,'files',depth+1)
+                    else: self.visit(source,nested,pointer+'/'+token,'files',depth+1,scope)
                 elif isinstance(v,(dict,list)):
-                    self.visit(source,v,pointer+'/'+token,key,depth+1)
+                    self.visit(source,v,pointer+'/'+token,key,depth+1,scope)
                 elif isinstance(v,str) and key in ('text','content'):
                     for match in re.finditer(r'(?:sandbox:/mnt/data/|file-service://)[^\s<>"\]\)]+',v):
-                        self.ref(source,pointer+'/'+token,location=match.group(),kind='text_resource_uri')
+                        self.ref(source,pointer+'/'+token,location=match.group(),kind='text_resource_uri',scope=scope)
 
-    def snapshot(self,source,pointer,data,encoded,patch):
+    def snapshot(self,source,pointer,data,encoded,patch,scope=None):
         self.count(len(encoded))
         if len(encoded)>MAX_FILE:raise ValueError('historical artifact payload too large')
         identity=str(data.get('id') or data.get('textdoc_id') or '')
@@ -352,7 +379,7 @@ class _Collector:
                      status='blocked_sensitive_path' if _blocked(str(original)) else 'available',
                      detail='Unapplied historical payload; not proof of execution, current file or final artifact state')
         row['metadata_pointer']=pointer;row['declared_resource_id']=_redact(identity)[0]
-        self.ref(source,pointer,identity=identity or label,kind='historical_artifact')
+        self.ref(source,pointer,identity=identity or label,kind='historical_artifact',scope=scope)
         if patch:self.warnings.append({'source':source['id'],'name':pointer,'kind':'historical_artifact_update_not_replayed'})
 
     def consume(self, source, name, raw, origin):
