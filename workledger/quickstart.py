@@ -598,10 +598,29 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     if exported in chosen:
         if len(chosen) != 1:
             raise ValueError('choose a Claude export or local project sources in the short workflow')
-        entry = read('Claude export JSON/ZIP file (already downloaded): ').strip()
-        if not entry:
-            raise ValueError('local Claude export file required')
-        cloud = [('claude', Path(entry).expanduser().absolute())]
+        entry = read('Claude export JSON/ZIP file (Enter=look in Downloads): ').strip()
+        if entry:
+            export_path = Path(entry).expanduser().absolute()
+        else:
+            from .cloud_exports import find_claude_downloads
+            from .resource_inventory import _display
+
+            candidates, manifest, truncated = find_claude_downloads(Path.home() / 'Downloads')
+            if manifest:
+                print('Found a member manifest. Select the downloaded ZIP or conversations.json that contains the history.', file=out)
+            if truncated:
+                print('Checked the most recent 30 ZIPs. Use an exact path for an older export.', file=out)
+            if not candidates:
+                raise ValueError('local Claude export file required; no history ZIP or conversations.json found in Downloads. Use the exact path if saved elsewhere.')
+            print('Possible exports in Downloads. Select only a personal export that you intend to import.', file=out)
+            labels = [f'{index}. {_display(path.name)}' for index, path in enumerate(candidates, 1)]
+            # _choose already adds numbers; keep labels unique even when terminal
+            # escaping makes two filenames display identically.
+            for index, label in enumerate(labels, 1):
+                print(f'  {label}', file=out)
+            choice = _choose(labels, 'Personal export number (q=back): ', read, out, show_options=False)
+            export_path = candidates[labels.index(choice)]
+        cloud = [('claude', export_path)]
         extra = read('Additional downloaded resources folder/file (Enter=none): ').strip()
         if extra:
             resource_copies.append(Path(extra).expanduser().absolute())

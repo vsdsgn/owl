@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "e00608fc397d81573eb9016d5f50d68d87bf8183c57b360d43df0593839a76c4"
+      "sha256": "b5bd2eb327f7476bcbc03742874c94ebac7ab9eb8361e8004a010adfab5a3ea2"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -145,7 +145,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "b9162d55257237d40d1a3007d06f9815db232d031c356ed43a3357c3e11908e1"
+      "sha256": "96fe3507d977c55c51351ee95495aacb08b2898e01573c236ae5fdad837bb177"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -417,7 +417,7 @@
     },
     {
       "path": "docs/RESOURCE_INVENTORY.md",
-      "sha256": "6f7951b57661a0215b2232c29a6e9016b8a10d15a9a81f698378775149e678a7"
+      "sha256": "e297b56f67d91fcb92ef3572f02f8ccc9d1ba4f2aaa452d5ab3351021625e060"
     },
     {
       "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
@@ -825,7 +825,7 @@
     },
     {
       "path": "qa/rc_review/project_resource_acceptance.py",
-      "sha256": "819fcb105f4ca1065d9da223f771779e64ed776cb70c752a3102134e33aab983"
+      "sha256": "bcdebc3827a9667f9b753c5cfdca5d0c449ade5574dc00f9b34cf5d482357ed2"
     },
     {
       "path": "qa/rc_review/recovery_oracle.py",
@@ -1281,7 +1281,7 @@
     },
     {
       "path": "tests/test_free_transfer.py",
-      "sha256": "db686b78eea0f7aa12c144615b09335867b5dd637a9be84d4a8cbb65921a905a"
+      "sha256": "3d25cefbc3b7fd3c329fda44993da2beb1f92581e5e4e5c9d29e85d172a92d11"
     },
     {
       "path": "tests/test_handoff_cli.py",
@@ -1813,7 +1813,7 @@
     },
     {
       "path": "workledger/cloud_exports.py",
-      "sha256": "c2f5feeb94ff551bd5a17148a27587b58e12b9f6a42460874782d8b8a4eeab6e"
+      "sha256": "80b9da754570d424274186d4c75cacb6e2bdcf12b336a47fa707d909118078f9"
     },
     {
       "path": "workledger/cloud_review.py",
@@ -2097,7 +2097,7 @@
     },
     {
       "path": "workledger/quickstart.py",
-      "sha256": "15a980abc7624ac70176b81ab18eb092b126652a9df32ea2f5b9252c3b953a89"
+      "sha256": "2a8944eb2186e531dce36a7745079d1080e935f53c153f525decc2a44b154a36"
     },
     {
       "path": "workledger/recovery.py",

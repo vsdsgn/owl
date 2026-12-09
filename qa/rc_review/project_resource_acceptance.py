@@ -48,13 +48,16 @@ def check(checkout,root,wheelhouse,expected_commit):
     artifact=[{'id':'snapshot','filename':'app.html','conversation_id':'two','content':'<h1>Historical only</h1>'},
               {'filename':'conflict.bin','conversation_id':'one','project_uuid':'p-two'},
               {'filename':'unknown.bin','conversation_id':'absent'}, {'filename':'manual.pdf'}]
-    exported=inputs/'claude.zip'
+    downloads=root/'work/home/Downloads';downloads.mkdir(mode=0o700)
+    exported=downloads/'claude.zip'
     with zipfile.ZipFile(exported,'w') as z:
         z.writestr('conversations.json',json.dumps(raw_chats));z.writestr('artifacts.json',json.dumps(artifact))
         z.writestr('projects.json',json.dumps([{'uuid':'p-one','name':'Duplicate project name'},
                                              {'uuid':'p-two','name':'Duplicate project name'}]))
         z.writestr('files/one.txt',b'original project one file')
     originals={p.relative_to(inputs).as_posix():sha(p) for p in inputs.rglob('*') if p.is_file()}
+    export_before=sha(exported)
+    exported.chmod(0o444)
     for p in inputs.rglob('*'):p.chmod(0o555 if p.is_dir() else 0o444)
     inputs.chmod(0o555)
     env={'HOME':str(root/'work/home'),'TMPDIR':str(root/'work/tmp'),'PATH':'/usr/bin:/bin',
@@ -63,7 +66,8 @@ def check(checkout,root,wheelhouse,expected_commit):
     sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'tests'))
     from qa_clean_migrate_continue import terminal
     password='Synthetic project resource verification phrase'
-    steps=[('Choose:',''),('Source (Enter=auto','export'),('Claude export JSON/ZIP file',str(exported)),
+    steps=[('Choose:',''),('Source (Enter=auto','export'),('Claude export JSON/ZIP file',''),
+           ('Personal export number','1'),
            ('Additional downloaded resources',str(copied)),('Recipient number:','1'),('Type YES:','YES'),
            ('New local OWL backup passphrase',password),('Repeat local backup passphrase',password)]
     code,text=terminal(root/'owl',env,root/'work',steps,timeout=120,transcript_path=root/'project-wizard.log')
@@ -112,6 +116,7 @@ def check(checkout,root,wheelhouse,expected_commit):
     assert code==0 and 'VERIFIED_CLOUD_TO_LOCAL_MULTI_AGENT_HANDOFF' in text,text[-1200:]
     assert password not in text
     assert originals=={p.relative_to(inputs).as_posix():sha(p) for p in inputs.rglob('*') if p.is_file()}
+    assert sha(exported)==export_before
     result={'status':'PASS_INSTALLED_PROJECT_RESOURCE_WIZARD','source_commit':expected_commit,
             'runtime':baseline['runtime'],'matching_python_modules':baseline['matching_python_modules'],
             'standalone_resource_acceptance':baseline['status'],'synthetic_inputs_only':True,
@@ -119,6 +124,7 @@ def check(checkout,root,wheelhouse,expected_commit):
                 'project_scoped_histories':2,'original_file_rows_byte_compared':3,'historical_snapshots':1,
                 'duplicate_titles_not_used_for_association':True,'missing_conflicting_unknown_unassigned_checked':True},
             'installed_verify_local_cli_passed':True,'originals_unchanged':True,
+            'wizard_download_detection_and_selection':True,
             'sandbox_denials':baseline['sandbox_denials'],'api_keys_inherited':False,'model_calls':0,
             'hosted_ci_started':False,'native_account_or_session_restored':False,
             'real_vendor_schema_or_corporate_acceptance':False,'independent_human_usability':'NOT_RUN'}

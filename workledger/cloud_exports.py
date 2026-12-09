@@ -29,6 +29,7 @@ MAX_MESSAGES = 60000
 MAX_TEXT_PER_MESSAGE = 200000
 MAX_TOTAL_TEXT = 25 * 1024 * 1024
 MAX_ARCHIVE = 75 * 1024 * 1024
+MAX_DOWNLOAD_SCAN = 30
 FILE_SUFFIX = ".owlcloudsealed"
 SOURCE_FORMATS = ("chatgpt", "claude", "gemini")
 TASK_RE = re.compile(r"^\s*[-*]\s+\[([ xX])\]\s+(.{3,400})\s*$")
@@ -77,6 +78,58 @@ def _select_member(provider, filename):
     if provider == "claude":
         return last in ("conversations.json", "projects.json")
     return last == "myactivity.json" and "gemini apps" in lower
+
+
+def find_claude_downloads(directory):
+    """List plausible local downloads using names and ZIP directories only."""
+    from .resource_inventory import _path
+
+    directory = _path(directory, exists=False)
+    if not directory.is_dir():
+        return [], False, False
+    archives = []
+    standalone = []
+    found_manifest = False
+    with os.scandir(directory) as entries:
+        for entry in entries:
+            name = entry.name.lower()
+            if not (name.endswith('.zip') or name == 'conversations.json' or
+                    name.startswith('member-manifest-') and name.endswith('.json')):
+                continue
+            if not entry.is_file(follow_symlinks=False):
+                continue
+            info = entry.stat(follow_symlinks=False)
+            if info.st_nlink != 1 or info.st_uid != os.getuid():
+                continue
+            if name.startswith('member-manifest-') and name.endswith('.json'):
+                found_manifest = True
+            elif info.st_size <= MAX_EXPORT:
+                path = directory / entry.name
+                if name == 'conversations.json':
+                    standalone.append(path)
+                else:
+                    archives.append((info.st_mtime_ns, path))
+    candidates = sorted(standalone)
+    archives.sort(reverse=True)
+    for _, path in archives[:MAX_DOWNLOAD_SCAN]:
+        try:
+            flags = os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK
+            with os.fdopen(os.open(path, flags), 'rb') as stream:
+                opened = os.fstat(stream.fileno())
+                if (not stat.S_ISREG(opened.st_mode) or opened.st_nlink != 1 or
+                        opened.st_uid != os.getuid() or opened.st_size > MAX_EXPORT):
+                    continue
+                with zipfile.ZipFile(stream) as archive:
+                    members = archive.infolist()
+                    if len(members) <= MAX_ENTRIES and any(
+                        not member.is_dir() and
+                        member.filename.rsplit('/', 1)[-1].lower() == 'conversations.json'
+                        for member in members
+                    ):
+                        candidates.append(path)
+        except (OSError, zipfile.BadZipFile, ValueError, NotImplementedError):
+            continue
+    return candidates, found_manifest, len(archives) > MAX_DOWNLOAD_SCAN
 
 
 def _load_source(provider, path):

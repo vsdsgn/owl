@@ -166,6 +166,39 @@ class FreeClaudeExportTests(unittest.TestCase):
                                   base=self.root/'config',offline_only=True)
         self.assertFalse((self.root/'config').exists())
 
+    def test_mixed_downloads_requires_explicit_selection_before_reading_history(self):
+        downloads=self.root/'Downloads';downloads.mkdir()
+        chosen=downloads/'personal.zip';chosen.write_bytes(self.before)
+        other=downloads/'other.zip';other.write_bytes(self.before)
+        os.utime(chosen,(1,1));os.utime(other,(2,2))
+        (downloads/'member-manifest-example.json').write_text('manifest only')
+        out=io.StringIO();answers=iter(['','export','','2','','1','YES'])
+        from workledger import cloud_exports
+        original=cloud_exports._load_source
+        def only_selected(provider,path):
+            self.assertEqual(path,chosen)
+            return original(provider,path)
+        with patch.object(cloud_exports,'_load_source',side_effect=only_selected), \
+             patch('socket.socket',side_effect=AssertionError('network')):
+            result=wizard(lambda _:next(answers),lambda _:PASSWORD,out,base=self.root/'config')
+        self.assertEqual(result['recipient_contexts_verified'],1)
+        self.assertIn('Found a member manifest',out.getvalue())
+        self.assertEqual(chosen.read_bytes(),self.before)
+        self.assertEqual(other.read_bytes(),self.before)
+
+    def test_download_scan_checks_zip_directory_without_reading_member_contents(self):
+        from workledger.cloud_exports import find_claude_downloads
+        downloads=self.root/'Downloads';downloads.mkdir()
+        (downloads/'candidate.zip').write_bytes(self.before)
+        (downloads/'copy.zip').symlink_to(self.export)
+        (downloads/'broken.zip').write_text('not a ZIP')
+        with zipfile.ZipFile(downloads/'unrelated.zip','w') as archive:
+            archive.writestr('artifacts.json','[]')
+        with patch.object(zipfile.ZipFile,'open',side_effect=AssertionError('must not read candidate payload')):
+            paths, manifest, truncated=find_claude_downloads(downloads)
+        self.assertEqual(paths,[downloads/'candidate.zip'])
+        self.assertFalse(manifest or truncated)
+
     def test_export_cannot_silently_mix_with_local_source(self):
         answers=iter(['auto,export'])
         with self.assertRaisesRegex(ValueError,'choose a Claude export or local project'):

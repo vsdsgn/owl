@@ -27,6 +27,7 @@ Press **Enter** in OWL, then choose a source:
 - **export**: provide an already downloaded Claude account JSON/ZIP and optionally
   a file/folder of separately downloaded resources. All available resources and
   supported history transfer together, with explicit project/chat associations.
+  Press Enter at the file prompt to find candidates in `~/Downloads`.
 
 Choose a recipient, review losses, approve the copy and choose a backup
 passphrase. The local-project path also prepares a saved task, with an optional

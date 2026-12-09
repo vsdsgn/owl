@@ -7,6 +7,9 @@ OWL saves all available resources in that selection without per-file selection.
 It never signs into an account, fetches a URL, starts a model or replays a tool.
 
 The normal unified **export** transfer also inventories resources automatically.
+Press Enter at the Claude export file prompt to find candidates in `~/Downloads`,
+then choose the intended source. OWL inspects only ZIP entry lists during this
+search. A member manifest alone does not supply conversation data.
 Its short wizard accepts an optional downloaded file/folder, previews resource
 and association losses, and copies all available resources to the selected
 recipient with the supported conversation history. One transfer confirmation
