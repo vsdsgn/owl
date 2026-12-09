@@ -1,5 +1,10 @@
 # Public OWL source preview
 
+The free wizard can find downloaded Claude history exports in `~/Downloads`
+when the user chooses the export source. The installed public-source run passed
+on a synthetic export. Real personal export acceptance is still pending.
+See [download discovery and validation](CLAUDE_DOWNLOAD_DISCOVERY_20261209.md).
+
 This repository starts with reviewed source and fresh Git history. The original
 engineering repository and its personal Git/workflow metadata remain private.
 No original Git refs, credentials, user state, sessions, ignored QA output or

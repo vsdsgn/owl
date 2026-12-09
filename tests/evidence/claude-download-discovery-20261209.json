@@ -1,0 +1,42 @@
+{
+  "schema": "owl-claude-download-discovery-acceptance-1",
+  "public_commit": "a5839c4ab804970188ff6f2bd4b50e5a6c6f96b1",
+  "engineering_full_tests": 1097,
+  "engineering_full_skipped": 23,
+  "engineering_release_checks": 11,
+  "public_targeted_transfer_tests": 13,
+  "installed": {
+    "status": "PASS_INSTALLED_PROJECT_RESOURCE_WIZARD",
+    "source_commit": "a5839c4ab804970188ff6f2bd4b50e5a6c6f96b1",
+    "runtime": {
+      "platform": "darwin",
+      "python": "3.11.16"
+    },
+    "matching_python_modules": 116,
+    "standalone_resource_acceptance": "PASS_INSTALLED_RESOURCE_CLI_AND_WIZARD",
+    "synthetic_inputs_only": true,
+    "independent_oracle": {
+      "product_modules_imported": false,
+      "decrypted_history_matches_source": true,
+      "project_scoped_histories": 2,
+      "original_file_rows_byte_compared": 3,
+      "historical_snapshots": 1,
+      "duplicate_titles_not_used_for_association": true,
+      "missing_conflicting_unknown_unassigned_checked": true
+    },
+    "installed_verify_local_cli_passed": true,
+    "originals_unchanged": true,
+    "wizard_download_detection_and_selection": true,
+    "sandbox_denials": {
+      "network": true,
+      "external_exec": true,
+      "outside_read": true
+    },
+    "api_keys_inherited": false,
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "native_account_or_session_restored": false,
+    "real_vendor_schema_or_corporate_acceptance": false,
+    "independent_human_usability": "NOT_RUN"
+  }
+}

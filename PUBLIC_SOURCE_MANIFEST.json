@@ -80,6 +80,10 @@
       "sha256": "122f38e7858176a85cdf48f3dafdfd5b8584fe67b17addc86c047cde447f9ab1"
     },
     {
+      "path": "docs/CLAUDE_DOWNLOAD_DISCOVERY_20261209.md",
+      "sha256": "ec5ee5c6c4fdab846cd8e06c448d10c8883ee369640bc45aa19985d460fe0c4e"
+    },
+    {
       "path": "docs/CLAUDE_EDIT_ATTEMPT_20261130.md",
       "sha256": "f8424d29e59fd7b23ee8f9ef50cb88a57549ccb1813ffa0b56ce84dd9a96ff8e"
     },
@@ -365,7 +369,7 @@
     },
     {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "9416b28690948735e1a366fd67c6c5f2a8dd60047e6169a8873a9635133a2480"
+      "sha256": "3ce341d8c6e6e56919eab8c2e8cf74bfca78d41833e5a2dc000bbd820a9ef829"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -902,6 +906,10 @@
     {
       "path": "tests/evidence/bulk-history-opencode-20261113.json",
       "sha256": "f75705da95ad0444afaa0f5c9f3edec1d94e58dcd0665115b8ee9664b6bad4e3"
+    },
+    {
+      "path": "tests/evidence/claude-download-discovery-20261209.json",
+      "sha256": "65ae4a9cc88a9fb8fe825042602621f979897ffc9d8208eb0b6c05e477a67813"
     },
     {
       "path": "tests/evidence/claude-edit-attempt-20261130.json",
