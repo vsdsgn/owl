@@ -212,6 +212,10 @@
       "sha256": "7cddc9873e02edeacb708233c6c1a82bcca48add89dd367e8d61b8b9a89ef93b"
     },
     {
+      "path": "docs/LOCAL_CLAUDE_CODE_RECOVERY_20261209.md",
+      "sha256": "6ef94489766be237e0eb5abbf43f32963471a3a71d8d41615c2475970603b45b"
+    },
+    {
       "path": "docs/LOCAL_PROJECT_UI.md",
       "sha256": "d6a681d78e5e990787b6dd2c08cb7de836111f74c625edb17ee96cb4ad1be3b1"
     },
@@ -369,7 +373,7 @@
     },
     {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "3ce341d8c6e6e56919eab8c2e8cf74bfca78d41833e5a2dc000bbd820a9ef829"
+      "sha256": "a2b0f47d27db347aa8d3412704c3f2b29da08b9a29f223b758e825d776a691b2"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -962,6 +966,10 @@
     {
       "path": "tests/evidence/linux-x86_64-py312-20261116.json",
       "sha256": "91a806be5becb3a4a211592b0536b0e43b6aa9ebc4597cbb57faffcb6ed5b2cb"
+    },
+    {
+      "path": "tests/evidence/local-claude-recovery-20261209.json",
+      "sha256": "d1719c0e822ae64396404efd837fc60a76e61a49608b4454c19d2d220de58c09"
     },
     {
       "path": "tests/evidence/mac-daily-installation-20261126.json",

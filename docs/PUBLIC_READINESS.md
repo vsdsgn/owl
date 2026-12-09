@@ -1,5 +1,10 @@
 # Public OWL source preview
 
+The `claude-log` wizard path passed a local recovery run on a previously recorded
+personal Claude Code session and restored project base. Three messages and 374
+project files were independently checked. No cloud ZIP or model call was needed.
+See [local recovery acceptance](LOCAL_CLAUDE_CODE_RECOVERY_20261209.md).
+
 The free wizard can find downloaded Claude history exports in `~/Downloads`
 when the user chooses the export source. The installed public-source run passed
 on a synthetic export. Real personal export acceptance is still pending.

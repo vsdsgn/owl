@@ -1,0 +1,41 @@
+{
+  "schema": "owl-local-claude-recovery-1",
+  "engineering_tests": 1099,
+  "skipped": 23,
+  "release_checks": 11,
+  "public_targeted_tests": 15,
+  "installed": {
+    "revision": "b6633592bbd15db2d44c7673ca0ed34c45fb4b6c",
+    "python": "3.11.16",
+    "matching_installed_modules": 116,
+    "source_origin": "genuine prior isolated personal OWL Claude Code session, matched by prior evidence SHA-256",
+    "original_project_folder_missing": true,
+    "restored_project_base_revision": "54b907237518d1a2406a5018f7fc915edf0c5656",
+    "original_source_and_working_copy_unchanged": true,
+    "native_log_copied_byte_for_byte": true,
+    "exact_native_visible_messages": 3,
+    "project_file_bytes_compared": 374,
+    "omitted_native_records_or_blocks": 102,
+    "history_redactions": 0,
+    "encrypted_backup_and_saved_task": {
+      "status": "PASS",
+      "projects": 1,
+      "recipient_copies": 1,
+      "visible_messages": 3,
+      "exact_visible_history_in_recipients_and_continuation": true,
+      "appended_history_instruction_prefixes_preserved": 0,
+      "crypto_and_archive_oracle": "independent AES-GCM/Scrypt + zipfile/SHA-256",
+      "owl_modules_imported": false
+    },
+    "sandbox_denials": {
+      "network": true,
+      "external_exec": true,
+      "outside_file": true,
+      "source_write": true
+    },
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "corporate_data_used": false,
+    "native_session_restored": false
+  }
+}
