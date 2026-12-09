@@ -54,6 +54,17 @@ while an absent part stays `link_only`.
 All 35 focused tests and 11 release-gate tests passed. The full suite ran 1,102
 tests with 23 skips and no failures.
 
+### Download attempt
+
+An authenticated browser opened one of the original links and Claude displayed
+`Link expired`. No ZIP was downloaded in this attempt. A fresh export was
+requested through Claude's Privacy settings with the full conversation date
+range selected. The requester still needs the new delivery email. The
+real manifest-plus-ZIP acceptance run remains pending. In a separate clean
+installation trial with synthetic inputs, the wizard preserved one manifest
+and all six ZIPs byte for byte. The kit passed verification, and the six ZIP
+matches were reported as filename-only candidates.
+
 ### Synthetic regression checks
 
 - The engineering runtime `3d560ed` passed 34 focused tests and the full

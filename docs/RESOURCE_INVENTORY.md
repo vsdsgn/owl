@@ -32,6 +32,11 @@ already have the parts, put the manifest and intended ZIPs in one dedicated
 folder and select it. OWL preserves the ZIP bytes subject to the local file
 limits. A match by filename alone is reported as `candidate_by_name`.
 
+If Claude says a download link has expired, request a fresh export in Claude
+under Settings → Privacy → Export data and use the new email link. Keep the
+new manifest with the parts from that same export. OWL's offline wizard needs
+the local ZIP files to include their bytes in the kit.
+
 ## Standalone resource kit
 
 Resource recovery is local and free. Start `owl` and choose **r. Save

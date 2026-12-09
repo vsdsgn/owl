@@ -81,7 +81,7 @@
     },
     {
       "path": "docs/CLAUDE_DESKTOP_FILES_ACCEPTANCE_20261209.md",
-      "sha256": "adbc0395886c75b50e5775b67bef4e5f67520fe95869b94ffeb70ef5b74cddfb"
+      "sha256": "058962ad50ef13948f7c5bc6fdf3d7e48bb1fe1a4ed1aac80629d9f8844d5824"
     },
     {
       "path": "docs/CLAUDE_DOWNLOAD_DISCOVERY_20261209.md",
@@ -429,7 +429,7 @@
     },
     {
       "path": "docs/RESOURCE_INVENTORY.md",
-      "sha256": "aa15a89b05f24124b35378e12b6fdfca9fde4631fe7ec2a1b0fa2fa5bc612848"
+      "sha256": "2aa0909469e36868871ac110818b94ebe3ca2963d9c2ecc1a9c0daf445c8f18d"
     },
     {
       "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
@@ -917,7 +917,7 @@
     },
     {
       "path": "tests/evidence/claude-desktop-files-20261209.json",
-      "sha256": "d42fb26a403e2f1c1d387aeff4d19b953f4ce68b21bfbf5657bd672bdf41ef86"
+      "sha256": "b063ece253ca6ce3f23c5feffa8a080f488fad649e244fd373cf5fe839e2b45a"
     },
     {
       "path": "tests/evidence/claude-download-discovery-20261209.json",

@@ -231,5 +231,42 @@
       "full_skipped": 23,
       "release_gates_passed": 11
     }
+  },
+  "multipart_download_attempt": {
+    "status": "WAITING_FOR_FRESH_EXPORT_DELIVERY",
+    "browser_first_link_outcome": "LINK_EXPIRED",
+    "authenticated": true,
+    "declared_prior_parts": 6,
+    "zip_parts_downloaded": 0,
+    "fresh_export_requested_via_official_ui": true,
+    "fresh_export_message_observed": false,
+    "manifest_plus_zip_wizard_run": false,
+    "model_calls": 0,
+    "hosted_ci_started": false
+  },
+  "synthetic_complete_folder_install": {
+    "synthetic_inputs_only": true,
+    "status": "PASS",
+    "source_commit": "f85c4c84a6b920807a54b97a56a6a08a5b12417b",
+    "matching_python_modules": 116,
+    "parts_declared": 6,
+    "zip_parts_preserved_exactly": 6,
+    "manifest_preserved_exactly": true,
+    "file_statuses": {
+      "available": 7
+    },
+    "reference_statuses": {
+      "candidate_by_name": 6
+    },
+    "source_bytes_unchanged": true,
+    "sandbox_denials": {
+      "network": true,
+      "outside_read": true,
+      "source_write": true,
+      "external_exec": true
+    },
+    "verifier_exit": 0,
+    "model_calls": 0,
+    "hosted_ci_started": false
   }
 }
