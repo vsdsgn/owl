@@ -18,6 +18,22 @@ and [artifact export guide](https://support.claude.com/en/articles/17153992-what
 
 ## Verified on macOS arm64, Python 3.11.16
 
+### Personal saved file
+
+The owner selected one personal JSON artifact in Finder. The selected file's
+macOS download metadata points to a Claude domain. The owner confirmed the
+account scope, and the metadata does not identify the downloading client.
+
+The installed wizard from anonymous public source `ccfb098` matched all 116
+installed Python modules to source. It previewed six unresolved references
+before confirmation, then saved one byte-identical file in the private kit.
+`owl resources verify` passed. The original bytes and file metadata stayed
+unchanged. The sandbox denied network, outside reads, external execution and
+writes to the source. File names, paths, hashes, URLs and contents of the
+personal artifact are omitted from this record.
+
+### Synthetic regression checks
+
 - The engineering runtime `3d560ed` passed 34 focused tests and the full
   1,101-test suite with 23 skips. All 11 release-gate tests passed.
 - Clean install from engineering source and anonymous public GitHub checkout
@@ -39,11 +55,10 @@ Installed Claude Desktop was identified by application metadata. Its profile
 contained multiple Cowork namespaces. No user profile contents were inspected.
 Download provenance metadata identified files attributed to the Claude app, but
 provided no account attribution. No candidate file contents were opened during
-discovery.
+discovery. The personal run read only the owner's selected file.
 The wizard rejects both the Claude Desktop application profile and directories
-that contain it before opening resource files. Acceptance with a real,
-explicitly identified personal saved artifact is pending. Live artifact state,
-cloud-only content, Desktop chats, account import and native session continuation
-are outside the verified scope. No model or hosted CI was used.
+that contain it before opening resource files. Live artifact state, cloud-only
+content, Desktop chats, account import and native session continuation are
+outside the verified scope. No model or hosted CI was used.
 
 See the [resource inventory guide](RESOURCE_INVENTORY.md) for the user workflow.
