@@ -40,7 +40,7 @@ META_NAMES = {'conversations.json', 'projects.json', 'artifacts.json', 'attachme
 GROUPS = {'attachments', 'files', 'artifacts', 'resources', 'documents', 'assets', 'filerefs', 'references',
           'attachment', 'file', 'artifact', 'resource', 'document', 'asset', 'filedata', 'uploadedfiles'}
 PATH_KEYS = ('filepath', 'localpath', 'relativepath', 'downloadpath', 'path')
-URI_KEYS = ('assetpointer', 'fileuri', 'downloadurl', 'artifacturl', 'uri', 'url')
+URI_KEYS = ('assetpointer', 'fileuri', 'downloadurl', 'artifacturl', 'exporturl', 'uri', 'url')
 ID_KEYS = ('fileid', 'artifactid', 'artifactuuid', 'fileuuid', 'resourceid', 'documentid', 'textdocid', 'id', 'uuid')
 NAME_KEYS = ('filename', 'name', 'title')
 LIMITATIONS = [

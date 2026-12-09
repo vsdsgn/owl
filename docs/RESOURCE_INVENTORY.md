@@ -25,6 +25,13 @@ download attributed to Claude can come from any account used in the app. On a
 shared Mac or a Mac with personal and work profiles, select an individual file
 whose account you know, or a dedicated folder with only the intended files.
 
+A Claude multipart export manifest lists ZIP parts and their download links.
+The manifest itself contains no ZIP payloads. The report marks a part with an
+`export_url` as `link_only` when no matching local file is supplied. If you
+already have the parts, put the manifest and intended ZIPs in one dedicated
+folder and select it. OWL preserves the ZIP bytes subject to the local file
+limits. A match by filename alone is reported as `candidate_by_name`.
+
 ## Standalone resource kit
 
 Resource recovery is local and free. Start `owl` and choose **r. Save

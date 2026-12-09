@@ -429,7 +429,7 @@
     },
     {
       "path": "docs/RESOURCE_INVENTORY.md",
-      "sha256": "513a539c545c42546f7b381a5688d2f826299cbb5c40a9095d7f195d8399975b"
+      "sha256": "aa15a89b05f24124b35378e12b6fdfca9fde4631fe7ec2a1b0fa2fa5bc612848"
     },
     {
       "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
@@ -1637,7 +1637,7 @@
     },
     {
       "path": "tests/test_resource_inventory.py",
-      "sha256": "e2d98016da0a13d8754faa29de22b56f42e53ca7605bb0b21ebeae920292688f"
+      "sha256": "8d1e0d02eadb605e09e8ab7b3c4ea7d81797959d06cab5c20bf825d78b6f5411"
     },
     {
       "path": "tests/test_retask.py",
@@ -2137,7 +2137,7 @@
     },
     {
       "path": "workledger/resource_inventory.py",
-      "sha256": "b57bf2fb1088f8134c6d57bca289b9890f410e84fd8faf6018955b209e611fbf"
+      "sha256": "ebf8276aef3b184fbc84b1fcb428ea4cbc07d7c6ad43a989b38463da76dab5ee"
     },
     {
       "path": "workledger/retask.py",

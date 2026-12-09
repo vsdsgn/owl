@@ -396,6 +396,42 @@ class ResourceInventoryTests(unittest.TestCase):
         self.assertEqual({ref['status'] for ref in data['references']},{'available_path','missing'})
         self.assertEqual({p.name:p.read_bytes() for p in self.source.iterdir()},originals)
 
+    def test_desktop_files_reports_export_manifest_links_and_preserves_local_zip(self):
+        from workledger.quickstart import wizard
+
+        bundle = self.zip({'conversations.json': []}, 'part-one.zip')
+        local_copy = self.file(bundle.name, bundle.read_bytes())
+        manifest = self.file('manifest.json', canonical({'total_files': 2, 'data_files': [
+            {'filename': bundle.name, 'export_url': 'https://example.invalid/one?token=private-one'},
+            {'filename': 'part-two.zip', 'export_url': 'https://example.invalid/two?token=private-two'},
+        ]}))
+        originals = {p.name: p.read_bytes() for p in (manifest, local_copy)}
+        out = io.StringIO()
+        answers = iter(['', 'desktop-files', str(self.source), '2', 'YES'])
+
+        def read(prompt):
+            if 'Type YES:' in prompt:
+                self.assertIn('candidate_by_name | part-one.zip', out.getvalue())
+                self.assertIn('link_only | part-two.zip', out.getvalue())
+            return next(answers)
+
+        with patch('socket.socket', side_effect=AssertionError('network')), \
+             patch('subprocess.run', side_effect=AssertionError('external execution')):
+            result = wizard(read, lambda _: self.fail('unexpected passphrase'), out, base=self.root/'config')
+
+        kit = Path(result['output'])
+        self.assertEqual(resources.verify(kit)['saved_unique_files'], 2)
+        raw_inventory = (kit/'inventory.json').read_text()
+        data = json.loads(raw_inventory)
+        self.assertEqual({row['name']: (kit/row['saved_path']).read_bytes() for row in data['files']}, originals)
+        self.assertEqual({ref['location'] for ref in data['references']}, {
+            'https://example.invalid/one', 'https://example.invalid/two',
+        })
+        self.assertTrue(all(ref['location_redacted'] for ref in data['references']))
+        self.assertNotIn('private-', raw_inventory)
+        self.assertEqual(data['counts']['missing_references'], 0)
+        self.assertEqual(data['counts']['available_references'], 0)
+
     def test_desktop_files_refuses_profile_and_parent_before_opening_content(self):
         from workledger.quickstart import desktop_files_prompt
 
