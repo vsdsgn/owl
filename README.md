@@ -26,13 +26,16 @@ Press **Enter** in OWL, then choose a source:
 - **project**: provide an exact local project folder.
 - **claude-log**: pair a local Claude Code session log with a restored or moved
   project folder using the previous path recorded in the log.
+- **desktop-files**: preserve a saved Claude Desktop artifact or a local Cowork
+  output folder with a report of missing references. No account export required.
 - **export**: provide an already downloaded Claude account JSON/ZIP and optionally
   a file/folder of separately downloaded resources. All available resources and
   supported history transfer together, with explicit project/chat associations.
   Press Enter at the file prompt to find candidates in `~/Downloads`.
 
-Choose a recipient, review losses, approve the copy and choose a backup
-passphrase. The local-project path also prepares a saved task, with an optional
+Choose a recipient, review losses and approve the copy. The Desktop files path
+ends with a verified plaintext resource kit. Project and history transfers ask
+for a backup passphrase. The local-project path also prepares a saved task, with an optional
 goal for later. The export-only path prepares reference folders and an encrypted
 collection; it does not recreate a native cloud account or runnable saved task.
 No model is started and no API key/sign-in is requested in this flow.

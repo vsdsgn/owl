@@ -578,10 +578,12 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     single = 'one exact project folder'
     exported = 'local Claude account export'
     recovered_claude = 'Claude Code log from a moved or missing project folder'
+    desktop_files = 'saved Claude Desktop or Cowork files'
     shortcuts = {'auto': automatic, 'project':single}
     if offline_only:
         shortcuts['export'] = exported
         shortcuts['claude-log'] = recovered_claude
+        shortcuts['desktop-files'] = desktop_files
     print("\nChoose sources. All supported projects/conversations within each source are included.",
           file=out)
     chosen = _choose(options,
@@ -590,6 +592,10 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
                      read, out, multiple=True,
                      default_items=[automatic] if offline_only else options[:-1] if registered else options[-1:],
                      shortcuts=shortcuts)
+    if desktop_files in chosen:
+        if len(chosen) != 1:
+            raise ValueError('choose saved Claude Desktop files separately from history sources')
+        return desktop_files_prompt(read, out, base=base)
     cloud = [src for label, src in zip(options, registered)
              if label in chosen]
     # The trailing local directory option is not paired with an export.
@@ -934,23 +940,56 @@ def resources_prompt(read=input, out=sys.stdout, *, base=None):
         raise ValueError('explicit resource source required')
     extra=read('Additional downloaded files folder/file (Enter=none): ').strip()
     copies=[extra] if extra else []
-    preview=resources.preview([(provider,source)],copies)
+    sources=[(provider,source)]
+    preview=resources.preview(sources,copies)
+    return _save_resource_preview(read,out,base,sources,copies,preview)
+
+
+def desktop_files_prompt(read=input, out=sys.stdout, *, base=None):
+    """Preserve selected saved bytes without reading Claude Desktop profiles."""
+    from . import resource_inventory as resources
+
+    entry = read('Saved Claude Desktop artifact, file or output folder: ').strip()
+    if not entry:
+        raise ValueError('select a saved artifact, file or output folder')
+    source = resources._path(entry)
+    profile = resources._path(Path.home()/'Library/Application Support/Claude', exists=False)
+    # HFS/APFS volumes can treat case variants as the same path. Refuse both
+    # a profile subfolder and any broad selection that would include it.
+    source_folded, profile_folded = (Path(str(path).casefold()) for path in (source, profile))
+    if source_folded.is_relative_to(profile_folded) or profile_folded.is_relative_to(source_folded):
+        raise ValueError('select a saved copy outside the Claude Desktop application profile')
+    copies = [source]
+    preview = resources.preview([], copies)
+    recipient = _choose(list(TARGETS), 'Recipient number: ', read, out)
+    print('  Recipient: ' + recipient, file=out)
+    print('  Saved files only. The report lists unresolved references; cloud chats and artifact runtime are unavailable.', file=out)
+    return _save_resource_preview(read,out,base,[],copies,preview,recipient=recipient)
+
+
+def _save_resource_preview(read, out, base, sources, copies, preview, *, recipient=None):
+    from . import resource_inventory as resources
+
     print(resources.report(preview['inventory']),file=out)
     print('This creates private PLAINTEXT resource copies; links are never downloaded and tools are never executed.',file=out)
     parent=resources._path(config_dir(base),exists=False)
     if any(s['is_directory'] and parent.is_relative_to(Path(s['path'])) for s in preview['inventory']['sources']):
         raise ValueError('OWL resource output must be outside supplied input folders')
     _confirm(read,'Save ALL available resource bytes and the missing-resource report?',out)
-    parent=config_dir(base,create=True)/'resources'
-    if parent.is_symlink() or parent.exists() and not parent.is_dir():
+    parent=parent/'resources'
+    if parent.is_symlink() or (parent.exists() and not parent.is_dir()):
         raise ValueError('OWL resources directory must be an ordinary directory')
+    config_dir(base,create=True)
     parent.mkdir(mode=0o700,exist_ok=True);parent.chmod(0o700)
-    destination=parent/('kit-'+secrets.token_hex(6))
-    result=resources.save([(provider,source)],destination,copies=copies,
+    destination=parent/('kit-'+secrets.token_hex(6) + ('-'+recipient if recipient else ''))
+    result=resources.save(sources,destination,copies=copies,
                           approve_private_resources=True,review_sha256=preview['review_sha256'])
     print('Verified resource files: '+str(destination/'files'),file=out)
     print('Available/missing resource report: '+str(destination/'RESOURCE_REPORT.txt'),file=out)
     print('No model, network request or native account/session restoration occurred.',file=out)
+    if recipient:
+        print('Use inventory.json to map original names to verified copies for '+recipient+'.',file=out)
+        result['recipient']=recipient
     return result
 
 

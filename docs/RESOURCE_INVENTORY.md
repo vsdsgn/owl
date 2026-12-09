@@ -1,5 +1,26 @@
 # Preserve available artifacts and files
 
+## Saved Claude Desktop and Cowork files
+
+In free transfer, choose `desktop-files` and supply a local output folder or an
+already saved artifact file. Select a recipient label and review which files and
+references OWL found before saving. The wizard produces a private plaintext kit
+and prints the paths to its files and report. Read `inventory.json` to map the
+original names to preserved copies. For integrity verification, run
+`owl resources verify` with the kit path.
+
+Use a dedicated folder containing only the files you want to transfer. Cowork can
+write directly to an authorized local folder. Artifacts can also be exported from
+Claude when the artifact offers a download. A design ZIP supplied as a file stays
+intact. Individual file copies have digest-prefixed names, so opening a saved
+HTML file may require restoring its original relative asset layout separately.
+OWL shows missing and link-only dependencies in the report. The application profile,
+cloud chat cache, live artifact state and native tasks are outside this workflow.
+See the [Cowork desktop guide](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude)
+and [artifact export guide](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them#view-and-export).
+
+## Standalone resource kit
+
 Resource recovery is local and free. Start `owl` and choose **r. Save
 resources/files**. Supply an already downloaded export or local folder and,
 optionally, separately downloaded files. Review the inventory before approving.

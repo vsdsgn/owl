@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "f2a61a01a7701967c8c341f2dce3c073e67c2f18277cc41d7726d165bfe999bb"
+      "sha256": "16e95adb9c67b13c8f093469c0419433d51ce5bfad11109430f763b944e796c6"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -149,7 +149,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "cc7f8f1fa8f60f806e4aec7b0897a20a93592b21197adeecc36813e36cbd1dc0"
+      "sha256": "6edf3f21cd37c1754bb45f2e5bd1f529ca89754f58386de53b25fe7536204cc8"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -425,7 +425,7 @@
     },
     {
       "path": "docs/RESOURCE_INVENTORY.md",
-      "sha256": "e297b56f67d91fcb92ef3572f02f8ccc9d1ba4f2aaa452d5ab3351021625e060"
+      "sha256": "c9858266bfa87b6ea50e05d522f5d4138b17f71149c3ada715365b3c62ac9859"
     },
     {
       "path": "docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md",
@@ -841,7 +841,7 @@
     },
     {
       "path": "qa/rc_review/resource_inventory_acceptance.py",
-      "sha256": "ed2beb1f9178b8b0121847aa9afee0937b4305481a7689b08dddb8804bcca54e"
+      "sha256": "bb063b54c86107ebf49c93351ee4142879327b5c941bfb080eb8ae314a1a3402"
     },
     {
       "path": "qa/rc_review/saved_task_selection_acceptance.py",
@@ -1629,7 +1629,7 @@
     },
     {
       "path": "tests/test_resource_inventory.py",
-      "sha256": "42d93db88030e387b5573ec08c4bd02f566b17ca0c2bb0514ce8bcf7cf6d5d8c"
+      "sha256": "e2d98016da0a13d8754faa29de22b56f42e53ca7605bb0b21ebeae920292688f"
     },
     {
       "path": "tests/test_retask.py",
@@ -2113,7 +2113,7 @@
     },
     {
       "path": "workledger/quickstart.py",
-      "sha256": "2415f742d2d83b632f4b56dabc79d27dd6950bb70c2d26891b8b3c1ebe58a5dc"
+      "sha256": "298358017b73972441993624c925f804722d825db2544ce5936b7d36ed9a8e8b"
     },
     {
       "path": "workledger/recovery.py",

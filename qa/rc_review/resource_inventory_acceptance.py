@@ -168,12 +168,38 @@ print(json.dumps(result))'''
     tampered=cli('resources','verify',str(kit));assert tampered.returncode==2
     sample.write_bytes(original);assert cli('resources','verify',str(kit)).returncode==0
     assert before==hashes(inputs)
+    desktop=root/'work/desktop-output';desktop.mkdir(mode=0o700)
+    (desktop/'artifact.html').write_text('<img src="chart.svg"><a href="missing.pdf">Missing</a>')
+    (desktop/'chart.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
+    with zipfile.ZipFile(desktop/'design.zip','w') as bundle:
+        bundle.writestr('index.html','<html>Packaged synthetic design</html>')
+    desktop_before=hashes(desktop)
+    for original in desktop.iterdir():original.chmod(0o400)
+    desktop.chmod(0o500)
+    steps=[('Choose:',''),('Source (Enter=auto','desktop-files'),
+           ('Saved Claude Desktop artifact',str(desktop)),('Recipient number:','2'),('Type YES:','YES')]
+    code,text=terminal(entry,env,root/'work',steps,timeout=90,transcript_path=root/'desktop-files-wizard.log')
+    assert code==0 and 'Use inventory.json' in text and 'missing.pdf' in text
+    assert text.index('missing.pdf') < text.index('Type YES:')
+    kits=root/'work/config/resources'
+    desktop_kit,=(p for p in kits.iterdir() if p!=wizard_kit)
+    assert desktop_kit.name.endswith('-codex') and cli('resources','verify',str(desktop_kit)).returncode==0
+    inventory=json.loads((desktop_kit/'inventory.json').read_bytes())
+    assert {r['status'] for r in inventory['references']}=={'available_path','missing'}
+    assert {r['name'] for r in inventory['files']}==set(desktop_before)
+    for row in inventory['files']:
+        saved=desktop_kit/row['saved_path']
+        assert saved.read_bytes()==(desktop/row['name']).read_bytes()
+        assert saved.stat().st_mode&0o777==0o600
+    assert hashes(desktop)==desktop_before
     result={'status':'PASS_INSTALLED_RESOURCE_CLI_AND_WIZARD','source_commit':actual,
             'runtime':{'platform':sys.platform,'python':sys.version.split()[0]},'matching_python_modules':len(modules),
             'input_scope':'synthetic provider-shaped exports/local files only; no native client/corporate data acceptance',
             'provider_labels':['claude','chatgpt','codex','cursor','gemini','generic'],
             'cli_oracle':independent,'wizard_verified':True,'sandbox_denials':probes,
             'tamper_refused':True,'original_inputs_unchanged':True,'api_keys_inherited':False,
+            'desktop_files_wizard':{'status':'PASS','synthetic_inputs_only':True,'exact_files':len(desktop_before),
+                                    'missing_reference_reviewed':True,'preexisting_zip_preserved_as_file':True},
             'model_calls':0,'hosted_ci_started':False,'native_session_or_account_restored':False,
             'independent_human_usability':'NOT_RUN'}
     (root/'result.json').write_text(json.dumps(result,indent=2)+'\n');return result

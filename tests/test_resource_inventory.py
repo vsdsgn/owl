@@ -370,6 +370,46 @@ class ResourceInventoryTests(unittest.TestCase):
         self.assertIn('PLAINTEXT',out.getvalue());self.assertIn('RESOURCE_REPORT.txt',out.getvalue())
         self.assertFalse(any('API' in p or 'model' in p.lower() for p in prompts))
 
+    def test_desktop_files_wizard_keeps_saved_html_assets_and_zip_without_cloud_export(self):
+        from workledger.quickstart import wizard
+
+        self.file('report.html', b'<img src="chart.svg"><a href="absent.pdf">Missing</a>')
+        self.file('chart.svg', b'<svg xmlns="http://www.w3.org/2000/svg"/>')
+        bundle = self.zip({'design/index.html':'<html>Packaged design</html>'}, 'design.zip')
+        (self.source/bundle.name).write_bytes(bundle.read_bytes())
+        originals = {p.name:p.read_bytes() for p in self.source.iterdir()}
+        out = io.StringIO()
+        answers = iter(['','desktop-files',str(self.source),'2','YES'])
+        def read(prompt):
+            if 'Type YES:' in prompt:
+                self.assertIn('absent.pdf',out.getvalue())
+                self.assertIn('PLAINTEXT',out.getvalue())
+            return next(answers)
+        with patch('socket.socket',side_effect=AssertionError('network')), \
+             patch('subprocess.run',side_effect=AssertionError('external execution')):
+            result = wizard(read,lambda _:self.fail('unexpected passphrase'),out,base=self.root/'config')
+        kit = Path(result['output'])
+        self.assertEqual(result['recipient'],'codex')
+        self.assertEqual(resources.verify(kit)['saved_unique_files'],3)
+        data = json.loads((kit/'inventory.json').read_bytes())
+        self.assertEqual({row['name']:(kit/row['saved_path']).read_bytes() for row in data['files']}, originals)
+        self.assertEqual({ref['status'] for ref in data['references']},{'available_path','missing'})
+        self.assertEqual({p.name:p.read_bytes() for p in self.source.iterdir()},originals)
+
+    def test_desktop_files_refuses_profile_and_parent_before_opening_content(self):
+        from workledger.quickstart import desktop_files_prompt
+
+        home=self.root/'home'
+        profile=home/'Library/Application Support/Claude'
+        profile.mkdir(parents=True)
+        (profile/'cache.json').write_text('Never inspect this app profile')
+        with patch('pathlib.Path.home',return_value=home), \
+             patch.object(resources,'preview',side_effect=AssertionError('profile was opened')):
+            for selected in (profile,profile/'cache.json',home):
+                with self.subTest(selected=selected),self.assertRaisesRegex(ValueError,'outside the Claude Desktop'):
+                    desktop_files_prompt(lambda _:str(selected),io.StringIO(),base=self.root/'config')
+        self.assertFalse((self.root/'config').exists())
+
     def test_wizard_refuses_symlinked_resources_root_without_chmod_target(self):
         from workledger.quickstart import resources_prompt
         self.file('a.txt');config=self.root/'config';config.mkdir()

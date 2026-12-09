@@ -39,6 +39,9 @@ Linux distributions may need their Python venv package installed first.
    provide an exact folder if nothing is found. `project` selects an exact folder
    directly; `1` selects a parent directory of projects. Discovery availability
    depends on supported local client stores; it does not log into accounts.
+   Use `desktop-files` for files already saved by Claude Desktop or Cowork.
+   Select a file or output folder, choose a recipient label and review the report.
+   This path ends with a verified plaintext kit and needs no backup passphrase.
    For a moved Claude Code project, enter `claude-log` to pair one local session
    JSONL with a restored project folder. Supply the previous absolute folder
    recorded as `cwd` in the log. OWL rejects a log with another project path.
