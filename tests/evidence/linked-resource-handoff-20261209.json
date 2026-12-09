@@ -1,0 +1,58 @@
+{
+  "schema": "owl-linked-resource-acceptance-1",
+  "date": "2026-12-09",
+  "tested_public_commit": "742968d6b7f7b57d745410dd260e12476d0ccd5b",
+  "public_repository": "https://github.com/vsdsgn/owl",
+  "engineering_runtime_commit": "ca9685e58f8f7a1827649bfa639c479da657c585",
+  "tests": {
+    "new_linkage_tests": 15,
+    "engineering_run": 1095,
+    "public_run": 1095,
+    "skipped_each": 23,
+    "gates_each": 11
+  },
+  "installed_acceptance": {
+    "status": "PASS_INSTALLED_PROJECT_RESOURCE_WIZARD",
+    "source_commit": "742968d6b7f7b57d745410dd260e12476d0ccd5b",
+    "runtime": {
+      "platform": "darwin",
+      "python": "3.11.16"
+    },
+    "matching_python_modules": 116,
+    "standalone_resource_acceptance": "PASS_INSTALLED_RESOURCE_CLI_AND_WIZARD",
+    "synthetic_inputs_only": true,
+    "independent_oracle": {
+      "product_modules_imported": false,
+      "decrypted_history_matches_source": true,
+      "project_scoped_histories": 2,
+      "original_file_rows_byte_compared": 3,
+      "historical_snapshots": 1,
+      "duplicate_titles_not_used_for_association": true,
+      "missing_conflicting_unknown_unassigned_checked": true
+    },
+    "installed_verify_local_cli_passed": true,
+    "originals_unchanged": true,
+    "sandbox_denials": {
+      "network": true,
+      "external_exec": true,
+      "outside_read": true
+    },
+    "api_keys_inherited": false,
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "native_account_or_session_restored": false,
+    "real_vendor_schema_or_corporate_acceptance": false,
+    "independent_human_usability": "NOT_RUN"
+  },
+  "source_scan_findings": 0,
+  "boundaries": {
+    "synthetic_provider_shaped_inputs_only": true,
+    "native_account_or_session_restored": false,
+    "new_linux_acceptance": false,
+    "real_vendor_schema_acceptance": false,
+    "independent_human_usability": "NOT_RUN",
+    "model_calls": 0,
+    "hosted_ci_started": false,
+    "original_private_history_published": false
+  }
+}

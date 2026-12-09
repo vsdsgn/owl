@@ -87,9 +87,9 @@ GitHub Actions are disabled and workflows are omitted from this source delivery.
 No customer data or model invocation is needed for the default tests. Historical
 engineering notes remain artifact-scoped; see public readiness for this delivery.
 
-Verified on macOS arm64 / Python 3.11.16: **1080 tests (23 skipped), 11 gates**,
-plus clean offline installation and installed resource CLI/terminal wizard.
-[Resource acceptance](docs/RESOURCE_INVENTORY_ACCEPTANCE_20261208.md) uses synthetic
-exports/local files. The earlier [public delivery](docs/PUBLIC_ACCEPTANCE.md)
-records anonymous online install and project transfers. No corporate account or
-receiving-model call was used in either delivery.
+Verified on macOS arm64 / Python 3.11.16: **1095 tests (23 skipped), 11 gates**,
+clean offline installation and actual linked-resource export wizard. All 116
+installed modules match tested source. [Acceptance and limits](docs/LINKED_RESOURCE_ACCEPTANCE_20261209.md)
+use synthetic exports/local files; no corporate account or model call.
+Earlier [public delivery](docs/PUBLIC_ACCEPTANCE.md) records anonymous online
+installation and project transfers at its own revision.

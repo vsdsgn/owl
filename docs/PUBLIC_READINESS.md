@@ -19,6 +19,16 @@ workflow secrets are included. GitHub Actions are disabled; no workflows ship he
   ambiguous reporting. A separate plaintext kit; no accounts or URLs accessed.
   [Scope and limits](RESOURCE_INVENTORY.md).
 
+## Linked project/history/resource acceptance — 2026-12-09
+
+Public runtime **742968d**: 1095 tests OK (23 skipped), 11 gates in both
+checkouts. All 116 modules match a clean offline installed package. Actual
+export+downloaded-resources PTY wizard and installed verify-local pass; independent
+oracle checks two project histories, three original file rows, one historical
+snapshot and missing/conflicting/unknown/unassigned resources. **Synthetic inputs
+only**; no new native/human/account acceptance. No model or hosted CI.
+[Reproduction, evidence and limits](LINKED_RESOURCE_ACCEPTANCE_20261209.md).
+
 ## Latest resource acceptance
 
 Published runtime **1432f26**: 1080 tests OK (23 skipped), 11 gates in both

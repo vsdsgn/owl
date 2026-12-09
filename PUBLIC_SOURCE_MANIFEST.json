@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "1c80a9e0a1a264d5eb68576a6e2724ca98580c6ffa2c3f8fb0e348ef857756f7"
+      "sha256": "e00608fc397d81573eb9016d5f50d68d87bf8183c57b360d43df0593839a76c4"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -190,6 +190,10 @@
     {
       "path": "docs/LARGE_CODEX_HISTORY_20261126.md",
       "sha256": "73efbf9596d1b2fed3d1c2079b11ee80c47f23f51f5224844ea4de4edeaee2a5"
+    },
+    {
+      "path": "docs/LINKED_RESOURCE_ACCEPTANCE_20261209.md",
+      "sha256": "30528a6e66d1b4c5d1fabc18499aadf888ba4e8851d4526b992bb9c49be6f280"
     },
     {
       "path": "docs/LINUX_RC_ACCEPTANCE_20261116.md",
@@ -361,7 +365,7 @@
     },
     {
       "path": "docs/PUBLIC_READINESS.md",
-      "sha256": "6dffb059f60a9927f207e686c3a705b6e429cdd15fbc07399bbcb7d2f857413f"
+      "sha256": "9416b28690948735e1a366fd67c6c5f2a8dd60047e6169a8873a9635133a2480"
     },
     {
       "path": "docs/RC41_REVIEW_ACCEPTANCE_20261116.md",
@@ -938,6 +942,10 @@
     {
       "path": "tests/evidence/initial-continuation-losses-20261123.json",
       "sha256": "012d0dec9d5d11f5015c23c8505076bc1547dfb1dc25e3f34662e2fbd04e5b57"
+    },
+    {
+      "path": "tests/evidence/linked-resource-handoff-20261209.json",
+      "sha256": "765065bd048404e9585904f59147b3c2eb3c049e9f88db2ca34b0545423b5f64"
     },
     {
       "path": "tests/evidence/linux-rc41-acceptance-20261116.json",
