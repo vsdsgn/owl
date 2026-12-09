@@ -98,6 +98,42 @@ class FreeTransferTests(unittest.TestCase):
         self.check_result(result, 'claude')
         self.assertIn('Enter one destination number', text)
 
+    def test_claude_log_with_missing_previous_project_is_usable_in_saved_task(self):
+        project = self.parent/'Tickets'
+        old = self.root/'missing'/'Tickets'
+        log = self.root/'selected.jsonl'
+        message = 'Saved decisions from the original Claude Code working folder.'
+        log.write_text(json.dumps({'type':'user','cwd':str(old),
+                                   'message':{'role':'user','content':message}})+'\n')
+        before = log.read_bytes()
+        with patch('workledger.unified_transfer.discover',side_effect=AssertionError('ambient history scan')):
+            result, text = self.transfer(['claude-log',str(project),str(log),str(old),'2','YES',''])
+        task = Path(result['destination'])/'continuation/run'
+        self.assertEqual(inspect_pending(task)['target'],'codex')
+        self.assertEqual(result['network_calls'],0)
+        self.assertFalse(result['native_model_call_attempted'])
+        self.assertFalse((task/'evidence').exists())
+        context = json.loads((task/'workspace/OWL_HANDOFF_CONTEXT.json').read_text())
+        self.assertEqual([item['messages'] for item in context['history']],
+                         [[{'role':'user','content':message}]])
+        self.assertIn('only the selected Claude Code log',Path(result['report']).read_text())
+        self.assertIn('Previous project binding',text)
+        self.assertFalse(old.exists())
+        self.assertEqual(log.read_bytes(),before)
+
+    def test_claude_log_with_another_project_record_fails_without_publishing(self):
+        project = self.parent/'Tickets'
+        old = self.root/'missing'/'Tickets'
+        log = self.root/'mixed.jsonl'
+        log.write_text(''.join(json.dumps({'type':'user','cwd':str(cwd),
+                             'message':{'role':'user','content':'An explicit historical record.'}})+'\n'
+                    for cwd in (old,self.root/'unrelated')))
+        before = log.read_bytes()
+        with self.assertRaisesRegex(ValueError, 'outside selected project'):
+            self.transfer(['claude-log',str(project),str(log),str(old),'2','YES'])
+        self.assertEqual(log.read_bytes(),before)
+        self.assertEqual(list((self.root/'config/transfers').iterdir()),[])
+
 
 class OfflineCommandTests(unittest.TestCase):
     def test_offline_and_model_start_flags_cannot_be_combined(self):

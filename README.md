@@ -24,6 +24,8 @@ Press **Enter** in OWL, then choose a source:
 
 - **Enter / auto**: discover projects in supported local client stores.
 - **project**: provide an exact local project folder.
+- **claude-log**: pair a local Claude Code session log with a restored or moved
+  project folder using the previous path recorded in the log.
 - **export**: provide an already downloaded Claude account JSON/ZIP and optionally
   a file/folder of separately downloaded resources. All available resources and
   supported history transfer together, with explicit project/chat associations.

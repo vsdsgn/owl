@@ -211,6 +211,9 @@ def print_projects(report, out):
     if not report['projects']: print('  No recognized existing projects found; choose a local parent folder instead.', file=out)
     for issue in report['issues']:
         print(f"  {issue['client']}: {issue['code']} ({issue['count']})", file=out)
+    if any(issue['client'] == 'claude' and issue['code'] == 'PROJECT_MISSING_OR_UNRECOGNIZED'
+           for issue in report['issues']):
+        print('  If a Claude Code project moved, the free transfer can pair its local log with a restored folder via claude-log.',file=out)
     print('Discovery uses bounded native metadata; full history is checked only during an approved transfer.', file=out)
 
 

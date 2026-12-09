@@ -207,7 +207,7 @@ def _private_write(destination, data):
 
 
 def backup(project, destination, goal, passphrase, *, max_sessions=MAX_SESSIONS,
-           acknowledge_private_history=False, source_agent=None):
+           acknowledge_private_history=False, source_agent=None, claude_log=None):
     """Export, encrypt, authenticate, and publish final sealed bytes.
 
     No successfully-created plaintext .owltransfer survives the temporary
@@ -223,7 +223,8 @@ def backup(project, destination, goal, passphrase, *, max_sessions=MAX_SESSIONS,
         internal = root / "transfer.owltransfer"
         result = export_transfer(
             project, internal, goal, acknowledge_private_history=True,
-            max_sessions=max_sessions, **({'source_agent':source_agent} if source_agent else {})
+            max_sessions=max_sessions, **({'source_agent':source_agent} if source_agent else {}),
+            **({'claude_log':claude_log} if claude_log is not None else {})
         )
         secured = seal_bytes(internal.read_bytes(), passphrase)
         if open_bytes(secured, passphrase) != internal.read_bytes():

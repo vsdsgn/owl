@@ -68,6 +68,15 @@ for a cwd without project markers. Symlinked metadata entries, hardlinked/specia
 files, relative/unsafe paths and ambiguous sampled bindings are excluded. Archived,
 forked or rewound SQLite rows are not offered as active history references.
 
+For a moved or missing Claude Code folder, the free transfer wizard offers
+`claude-log`. Choose a restored project folder, one Claude Code `.jsonl` stored
+outside that folder, and the previous absolute project path recorded in the log.
+OWL checks that every recorded working directory is inside that earlier path
+and at least one record refers to the path itself. It transfers the selected
+visible history with the restored project's supported files. The log and the
+old path are left untouched. Claude Desktop's web account cache is outside this
+supported source format.
+
 ## Bulk selection and limits
 
 The library accepts the chosen original paths directly, including paths under

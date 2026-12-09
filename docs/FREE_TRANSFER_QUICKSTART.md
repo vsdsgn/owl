@@ -39,6 +39,9 @@ Linux distributions may need their Python venv package installed first.
    provide an exact folder if nothing is found. `project` selects an exact folder
    directly; `1` selects a parent directory of projects. Discovery availability
    depends on supported local client stores; it does not log into accounts.
+   For a moved Claude Code project, enter `claude-log` to pair one local session
+   JSONL with a restored project folder. Supply the previous absolute folder
+   recorded as `cwd` in the log. OWL rejects a log with another project path.
    To use an already downloaded Claude account JSON/ZIP, enter `export` instead.
    Press Enter at the file prompt to see possible exports in `~/Downloads`, or
    paste the exact file path. Select the intended personal export by number.

@@ -25,7 +25,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "b5bd2eb327f7476bcbc03742874c94ebac7ab9eb8361e8004a010adfab5a3ea2"
+      "sha256": "f2a61a01a7701967c8c341f2dce3c073e67c2f18277cc41d7726d165bfe999bb"
     },
     {
       "path": "docs/AGENT_JSONL_IMPORT.md",
@@ -149,7 +149,7 @@
     },
     {
       "path": "docs/FREE_TRANSFER_QUICKSTART.md",
-      "sha256": "96fe3507d977c55c51351ee95495aacb08b2898e01573c236ae5fdad837bb177"
+      "sha256": "cc7f8f1fa8f60f806e4aec7b0897a20a93592b21197adeecc36813e36cbd1dc0"
     },
     {
       "path": "docs/GEMINI_OPENCODE_HISTORY_ACCEPTANCE.md",
@@ -345,7 +345,7 @@
     },
     {
       "path": "docs/PROJECT_DISCOVERY.md",
-      "sha256": "94be0c2ed1f6ffee78cd7370a4be400897e323dd1fd376f1177ffc8ae96dff30"
+      "sha256": "bf844c10f977910ff2844d56374df1f71cd413a0d953db93262efbf27450f5d5"
     },
     {
       "path": "docs/PROJECT_FLOW.md",
@@ -1289,7 +1289,7 @@
     },
     {
       "path": "tests/test_free_transfer.py",
-      "sha256": "3d25cefbc3b7fd3c329fda44993da2beb1f92581e5e4e5c9d29e85d172a92d11"
+      "sha256": "8433c5a5d73c93507566ab3ef96caa73c991b10e66f62b7c2e330070bab73b96"
     },
     {
       "path": "tests/test_handoff_cli.py",
@@ -1897,7 +1897,7 @@
     },
     {
       "path": "workledger/library_migration.py",
-      "sha256": "8c996a61a8e9685c0c16632060bd21dd9e8861f62f641199913db6316ce940e4"
+      "sha256": "b2bed053113638b64e6487939dc2df50de91367c1931a8594d5a7f9d5de747eb"
     },
     {
       "path": "workledger/live_chain.py",
@@ -1957,7 +1957,7 @@
     },
     {
       "path": "workledger/native_session_auto.py",
-      "sha256": "0a4470dc2a14257875a1151654beb0826fb06e3a1e30cb0190136d398c0e1723"
+      "sha256": "0e3c10542756f73cb87bcbc0736f75e18acb595c94939be1fe20dfb24fb9c98a"
     },
     {
       "path": "workledger/next_agent_handoff.py",
@@ -2045,7 +2045,7 @@
     },
     {
       "path": "workledger/project_discovery.py",
-      "sha256": "a870233c49f771e288d3d00dc01397dfec2e1a68cb4f901f714c11fff70e588f"
+      "sha256": "2bc74d1ae2907d6e5981238996cd17155e81d8c76ebb33e3fb5be6956c90862a"
     },
     {
       "path": "workledger/project_flow.py",
@@ -2105,7 +2105,7 @@
     },
     {
       "path": "workledger/quickstart.py",
-      "sha256": "2a8944eb2186e531dce36a7745079d1080e935f53c153f525decc2a44b154a36"
+      "sha256": "2415f742d2d83b632f4b56dabc79d27dd6950bb70c2d26891b8b3c1ebe58a5dc"
     },
     {
       "path": "workledger/recovery.py",
@@ -2157,7 +2157,7 @@
     },
     {
       "path": "workledger/secure_backup.py",
-      "sha256": "29048e1400fa70faaef60197a51108336a1f6346adf6fa8bcc370665620c3a4f"
+      "sha256": "101c59abef42837259cf705bac43b1a5a9e0ff619af038577d037f593e6c47aa"
     },
     {
       "path": "workledger/setup_diagnostics.py",
@@ -2201,7 +2201,7 @@
     },
     {
       "path": "workledger/unified_transfer.py",
-      "sha256": "0b0b940fc21f37d3bd2bc6498e68b259d02cff37d22d3932087bfe1dbf4024aa"
+      "sha256": "6afff1ba0ebd19d0c7399498a8aa84aa2081c25bdc47260ce580e1581d802cdb"
     },
     {
       "path": "workledger/user_capabilities.py",

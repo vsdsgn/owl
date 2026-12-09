@@ -577,9 +577,11 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     automatic = 'projects detected in local clients'
     single = 'one exact project folder'
     exported = 'local Claude account export'
+    recovered_claude = 'Claude Code log from a moved or missing project folder'
     shortcuts = {'auto': automatic, 'project':single}
     if offline_only:
         shortcuts['export'] = exported
+        shortcuts['claude-log'] = recovered_claude
     print("\nChoose sources. All supported projects/conversations within each source are included.",
           file=out)
     chosen = _choose(options,
@@ -594,7 +596,26 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
     root = None
     project_paths = None
     source_agent = None
+    claude_log = None
     resource_copies = []
+    if recovered_claude in chosen:
+        from .resource_inventory import _display, _path
+
+        if len(chosen) != 1:
+            raise ValueError('choose one recovered Claude Code log and project in this transfer')
+        entry = read('Exact restored project folder: ').strip()
+        logfile = read('Local Claude Code session JSONL file: ').strip()
+        previous = read('Absolute previous project folder recorded in the log: ').strip()
+        if not entry or not logfile or not previous or not Path(previous).expanduser().is_absolute():
+            raise ValueError('project folder, local Claude Code JSONL and absolute previous project folder required')
+        project_paths = [_path(entry)]
+        log_path = _path(logfile)
+        previous_path = _path(previous, exists=False)
+        if not log_path.is_file() or log_path.suffix != '.jsonl' or log_path.is_relative_to(project_paths[0]):
+            raise ValueError('choose a regular Claude Code JSONL file outside the restored project folder')
+        claude_log = (log_path, previous_path)
+        print('  Selected Claude Code log: ' + _display(log_path), file=out)
+        print('  Previous project binding: ' + _display(previous_path), file=out)
     if exported in chosen:
         if len(chosen) != 1:
             raise ValueError('choose a Claude export or local project sources in the short workflow')
@@ -711,6 +732,8 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
                 print('    ' + project['name'] + ': ' + project['source_path'], file=out)
     loss_lines = _loss_lines(local_summary, cloud_check,
                              claude_export=any(provider == 'claude' for provider, _ in cloud))
+    if claude_log is not None:
+        loss_lines.append('  History scope: only the selected Claude Code log. Other sessions are not scanned.')
     if resource_plan is not None:
         from .resource_inventory import report as resource_report
         detail=(resource_report(resource_plan['resources']['inventory'])+'\n'+resource_plan['scope_report']).splitlines()
@@ -766,6 +789,7 @@ def run_unified_migration(read=input, secret_read=getpass.getpass, out=sys.stdou
             prepared = destination / "projects"
             extra = {'project_paths': project_paths} if project_paths is not None else {}
             if source_agent: extra['source_agent'] = source_agent
+            if claude_log is not None: extra['claude_log'] = claude_log
             migrate_library(root, prepared, targets,
                             "Continue imported local projects safely", password,
                             approve_destinations=True,

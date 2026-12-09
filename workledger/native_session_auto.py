@@ -340,13 +340,24 @@ def _source_hash(source):
 
 
 def export_file_session(project, source, agent, goal, destination, *, acknowledge_private_history=False,
-                        preserve_empty=False):
+                        preserve_empty=False, previous_project=None):
     """Stream one known source, checking every cwd; do not rediscover all stores."""
     if acknowledge_private_history is not True:
         raise ValueError('explicit private-history export consent required')
     if agent not in SOURCE_FORMATS or not isinstance(goal,str) or not 1 <= len(goal.strip()) <= 1000:
         raise ValueError('unsupported native source or goal')
     project = _check_root(project); source = Path(source).absolute()
+    scope = project
+    if previous_project is not None:
+        from .resource_inventory import _path
+
+        previous_project = Path(previous_project).expanduser()
+        if agent != 'claude' or source.suffix != '.jsonl' or not previous_project.is_absolute():
+            raise ValueError('a Claude Code JSONL and an absolute previous project folder are required')
+        source = _path(source)
+        scope = _path(previous_project, exists=False)
+        if scope == Path(scope.anchor):
+            raise ValueError('previous project folder cannot be a filesystem root')
     before = _source_hash(source)
     def rows():
         found = False
@@ -354,11 +365,15 @@ def export_file_session(project, source, agent, goal, destination, *, acknowledg
             cwd = _cwd(row,agent)
             if isinstance(cwd,str) and cwd:
                 loc = Path(cwd)
-                if not loc.is_absolute() or not loc.resolve().is_relative_to(project):
+                if not loc.is_absolute():
                     raise ValueError('native session contains records outside selected project')
-                found = True
+                location = loc.resolve()
+                if not location.is_relative_to(scope):
+                    raise ValueError('native session contains records outside selected project')
+                found = found or previous_project is None or location == scope
             yield row
-        if not found: raise ValueError('native session has no project binding')
+        if not found:
+            raise ValueError('native session has no record bound to the selected project folder')
     messages, omitted = (_project_claude(rows()) if agent == 'claude' else _project_codex(rows()))
     session_id = digest((agent+':'+str(source.resolve())).encode())[:20]
     return _publish_projection(agent,session_id,goal,destination,messages,omitted,before,

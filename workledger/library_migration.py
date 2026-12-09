@@ -150,7 +150,8 @@ def _check_valid_receipt(receipt, names, targets):
 
 def migrate(root, destination, targets, goal, passphrase, *,
             approve_destinations=False, acknowledge_private_history=False,
-            acknowledge_multi_recipient_disclosure=False, project_paths=None, source_agent=None):
+            acknowledge_multi_recipient_disclosure=False, project_paths=None, source_agent=None,
+            claude_log=None):
     if (approve_destinations is not True or
             acknowledge_private_history is not True or
             acknowledge_multi_recipient_disclosure is not True):
@@ -159,6 +160,8 @@ def migrate(root, destination, targets, goal, passphrase, *,
     source = _directory(root) if project_paths is None else None
     target = _output(destination)
     sources = _selected_sources(project_paths) if project_paths is not None else None
+    if claude_log is not None and (sources is None or len(sources) != 1):
+        raise ValueError('a selected Claude Code log requires exactly one local project folder')
     roots = list(sources.values()) if sources is not None else [source]
     if any(target.resolve() == path.resolve() or target.resolve().is_relative_to(path.resolve())
            for path in roots):
@@ -181,7 +184,8 @@ def migrate(root, destination, targets, goal, passphrase, *,
             original = sources[name] if sources is not None else source/name
             result = backup(original, encrypted, goal, passphrase,
                             acknowledge_private_history=True,
-                            **({'source_agent':source_agent} if source_agent else {}))
+                            **({'source_agent':source_agent} if source_agent else {}),
+                            **({'claude_log':claude_log} if claude_log is not None else {}))
             fanout(encrypted, recipients, target / "recipients" / name,
                    approve_destinations=True,
                    acknowledge_multi_recipient_disclosure=True,

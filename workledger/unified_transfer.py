@@ -157,7 +157,7 @@ def verify_transfer(archive):
 
 def export_transfer(project, output, goal, *,
                     acknowledge_private_history=False, max_sessions=MAX_SESSIONS,
-                    source_agent=None):
+                    source_agent=None, claude_log=None):
     if acknowledge_private_history is not True:
         raise ValueError("explicit private-history acknowledgement required")
     if not isinstance(goal, str) or not goal.strip() or len(goal) > 1000:
@@ -171,8 +171,21 @@ def export_transfer(project, output, goal, *,
         raise ValueError("unsupported max_sessions")
     if source_agent not in (None,'codex'):
         raise ValueError('only explicit Codex source filtering is supported')
+    if source_agent is not None and claude_log is not None:
+        raise ValueError('choose either a Claude Code log or the Codex project index')
     source_files = None
-    if source_agent == 'codex':
+    previous_project = None
+    if claude_log is not None:
+        from .resource_inventory import _path
+
+        path, previous_project = claude_log
+        path = _path(path)
+        if path.is_relative_to(Path(project).resolve()):
+            raise ValueError('choose the Claude Code log outside the project folder')
+        source_files = [path]
+        found = {'total': 1, 'ignored': {}, 'sessions': [
+            {'id': digest(('claude:'+str(path.resolve())).encode())[:20], 'agent': 'claude'}]}
+    elif source_agent == 'codex':
         from .codex_project_source import project_files
         source_files = project_files(project)
         found = {'total':len(source_files),'ignored':{},'sessions':[
@@ -191,8 +204,9 @@ def export_transfer(project, output, goal, *,
             session = stage / f"session-{item['id']}.owlpack"
             if source_files is not None:
                 from .native_session_auto import export_file_session
-                result = export_file_session(project,source_files[index],'codex',goal,session,
-                                             acknowledge_private_history=True,preserve_empty=True)
+                result = export_file_session(project,source_files[index],item['agent'],goal,session,
+                                             acknowledge_private_history=True,
+                                             preserve_empty=claude_log is None,previous_project=previous_project)
             else:
                 result = export_session(project,item['id'],goal,session,acknowledge_private_history=True)
             name = f"sessions/{item['id']}.owlpack"
